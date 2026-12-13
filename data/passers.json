@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Brady",
+    "yards": 89214,
+    "tds": 649
+  },
+  {
+    "name": "Brees",
+    "yards": 80358,
+    "tds": 571
+  },
+  {
+    "name": "Manning",
+    "yards": 71940,
+    "tds": 539
+  },
+  {
+    "name": "Roethlisberger",
+    "yards": 64088,
+    "tds": 418
+  },
+  {
+    "name": "Rivers",
+    "yards": 63440,
+    "tds": 421
+  },
+  {
+    "name": "Eli Manning",
+    "yards": 57023,
+    "tds": 366
+  }
+]

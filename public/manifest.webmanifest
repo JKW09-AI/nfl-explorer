@@ -1,0 +1,21 @@
+{
+  "name": "Foot US Explorer",
+  "short_name": "Foot US",
+  "description": "Comprendre la NFL en français : équipes, règles, tactiques, saison, Super Bowls, lexique et quiz.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06091A",
+  "theme_color": "#06091A",
+  "lang": "fr",
+  "categories": ["sports", "education"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Équipes", "url": "/fr/equipes/" },
+    { "name": "Quiz", "url": "/fr/jouer/" }
+  ]
+}

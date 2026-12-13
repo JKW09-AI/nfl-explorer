@@ -1,0 +1,226 @@
+{
+  "fr": [
+    {
+      "q": "Combien de downs une équipe a-t-elle pour avancer de 10 yards ?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 1,
+      "e": "4 downs pour 10 yards. Si l'équipe y arrive, nouveau set de 4 downs. Sinon, perte de balle."
+    },
+    {
+      "q": "Combien de points vaut un touchdown ?",
+      "o": [
+        "3 pts",
+        "6 pts",
+        "7 pts",
+        "2 pts"
+      ],
+      "a": 1,
+      "e": "6 points pour le TD. Ensuite 1 pt (extra point) ou 2 pts (conversion à 2) possibles."
+    },
+    {
+      "q": "Combien de Super Bowls les Pittsburgh Steelers ont-ils gagnés ?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "a": 2,
+      "e": "Les Steelers en ont gagné 6, autant que les Patriots : c'est le record."
+    },
+    {
+      "q": "Quel QB détient le record de yards en carrière ?",
+      "o": [
+        "Peyton Manning",
+        "Drew Brees",
+        "Tom Brady",
+        "Philip Rivers"
+      ],
+      "a": 2,
+      "e": "Tom Brady détient le record avec 89 214 yards en carrière NFL."
+    },
+    {
+      "q": "Que signifie 'RPO' ?",
+      "o": [
+        "Rapid Pass Offense",
+        "Run-Pass Option",
+        "Reverse Play Order",
+        "Red zone Pass Only"
+      ],
+      "a": 1,
+      "e": "Run-Pass Option : le QB décide après le snap de courir ou passer selon la défense."
+    },
+    {
+      "q": "Quel est le record de TDs en une saison (passes) ?",
+      "o": [
+        "49 TDs (Manning 2004)",
+        "55 TDs (Manning 2013)",
+        "50 TDs (Brady 2007)",
+        "54 TDs (Mahomes 2022)"
+      ],
+      "a": 1,
+      "e": "Peyton Manning a lancé 55 TDs en 2013 avec Denver — record absolu NFL."
+    },
+    {
+      "q": "Quelle équipe a réalisé la seule saison parfaite de l'histoire NFL ?",
+      "o": [
+        "Patriots 2007",
+        "Bears 1985",
+        "Dolphins 1972",
+        "49ers 1984"
+      ],
+      "a": 2,
+      "e": "Les Dolphins de 1972 (17-0-0) restent la seule équipe invincible de l'histoire NFL."
+    },
+    {
+      "q": "Qu'est-ce que la 'Legion of Boom' ?",
+      "o": [
+        "L'attaque des Cowboys 90s",
+        "La défense des Seahawks 2013-14",
+        "La ligne des Steelers 70s",
+        "L'équipe spéciale des Dolphins"
+      ],
+      "a": 1,
+      "e": "La légendaire défense des Seahawks (Sherman, Chancellor, Thomas, Maxwell) qui a gagné le SB XLVIII 43-8."
+    },
+    {
+      "q": "Quelle franchise a une appartenance publique unique ?",
+      "o": [
+        "Dallas Cowboys",
+        "New England Patriots",
+        "Green Bay Packers",
+        "Pittsburgh Steelers"
+      ],
+      "a": 2,
+      "e": "Les Packers sont la seule franchise NFL détenue par ses fans : plus de 500 000 actionnaires."
+    },
+    {
+      "q": "Combien d'équipes participent aux playoffs NFL ?",
+      "o": [
+        "8",
+        "12",
+        "14",
+        "16"
+      ],
+      "a": 2,
+      "e": "14 équipes (7 par conférence) depuis 2020."
+    }
+  ],
+  "en": [
+    {
+      "q": "How many downs does a team have to advance 10 yards?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 1,
+      "e": "4 downs to gain 10 yards. If successful, new set of 4 downs. Otherwise, turnover on downs."
+    },
+    {
+      "q": "How many points is a touchdown worth?",
+      "o": [
+        "3 pts",
+        "6 pts",
+        "7 pts",
+        "2 pts"
+      ],
+      "a": 1,
+      "e": "6 points for a TD. Then 1 pt (extra point) or 2 pts (2-point conversion) possible."
+    },
+    {
+      "q": "How many Super Bowls have the Pittsburgh Steelers won?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "a": 2,
+      "e": "The Steelers have won 6, tied with the Patriots for the record."
+    },
+    {
+      "q": "Which QB holds the career passing yards record?",
+      "o": [
+        "Peyton Manning",
+        "Drew Brees",
+        "Tom Brady",
+        "Philip Rivers"
+      ],
+      "a": 2,
+      "e": "Tom Brady holds the record with 89,214 career NFL yards."
+    },
+    {
+      "q": "What does 'RPO' stand for?",
+      "o": [
+        "Rapid Pass Offense",
+        "Run-Pass Option",
+        "Reverse Play Order",
+        "Red zone Pass Only"
+      ],
+      "a": 1,
+      "e": "Run-Pass Option: the QB decides after the snap to run or pass based on the defense."
+    },
+    {
+      "q": "What is the single-season TD record (passing)?",
+      "o": [
+        "49 TDs (Manning 2004)",
+        "55 TDs (Manning 2013)",
+        "50 TDs (Brady 2007)",
+        "54 TDs (Mahomes 2022)"
+      ],
+      "a": 1,
+      "e": "Peyton Manning threw 55 TDs in 2013 with Denver — the absolute NFL record."
+    },
+    {
+      "q": "Which team completed the only perfect season in NFL history?",
+      "o": [
+        "Patriots 2007",
+        "Bears 1985",
+        "Dolphins 1972",
+        "49ers 1984"
+      ],
+      "a": 2,
+      "e": "The 1972 Dolphins (17-0-0) remain the only undefeated team in NFL history."
+    },
+    {
+      "q": "What was the 'Legion of Boom'?",
+      "o": [
+        "Cowboys 90s offense",
+        "Seahawks 2013-14 defense",
+        "Steelers 70s O-line",
+        "Dolphins special teams"
+      ],
+      "a": 1,
+      "e": "The legendary Seahawks defense (Sherman, Chancellor, Thomas, Maxwell) that won SB XLVIII 43-8."
+    },
+    {
+      "q": "Which franchise has unique public ownership?",
+      "o": [
+        "Dallas Cowboys",
+        "New England Patriots",
+        "Green Bay Packers",
+        "Pittsburgh Steelers"
+      ],
+      "a": 2,
+      "e": "The Packers are the only fan-owned NFL franchise, with over 500,000 shareholders."
+    },
+    {
+      "q": "How many teams participate in the NFL playoffs?",
+      "o": [
+        "8",
+        "12",
+        "14",
+        "16"
+      ],
+      "a": 2,
+      "e": "14 teams (7 per conference) since 2020."
+    }
+  ]
+}

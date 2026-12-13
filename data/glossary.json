@@ -1,0 +1,612 @@
+[
+  {
+    "id": "quarterback",
+    "term": "Quarterback",
+    "abbr": "QB",
+    "cat": "off",
+    "def": {
+      "fr": "Le meneur de jeu offensif. Il reçoit le snap, décide de courir ou de passer, et dirige l'attaque.",
+      "en": "The offensive playmaker. He receives the snap, decides to run or pass, and directs the offense."
+    }
+  },
+  {
+    "id": "running-back",
+    "term": "Running Back",
+    "abbr": "RB",
+    "cat": "off",
+    "def": {
+      "fr": "Joueur spécialisé dans la course au sol. Peut aussi catcher des passes courtes.",
+      "en": "Player specialized in rushing. Can also catch short passes."
+    }
+  },
+  {
+    "id": "wide-receiver",
+    "term": "Wide Receiver",
+    "abbr": "WR",
+    "cat": "off",
+    "def": {
+      "fr": "Receveur de passes, positionné sur les ailes. Objectif : se dégager et attraper.",
+      "en": "Pass catcher positioned on the wings. Goal: get open and catch the ball."
+    }
+  },
+  {
+    "id": "tight-end",
+    "term": "Tight End",
+    "abbr": "TE",
+    "cat": "off",
+    "def": {
+      "fr": "Joueur hybride bloqueur/receveur, aligné près de la ligne. Red zone threat.",
+      "en": "Hybrid blocker/receiver aligned near the line. Red zone threat."
+    }
+  },
+  {
+    "id": "offensive-line",
+    "term": "Offensive Line",
+    "abbr": "OL",
+    "cat": "off",
+    "def": {
+      "fr": "Les 5 linemen offensifs (C, 2 G, 2 T) qui protègent le QB et ouvrent les voies de course.",
+      "en": "The 5 offensive linemen (C, 2 G, 2 T) who protect the QB and open running lanes."
+    }
+  },
+  {
+    "id": "fullback",
+    "term": "Fullback",
+    "abbr": "FB",
+    "cat": "off",
+    "def": {
+      "fr": "Bloqueur de puissance en backfield, peut aussi porter le ballon dans les courtes distances.",
+      "en": "Power blocker in the backfield, can also carry the ball in short yardage."
+    }
+  },
+  {
+    "id": "linebacker",
+    "term": "Linebacker",
+    "abbr": "LB",
+    "cat": "def",
+    "def": {
+      "fr": "Joueur défensif de deuxième ligne. Stoppe la course ET couvre les passes. Clé de voûte de la défense.",
+      "en": "Second-line defensive player. Stops the run AND covers passes. Key defensive piece."
+    }
+  },
+  {
+    "id": "cornerback",
+    "term": "Cornerback",
+    "abbr": "CB",
+    "cat": "def",
+    "def": {
+      "fr": "Défenseur qui couvre les Wide Receivers. Duel 1v1 tout au long du match.",
+      "en": "Defender who covers Wide Receivers. 1-on-1 duels throughout the game."
+    }
+  },
+  {
+    "id": "safety",
+    "term": "Safety",
+    "abbr": "S",
+    "cat": "def",
+    "def": {
+      "fr": "Dernier rempart défensif. Free Safety (FS) = libertaire profond. Strong Safety (SS) = plus proche de la ligne.",
+      "en": "Last line of defense. Free Safety (FS) = deep free roamer. Strong Safety (SS) = closer to the line."
+    }
+  },
+  {
+    "id": "defensive-end",
+    "term": "Defensive End",
+    "abbr": "DE",
+    "cat": "def",
+    "def": {
+      "fr": "Défenseur de ligne extérieur, spécialiste du sack. Cible principale : le QB.",
+      "en": "Outer defensive lineman, sack specialist. Primary target: the QB."
+    }
+  },
+  {
+    "id": "defensive-tackle",
+    "term": "Defensive Tackle",
+    "abbr": "DT",
+    "cat": "def",
+    "def": {
+      "fr": "Défenseur de ligne intérieur. Neutralise les bloqueurs, stoppe la course au milieu.",
+      "en": "Inner defensive lineman. Neutralizes blockers, stops the run up the middle."
+    }
+  },
+  {
+    "id": "nickel-back",
+    "term": "Nickel Back",
+    "abbr": "NB",
+    "cat": "def",
+    "def": {
+      "fr": "5ème défenseur secondaire entrant pour contrer les formations à 3+ WR.",
+      "en": "5th defensive back entering to counter 3+ WR formations."
+    }
+  },
+  {
+    "id": "shotgun",
+    "term": "Shotgun",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Formation où le QB se place 5 à 7 yards derrière le center. Idéale pour les jeux de passe.",
+      "en": "Formation where the QB lines up 5-7 yards behind the center. Ideal for passing plays."
+    }
+  },
+  {
+    "id": "no-huddle",
+    "term": "No-Huddle",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "L'équipe ne se réunit pas entre les jeux pour garder la défense sous pression constante.",
+      "en": "The team doesn't huddle between plays to keep constant pressure on the defense."
+    }
+  },
+  {
+    "id": "rpo",
+    "term": "RPO",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Run-Pass Option : le QB décide après le snap de courir ou passer selon la réaction défensive.",
+      "en": "Run-Pass Option: QB decides after snap to run or pass based on defensive reaction."
+    }
+  },
+  {
+    "id": "two-minute-drill",
+    "term": "Two-Minute Drill",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Mode urgence offensif activé en fin de mi-temps. Tempo élevé, gestion du clock.",
+      "en": "Offensive emergency mode activated late in halves. High tempo, clock management."
+    }
+  },
+  {
+    "id": "hail-mary",
+    "term": "Hail Mary",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Longue passe désespérée dans la end zone à la dernière seconde, souvent 'attrapée' en mêlée.",
+      "en": "Desperate long pass into the end zone on the last second, often caught in a scramble."
+    }
+  },
+  {
+    "id": "screen-pass",
+    "term": "Screen Pass",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Courte passe derrière la ligne de scrimmage à un RB ou WR protégé par des bloqueurs.",
+      "en": "Short pass behind the line of scrimmage to a RB or WR protected by blockers."
+    }
+  },
+  {
+    "id": "play-action",
+    "term": "Play Action",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Faux mouvement de course suivi d'une passe. Trompe la défense sur la direction du jeu.",
+      "en": "Fake run movement followed by a pass. Fools the defense about the play's direction."
+    }
+  },
+  {
+    "id": "red-zone",
+    "term": "Red Zone",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Zone entre les 20 yards adverses et la end zone. Score moins probable, jeux plus condensés.",
+      "en": "Zone between the opponent's 20-yard line and the end zone. Less space, denser plays."
+    }
+  },
+  {
+    "id": "blitz",
+    "term": "Blitz",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "Envoi de défenseurs supplémentaires (LB, S) pour presser et sacker le QB.",
+      "en": "Sending extra defenders (LB, S) to pressure and sack the QB."
+    }
+  },
+  {
+    "id": "cover-2",
+    "term": "Cover 2",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "2 safeties couvrent le fond du terrain. 5 défenseurs couvrent les zones intermédiaires.",
+      "en": "2 safeties cover the deep field. 5 defenders cover intermediate zones."
+    }
+  },
+  {
+    "id": "cover-3",
+    "term": "Cover 3",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "3 défenseurs profonds + 4 défenseurs de zones intermédiaires. Plus sûr contre les longues passes.",
+      "en": "3 deep defenders + 4 intermediate zone defenders. Safer against long passes."
+    }
+  },
+  {
+    "id": "man-coverage",
+    "term": "Man Coverage",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "Chaque défenseur couvre un receveur spécifique, partout sur le terrain.",
+      "en": "Each defender covers a specific receiver anywhere on the field."
+    }
+  },
+  {
+    "id": "zone-coverage",
+    "term": "Zone Coverage",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "Chaque défenseur couvre une zone du terrain plutôt qu'un joueur spécifique.",
+      "en": "Each defender covers a field zone rather than a specific player."
+    }
+  },
+  {
+    "id": "tampa-2",
+    "term": "Tampa 2",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "Variante de Cover 2 où le MLB remonte en couverture centrale. Popularisé par Tony Dungy.",
+      "en": "Cover 2 variant where the MLB drops into central coverage. Popularized by Tony Dungy."
+    }
+  },
+  {
+    "id": "sack",
+    "term": "Sack",
+    "abbr": null,
+    "cat": "def",
+    "def": {
+      "fr": "Plaquage du QB derrière la ligne de scrimmage avant qu'il ne passe. Perte de yards.",
+      "en": "Tackle of the QB behind the line of scrimmage before he passes. Loss of yards."
+    }
+  },
+  {
+    "id": "down",
+    "term": "Down",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Tentative. L'équipe offensive a 4 downs pour avancer de 10 yards ou scorer.",
+      "en": "Attempt. The offensive team has 4 downs to advance 10 yards or score."
+    }
+  },
+  {
+    "id": "first-down",
+    "term": "First Down",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Nouveau jeu de 4 downs accordé après avoir avancé de 10 yards ou plus.",
+      "en": "New set of 4 downs granted after advancing 10 or more yards."
+    }
+  },
+  {
+    "id": "touchdown",
+    "term": "Touchdown",
+    "abbr": "TD",
+    "cat": "rules",
+    "def": {
+      "fr": "Porter ou attraper le ballon dans la end zone adverse. Vaut 6 points.",
+      "en": "Carry or catch the ball in the opponent's end zone. Worth 6 points."
+    }
+  },
+  {
+    "id": "field-goal",
+    "term": "Field Goal",
+    "abbr": "FG",
+    "cat": "rules",
+    "def": {
+      "fr": "Coup de pied entre les poteaux du terrain adverse. Vaut 3 points.",
+      "en": "Kick between the opponent's uprights. Worth 3 points."
+    }
+  },
+  {
+    "id": "safety-points",
+    "term": "Safety (points)",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Plaquage dans sa propre end zone. Vaut 2 points pour la défense + dégagement.",
+      "en": "Tackle in own end zone. Worth 2 points for defense + free kick."
+    }
+  },
+  {
+    "id": "turnover",
+    "term": "Turnover",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Changement de possession suite à un fumble ou une interception.",
+      "en": "Change of possession following a fumble or interception."
+    }
+  },
+  {
+    "id": "fumble",
+    "term": "Fumble",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Ballon lâché par le porteur. N'importe quelle équipe peut le récupérer.",
+      "en": "Ball dropped by the ball carrier. Either team can recover it."
+    }
+  },
+  {
+    "id": "interception",
+    "term": "Interception",
+    "abbr": "INT",
+    "cat": "rules",
+    "def": {
+      "fr": "Passe captée par un défenseur. Changement de possession immédiat.",
+      "en": "Pass caught by a defender. Immediate change of possession."
+    }
+  },
+  {
+    "id": "pass-interference",
+    "term": "Pass Interference",
+    "abbr": "PI",
+    "cat": "rules",
+    "def": {
+      "fr": "Faute d'un défenseur qui empêche illégalement un receveur de catcher.",
+      "en": "Foul by a defender illegally preventing a receiver from catching."
+    }
+  },
+  {
+    "id": "holding",
+    "term": "Holding",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Faute offensive : tenir illégalement un défenseur avec les mains ou les bras.",
+      "en": "Offensive foul: illegally grabbing a defender with hands or arms."
+    }
+  },
+  {
+    "id": "false-start",
+    "term": "False Start",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Faute offensive : un joueur bouge avant le snap. Recul de 5 yards.",
+      "en": "Offensive foul: a player moves before the snap. 5-yard penalty."
+    }
+  },
+  {
+    "id": "punt",
+    "term": "Punt",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Coup de pied pour céder le ballon à l'équipe adverse au 4ème down.",
+      "en": "Kick to give possession to the opponent on 4th down."
+    }
+  },
+  {
+    "id": "onside-kick",
+    "term": "Onside Kick",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Coup d'envoi court pour tenter de récupérer le ballon — coup de poker.",
+      "en": "Short kickoff attempting to recover the ball — a gamble."
+    }
+  },
+  {
+    "id": "two-point-conversion",
+    "term": "Two-Point Conversion",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Tentative de marquer 2 points après un TD en passant ou courant dans la end zone.",
+      "en": "Attempt to score 2 points after a TD by passing or running into the end zone."
+    }
+  },
+  {
+    "id": "overtime",
+    "term": "Overtime",
+    "abbr": "OT",
+    "cat": "rules",
+    "def": {
+      "fr": "Prolongation. En saison régulière : 10 minutes, et chaque équipe a droit à une possession (règle de 2025). En playoffs : périodes de 15 minutes jusqu'à ce qu'il y ait un vainqueur, une possession garantie à chacun.",
+      "en": "Overtime. Regular season: 10 minutes, and each team gets a possession (2025 rule). Playoffs: 15-minute periods until there is a winner, with a guaranteed possession for each team."
+    }
+  },
+  {
+    "id": "bye-week",
+    "term": "Bye Week",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Semaine de repos obligatoire pour chaque équipe pendant la saison régulière.",
+      "en": "Mandatory rest week for each team during the regular season."
+    }
+  },
+  {
+    "id": "draft",
+    "term": "Draft",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Processus annuel de sélection des meilleurs joueurs universitaires. 7 rounds, 32 picks par round.",
+      "en": "Annual selection process for the best college players. 7 rounds, 32 picks per round."
+    }
+  },
+  {
+    "id": "salary-cap",
+    "term": "Salary Cap",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Plafond salarial que chaque équipe ne peut pas dépasser : plus de 250 M$ depuis 2024. Il garantit l'équité entre les équipes.",
+      "en": "Spending limit no team can exceed: over $250M since 2024. It keeps teams on an equal footing."
+    }
+  },
+  {
+    "id": "franchise-tag",
+    "term": "Franchise Tag",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Tag permettant de retenir un joueur pour 1 an à un salaire garanti très élevé.",
+      "en": "Tag allowing a team to keep a player for 1 year at a very high guaranteed salary."
+    }
+  },
+  {
+    "id": "free-agent",
+    "term": "Free Agent",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Joueur dont le contrat est expiré et qui peut signer avec n'importe quelle équipe.",
+      "en": "Player whose contract has expired and who can sign with any team."
+    }
+  },
+  {
+    "id": "trade",
+    "term": "Trade",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Échange de joueurs et/ou de draft picks entre deux équipes.",
+      "en": "Exchange of players and/or draft picks between two teams."
+    }
+  },
+  {
+    "id": "waiver",
+    "term": "Waiver",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Procédure de mise à disponibilité d'un joueur libéré — les autres équipes peuvent le réclamer.",
+      "en": "Process of making a released player available — other teams can claim him."
+    }
+  },
+  {
+    "id": "practice-squad",
+    "term": "Practice Squad",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Groupe d'environ 16 joueurs qui s'entraînent avec l'équipe sans être sur la feuille de match.",
+      "en": "A group of about 16 players who practice with the team without being on the game-day roster."
+    }
+  },
+  {
+    "id": "nfl-combine",
+    "term": "NFL Combine",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Événement pré-Draft à Indianapolis : tests physiques, médicaux et mentaux pour les prospects.",
+      "en": "Pre-Draft event in Indianapolis: physical, medical and mental tests for prospects."
+    }
+  },
+  {
+    "id": "pro-bowl",
+    "term": "Pro Bowl",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Match des étoiles NFL. Joueurs sélectionnés par vote des fans, joueurs et coaches.",
+      "en": "NFL All-Star game. Players selected by vote from fans, players and coaches."
+    }
+  },
+  {
+    "id": "hall-of-fame",
+    "term": "Hall of Fame",
+    "abbr": "HOF",
+    "cat": "biz",
+    "def": {
+      "fr": "Temple de la renommée du football américain, à Canton (Ohio). La plus haute distinction.",
+      "en": "Football's Hall of Fame in Canton, Ohio. The highest individual honor."
+    }
+  },
+  {
+    "id": "playoff",
+    "term": "Playoff",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "Phase éliminatoire post-saison : 14 équipes (7 par conférence) s'affrontent pour le Super Bowl.",
+      "en": "Post-season elimination phase: 14 teams (7 per conference) compete for the Super Bowl."
+    }
+  },
+  {
+    "id": "wild-card",
+    "term": "Wild Card",
+    "abbr": null,
+    "cat": "biz",
+    "def": {
+      "fr": "3 équipes par conférence qualifiées pour les playoffs sans être championnes de division.",
+      "en": "3 teams per conference that qualify for playoffs without winning their division."
+    }
+  },
+  {
+    "id": "audible",
+    "term": "Audible",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Changement de jeu décidé par le QB au dernier moment en lisant la défense.",
+      "en": "Play change decided by the QB at the last moment by reading the defense."
+    }
+  },
+  {
+    "id": "pocket",
+    "term": "Pocket",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Espace protégé par l'OL dans lequel le QB se positionne pour passer.",
+      "en": "Protected space created by the OL in which the QB stands to pass."
+    }
+  },
+  {
+    "id": "scramble",
+    "term": "Scramble",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Course improviste du QB hors de la pocket quand la protection s'effondre.",
+      "en": "Improvised QB run outside the pocket when protection breaks down."
+    }
+  },
+  {
+    "id": "spread-offense",
+    "term": "Spread Offense",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Formation offensive utilisant 4-5 WR pour étirer la défense sur toute la largeur du terrain.",
+      "en": "Offensive formation using 4-5 WR to stretch the defense across the full field width."
+    }
+  },
+  {
+    "id": "air-raid",
+    "term": "Air Raid",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Système offensif de passes courtes et rapides à haut tempo, créé par Hal Mumme et Mike Leach.",
+      "en": "Offensive system of quick, short passes at high tempo, created by Hal Mumme and Mike Leach."
+    }
+  },
+  {
+    "id": "west-coast-offense",
+    "term": "West Coast Offense",
+    "abbr": null,
+    "cat": "off",
+    "def": {
+      "fr": "Système de Bill Walsh basé sur passes courtes précises pour substituer la course — révolutionnaire.",
+      "en": "Bill Walsh's system using precise short passes to substitute running — revolutionary."
+    }
+  }
+]

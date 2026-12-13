@@ -1,0 +1,299 @@
+[
+  {
+    "number": "XXVIII",
+    "year": 1994,
+    "winner": "Dallas Cowboys",
+    "loser": "Buffalo Bills",
+    "score": "30-13",
+    "mvp": "Emmitt Smith (RB)",
+    "venue": "Atlanta, GA"
+  },
+  {
+    "number": "XXIX",
+    "year": 1995,
+    "winner": "San Francisco 49ers",
+    "loser": "San Diego Chargers",
+    "score": "49-26",
+    "mvp": "Steve Young (QB)",
+    "venue": "Miami, FL"
+  },
+  {
+    "number": "XXX",
+    "year": 1996,
+    "winner": "Dallas Cowboys",
+    "loser": "Pittsburgh Steelers",
+    "score": "27-17",
+    "mvp": "Larry Brown (CB)",
+    "venue": "Tempe, AZ"
+  },
+  {
+    "number": "XXXI",
+    "year": 1997,
+    "winner": "Green Bay Packers",
+    "loser": "New England Patriots",
+    "score": "35-21",
+    "mvp": "Desmond Howard (KR)",
+    "venue": "New Orleans, LA"
+  },
+  {
+    "number": "XXXII",
+    "year": 1998,
+    "winner": "Denver Broncos",
+    "loser": "Green Bay Packers",
+    "score": "31-24",
+    "mvp": "Terrell Davis (RB)",
+    "venue": "San Diego, CA"
+  },
+  {
+    "number": "XXXIII",
+    "year": 1999,
+    "winner": "Denver Broncos",
+    "loser": "Atlanta Falcons",
+    "score": "34-19",
+    "mvp": "John Elway (QB)",
+    "venue": "Miami, FL"
+  },
+  {
+    "number": "XXXIV",
+    "year": 2000,
+    "winner": "St. Louis Rams",
+    "loser": "Tennessee Titans",
+    "score": "23-16",
+    "mvp": "Kurt Warner (QB)",
+    "venue": "Atlanta, GA"
+  },
+  {
+    "number": "XXXV",
+    "year": 2001,
+    "winner": "Baltimore Ravens",
+    "loser": "New York Giants",
+    "score": "34-7",
+    "mvp": "Ray Lewis (LB)",
+    "venue": "Tampa, FL"
+  },
+  {
+    "number": "XXXVI",
+    "year": 2002,
+    "winner": "New England Patriots",
+    "loser": "St. Louis Rams",
+    "score": "20-17",
+    "mvp": "Tom Brady (QB)",
+    "venue": "New Orleans, LA"
+  },
+  {
+    "number": "XXXVII",
+    "year": 2003,
+    "winner": "Tampa Bay Buccaneers",
+    "loser": "Oakland Raiders",
+    "score": "48-21",
+    "mvp": "Dexter Jackson (S)",
+    "venue": "San Diego, CA"
+  },
+  {
+    "number": "XXXVIII",
+    "year": 2004,
+    "winner": "New England Patriots",
+    "loser": "Carolina Panthers",
+    "score": "32-29",
+    "mvp": "Tom Brady (QB)",
+    "venue": "Houston, TX"
+  },
+  {
+    "number": "XXXIX",
+    "year": 2005,
+    "winner": "New England Patriots",
+    "loser": "Philadelphia Eagles",
+    "score": "24-21",
+    "mvp": "Deion Branch (WR)",
+    "venue": "Jacksonville, FL"
+  },
+  {
+    "number": "XL",
+    "year": 2006,
+    "winner": "Pittsburgh Steelers",
+    "loser": "Seattle Seahawks",
+    "score": "21-10",
+    "mvp": "Hines Ward (WR)",
+    "venue": "Detroit, MI"
+  },
+  {
+    "number": "XLI",
+    "year": 2007,
+    "winner": "Indianapolis Colts",
+    "loser": "Chicago Bears",
+    "score": "29-17",
+    "mvp": "Peyton Manning (QB)",
+    "venue": "Miami, FL"
+  },
+  {
+    "number": "XLII",
+    "year": 2008,
+    "winner": "New York Giants",
+    "loser": "New England Patriots",
+    "score": "17-14",
+    "mvp": "Eli Manning (QB)",
+    "venue": "Glendale, AZ"
+  },
+  {
+    "number": "XLIII",
+    "year": 2009,
+    "winner": "Pittsburgh Steelers",
+    "loser": "Arizona Cardinals",
+    "score": "27-23",
+    "mvp": "Santonio Holmes (WR)",
+    "venue": "Tampa, FL"
+  },
+  {
+    "number": "XLIV",
+    "year": 2010,
+    "winner": "New Orleans Saints",
+    "loser": "Indianapolis Colts",
+    "score": "31-17",
+    "mvp": "Drew Brees (QB)",
+    "venue": "Miami, FL"
+  },
+  {
+    "number": "XLV",
+    "year": 2011,
+    "winner": "Green Bay Packers",
+    "loser": "Pittsburgh Steelers",
+    "score": "31-25",
+    "mvp": "Aaron Rodgers (QB)",
+    "venue": "Dallas, TX"
+  },
+  {
+    "number": "XLVI",
+    "year": 2012,
+    "winner": "New York Giants",
+    "loser": "New England Patriots",
+    "score": "21-17",
+    "mvp": "Eli Manning (QB)",
+    "venue": "Indianapolis, IN"
+  },
+  {
+    "number": "XLVII",
+    "year": 2013,
+    "winner": "Baltimore Ravens",
+    "loser": "San Francisco 49ers",
+    "score": "34-31",
+    "mvp": "Joe Flacco (QB)",
+    "venue": "New Orleans, LA"
+  },
+  {
+    "number": "XLVIII",
+    "year": 2014,
+    "winner": "Seattle Seahawks",
+    "loser": "Denver Broncos",
+    "score": "43-8",
+    "mvp": "Malcolm Smith (LB)",
+    "venue": "E. Rutherford, NJ"
+  },
+  {
+    "number": "XLIX",
+    "year": 2015,
+    "winner": "New England Patriots",
+    "loser": "Seattle Seahawks",
+    "score": "28-24",
+    "mvp": "Tom Brady (QB)",
+    "venue": "Glendale, AZ"
+  },
+  {
+    "number": "50",
+    "year": 2016,
+    "winner": "Denver Broncos",
+    "loser": "Carolina Panthers",
+    "score": "24-10",
+    "mvp": "Von Miller (LB)",
+    "venue": "Santa Clara, CA"
+  },
+  {
+    "number": "LI",
+    "year": 2017,
+    "winner": "New England Patriots",
+    "loser": "Atlanta Falcons",
+    "score": "34-28",
+    "mvp": "Tom Brady (QB)",
+    "venue": "Houston, TX"
+  },
+  {
+    "number": "LII",
+    "year": 2018,
+    "winner": "Philadelphia Eagles",
+    "loser": "New England Patriots",
+    "score": "41-33",
+    "mvp": "Nick Foles (QB)",
+    "venue": "Minneapolis, MN"
+  },
+  {
+    "number": "LIII",
+    "year": 2019,
+    "winner": "New England Patriots",
+    "loser": "Los Angeles Rams",
+    "score": "13-3",
+    "mvp": "Julian Edelman (WR)",
+    "venue": "Atlanta, GA"
+  },
+  {
+    "number": "LIV",
+    "year": 2020,
+    "winner": "Kansas City Chiefs",
+    "loser": "San Francisco 49ers",
+    "score": "31-20",
+    "mvp": "Patrick Mahomes (QB)",
+    "venue": "Miami, FL"
+  },
+  {
+    "number": "LV",
+    "year": 2021,
+    "winner": "Tampa Bay Buccaneers",
+    "loser": "Kansas City Chiefs",
+    "score": "31-9",
+    "mvp": "Tom Brady (QB)",
+    "venue": "Tampa, FL"
+  },
+  {
+    "number": "LVI",
+    "year": 2022,
+    "winner": "Los Angeles Rams",
+    "loser": "Cincinnati Bengals",
+    "score": "23-20",
+    "mvp": "Cooper Kupp (WR)",
+    "venue": "Inglewood, CA"
+  },
+  {
+    "number": "LVII",
+    "year": 2023,
+    "winner": "Kansas City Chiefs",
+    "loser": "Philadelphia Eagles",
+    "score": "38-35",
+    "mvp": "Patrick Mahomes (QB)",
+    "venue": "Glendale, AZ"
+  },
+  {
+    "number": "LVIII",
+    "year": 2024,
+    "winner": "Kansas City Chiefs",
+    "loser": "San Francisco 49ers",
+    "score": "25-22 OT",
+    "mvp": "Patrick Mahomes (QB)",
+    "venue": "Las Vegas, NV"
+  },
+  {
+    "number": "LIX",
+    "year": 2025,
+    "winner": "Philadelphia Eagles",
+    "loser": "Kansas City Chiefs",
+    "score": "40-22",
+    "mvp": "Jalen Hurts (QB)",
+    "venue": "New Orleans, LA"
+  },
+  {
+    "number": "LX",
+    "year": 2026,
+    "winner": "Seattle Seahawks",
+    "loser": "New England Patriots",
+    "score": "29-13",
+    "mvp": "Kenneth Walker III (RB)",
+    "venue": "Santa Clara, CA"
+  }
+]

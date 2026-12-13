@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "NE",
+    "slug": "ne",
+    "name": "New England Patriots",
+    "city": "Foxborough, MA",
+    "conf": "AFC",
+    "div": "East",
+    "colors": [
+      "#002244",
+      "#C60C30"
+    ],
+    "stadium": "Gillette Stadium",
+    "capacity": 65878,
+    "founded": 1960,
+    "superBowls": 6,
+    "owner": "Robert Kraft",
+    "coach": "Mike Vrabel",
+    "lat": 42.09,
+    "lon": -71.26,
+    "bio": {
+      "fr": "La franchise la plus dominante des années 2000-2010 avec Brady/Belichick — 6 Super Bowls en 20 ans.",
+      "en": "Most dominant franchise of the 2000s-2010s with Brady/Belichick — 6 Super Bowls in 20 years."
+    },
+    "keyPlayers": [
+      {
+        "n": "Tom Brady",
+        "pos": "QB",
+        "s": {
+          "fr": "7 Super Bowls, 89 214 yards",
+          "en": "7 Super Bowls, 89,214 yards"
+        }
+      },
+      {
+        "n": "Randy Moss",
+        "pos": "WR",
+        "s": {
+          "fr": "23 TD en 2007",
+          "en": "23 TDs in 2007"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2002,
+        "t": {
+          "fr": "SB XXXVI : 1ère victoire Brady/Belichick",
+          "en": "SB XXXVI: Brady/Belichick 1st title"
+        }
+      },
+      {
+        "yr": 2007,
+        "t": {
+          "fr": "Saison parfaite 16-0",
+          "en": "Perfect 16-0 season"
+        }
+      },
+      {
+        "yr": 2017,
+        "t": {
+          "fr": "SB LI : remontée 28-3 vs Falcons",
+          "en": "SB LI: 28-3 comeback vs Falcons"
+        }
+      }
+    ]
+  },
+  {
+    "id": "BUF",
+    "slug": "buf",
+    "name": "Buffalo Bills",
+    "city": "Orchard Park, NY",
+    "conf": "AFC",
+    "div": "East",
+    "colors": [
+      "#00338D",
+      "#C60C30"
+    ],
+    "stadium": "Highmark Stadium",
+    "capacity": 71608,
+    "founded": 1960,
+    "superBowls": 0,
+    "owner": "Terry Pegula",
+    "coach": "Joe Brady",
+    "lat": 42.77,
+    "lon": -78.79,
+    "bio": {
+      "fr": "4 Super Bowls consécutifs (1991-94) sans jamais gagner. Josh Allen relance la franchise.",
+      "en": "4 consecutive Super Bowls (1991-94) without winning. Josh Allen revives the franchise."
+    },
+    "keyPlayers": [
+      {
+        "n": "Josh Allen",
+        "pos": "QB",
+        "s": {
+          "fr": "Plus de 40 TD par saison",
+          "en": "40+ TDs per season"
+        }
+      },
+      {
+        "n": "Jim Kelly",
+        "pos": "QB",
+        "s": {
+          "fr": "Membre du Hall of Fame",
+          "en": "Hall of Famer"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1991,
+        "t": {
+          "fr": "4 Super Bowls d'affilée (saisons 1990 à 1993), un exploit unique",
+          "en": "4 straight Super Bowls (1990-1993 seasons), a unique feat"
+        }
+      }
+    ]
+  },
+  {
+    "id": "MIA",
+    "slug": "mia",
+    "name": "Miami Dolphins",
+    "city": "Miami, FL",
+    "conf": "AFC",
+    "div": "East",
+    "colors": [
+      "#008E97",
+      "#FC4C02"
+    ],
+    "stadium": "Hard Rock Stadium",
+    "capacity": 65326,
+    "founded": 1966,
+    "superBowls": 2,
+    "owner": "Stephen Ross",
+    "coach": "Jeff Hafley",
+    "lat": 25.96,
+    "lon": -80.24,
+    "bio": {
+      "fr": "Seule équipe à avoir réalisé une saison parfaite (17-0, 1972).",
+      "en": "Only team to complete a perfect season (17-0, 1972)."
+    },
+    "keyPlayers": [
+      {
+        "n": "Dan Marino",
+        "pos": "QB",
+        "s": {
+          "fr": "61 361 yards, 420 TD",
+          "en": "61,361 yards, 420 TDs"
+        }
+      },
+      {
+        "n": "Larry Csonka",
+        "pos": "RB",
+        "s": {
+          "fr": "2 Super Bowls gagnés",
+          "en": "2x Super Bowl champion"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1972,
+        "t": {
+          "fr": "Saison parfaite 17-0 — unique dans l'histoire",
+          "en": "Perfect 17-0 season — unique in history"
+        }
+      }
+    ]
+  },
+  {
+    "id": "NYJ",
+    "slug": "nyj",
+    "name": "New York Jets",
+    "city": "E. Rutherford, NJ",
+    "conf": "AFC",
+    "div": "East",
+    "colors": [
+      "#125740",
+      "#FFFFFF"
+    ],
+    "stadium": "MetLife Stadium",
+    "capacity": 82500,
+    "founded": 1960,
+    "superBowls": 1,
+    "owner": "Woody Johnson",
+    "coach": "Aaron Glenn",
+    "lat": 40.81,
+    "lon": -74.07,
+    "bio": {
+      "fr": "1 Super Bowl (III, 1969). Joe Namath a osé garantir la victoire — et l'a obtenue.",
+      "en": "1 Super Bowl (III, 1969). Joe Namath guaranteed victory — and delivered."
+    },
+    "keyPlayers": [
+      {
+        "n": "Joe Namath",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du SB III, victoire garantie",
+          "en": "SB III MVP, guaranteed the win"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1969,
+        "t": {
+          "fr": "Namath : garantit la victoire au SB III",
+          "en": "Namath guarantees SB III victory"
+        }
+      }
+    ]
+  },
+  {
+    "id": "KC",
+    "slug": "kc",
+    "name": "Kansas City Chiefs",
+    "city": "Kansas City, MO",
+    "conf": "AFC",
+    "div": "West",
+    "colors": [
+      "#E31837",
+      "#FFB81C"
+    ],
+    "stadium": "Arrowhead Stadium",
+    "capacity": 76416,
+    "founded": 1960,
+    "superBowls": 4,
+    "owner": "Clark Hunt",
+    "coach": "Andy Reid",
+    "lat": 39.05,
+    "lon": -94.48,
+    "bio": {
+      "fr": "Franchise dominante des années 2020 avec Mahomes et Reid : 3 titres en 5 ans, 4 au total.",
+      "en": "Dominant franchise of the 2020s with Mahomes and Reid: 3 titles in 5 years, 4 overall."
+    },
+    "keyPlayers": [
+      {
+        "n": "Patrick Mahomes",
+        "pos": "QB",
+        "s": {
+          "fr": "3 fois MVP du Super Bowl, 50 TD en 2018",
+          "en": "3x Super Bowl MVP, 50 TDs in 2018"
+        }
+      },
+      {
+        "n": "Travis Kelce",
+        "pos": "TE",
+        "s": {
+          "fr": "Plus de 12 000 yards en carrière",
+          "en": "12,000+ career yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2020,
+        "t": {
+          "fr": "SB LIV : 1er titre de Mahomes contre les 49ers",
+          "en": "SB LIV: Mahomes' first title vs the 49ers"
+        }
+      },
+      {
+        "yr": 2024,
+        "t": {
+          "fr": "SB LVIII : 3e titre en 5 ans, gagné en prolongation",
+          "en": "SB LVIII: 3rd title in 5 years, won in overtime"
+        }
+      }
+    ]
+  },
+  {
+    "id": "LV",
+    "slug": "lv",
+    "name": "Las Vegas Raiders",
+    "city": "Las Vegas, NV",
+    "conf": "AFC",
+    "div": "West",
+    "colors": [
+      "#000000",
+      "#A5ACAF"
+    ],
+    "stadium": "Allegiant Stadium",
+    "capacity": 61000,
+    "founded": 1960,
+    "superBowls": 3,
+    "owner": "Mark Davis",
+    "coach": "Klint Kubiak",
+    "lat": 36.09,
+    "lon": -115.18,
+    "bio": {
+      "fr": "Franchise légendaire d'Oakland. 3 Super Bowls. La Raider Nation parmi les plus ferventes.",
+      "en": "Legendary Oakland franchise. 3 Super Bowls. Raider Nation among the most fervent."
+    },
+    "keyPlayers": [
+      {
+        "n": "Marcus Allen",
+        "pos": "RB",
+        "s": {
+          "fr": "MVP du SB XVIII, 191 yards",
+          "en": "SB XVIII MVP, 191 yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1984,
+        "t": {
+          "fr": "Marcus Allen : course légendaire 74 yds au SB",
+          "en": "Marcus Allen: legendary 74-yd SB run"
+        }
+      }
+    ]
+  },
+  {
+    "id": "LAC",
+    "slug": "lac",
+    "name": "Los Angeles Chargers",
+    "city": "Inglewood, CA",
+    "conf": "AFC",
+    "div": "West",
+    "colors": [
+      "#0080C6",
+      "#FFC20E"
+    ],
+    "stadium": "SoFi Stadium",
+    "capacity": 70240,
+    "founded": 1960,
+    "superBowls": 0,
+    "owner": "Dean Spanos",
+    "coach": "Jim Harbaugh",
+    "lat": 33.95,
+    "lon": -118.34,
+    "bio": {
+      "fr": "Franchise historique avec LaDainian Tomlinson et Philip Rivers. 0 Super Bowl.",
+      "en": "Historic franchise with LaDainian Tomlinson and Philip Rivers. 0 Super Bowls."
+    },
+    "keyPlayers": [
+      {
+        "n": "LaDainian Tomlinson",
+        "pos": "RB",
+        "s": {
+          "fr": "31 TD et MVP en 2006",
+          "en": "31 TDs and MVP in 2006"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2006,
+        "t": {
+          "fr": "Tomlinson : 1 815 yards au sol et 31 TD, MVP de la saison",
+          "en": "Tomlinson: 1,815 rushing yards and 31 TDs, league MVP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "DEN",
+    "slug": "den",
+    "name": "Denver Broncos",
+    "city": "Denver, CO",
+    "conf": "AFC",
+    "div": "West",
+    "colors": [
+      "#FB4F14",
+      "#002244"
+    ],
+    "stadium": "Empower Field at Mile High",
+    "capacity": 76125,
+    "founded": 1960,
+    "superBowls": 3,
+    "owner": "Rob Walton",
+    "coach": "Sean Payton",
+    "lat": 39.74,
+    "lon": -105.02,
+    "bio": {
+      "fr": "3 Super Bowls — Elway (2x) et Manning (1x). La 'No Fly Zone' de 2015 est légendaire.",
+      "en": "3 Super Bowls — Elway (2x) and Manning (1x). The 2015 'No Fly Zone' is legendary."
+    },
+    "keyPlayers": [
+      {
+        "n": "John Elway",
+        "pos": "QB",
+        "s": {
+          "fr": "2 Super Bowls gagnés",
+          "en": "2x Super Bowl champion"
+        }
+      },
+      {
+        "n": "Peyton Manning",
+        "pos": "QB",
+        "s": {
+          "fr": "55 TD en 2013, record",
+          "en": "55 TDs in 2013, record"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1998,
+        "t": {
+          "fr": "SB XXXII : Elway 1er titre",
+          "en": "SB XXXII: Elway's 1st title"
+        }
+      },
+      {
+        "yr": 2015,
+        "t": {
+          "fr": "No Fly Zone + SB 50",
+          "en": "No Fly Zone + SB 50"
+        }
+      }
+    ]
+  },
+  {
+    "id": "BAL",
+    "slug": "bal",
+    "name": "Baltimore Ravens",
+    "city": "Baltimore, MD",
+    "conf": "AFC",
+    "div": "North",
+    "colors": [
+      "#241773",
+      "#9E7C0C"
+    ],
+    "stadium": "M&T Bank Stadium",
+    "capacity": 71008,
+    "founded": 1996,
+    "superBowls": 2,
+    "owner": "Steve Bisciotti",
+    "coach": "Jesse Minter",
+    "lat": 39.28,
+    "lon": -76.62,
+    "bio": {
+      "fr": "2 Super Bowls. Ray Lewis, légende défensive. Lamar Jackson révolutionne le poste de QB.",
+      "en": "2 Super Bowls. Ray Lewis, defensive legend. Lamar Jackson revolutionizes the QB position."
+    },
+    "keyPlayers": [
+      {
+        "n": "Ray Lewis",
+        "pos": "LB",
+        "s": {
+          "fr": "MVP du Super Bowl, Hall of Fame",
+          "en": "Super Bowl MVP, Hall of Famer"
+        }
+      },
+      {
+        "n": "Lamar Jackson",
+        "pos": "QB",
+        "s": {
+          "fr": "2 fois MVP de la saison",
+          "en": "2x league MVP"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2001,
+        "t": {
+          "fr": "SB XXXV : Ray Lewis MVP",
+          "en": "SB XXXV: Ray Lewis MVP"
+        }
+      },
+      {
+        "yr": 2019,
+        "t": {
+          "fr": "Lamar Jackson : MVP unanime",
+          "en": "Lamar Jackson: unanimous MVP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "PIT",
+    "slug": "pit",
+    "name": "Pittsburgh Steelers",
+    "city": "Pittsburgh, PA",
+    "conf": "AFC",
+    "div": "North",
+    "colors": [
+      "#FFB612",
+      "#101820"
+    ],
+    "stadium": "Acrisure Stadium",
+    "capacity": 68400,
+    "founded": 1933,
+    "superBowls": 6,
+    "owner": "Art Rooney II",
+    "coach": "Mike McCarthy",
+    "lat": 40.45,
+    "lon": -80.02,
+    "bio": {
+      "fr": "6 Super Bowls, franchise la plus titrée avec les Patriots.",
+      "en": "6 Super Bowls, most decorated franchise with the Patriots."
+    },
+    "keyPlayers": [
+      {
+        "n": "Terry Bradshaw",
+        "pos": "QB",
+        "s": {
+          "fr": "4 Super Bowls gagnés",
+          "en": "4x Super Bowl champion"
+        }
+      },
+      {
+        "n": "Jerome Bettis",
+        "pos": "RB",
+        "s": {
+          "fr": "13 662 yards au sol",
+          "en": "13,662 rushing yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1975,
+        "t": {
+          "fr": "Immaculate Reception (1972) + 4 SB en 6 ans",
+          "en": "Immaculate Reception (1972) + 4 SBs in 6 years"
+        }
+      },
+      {
+        "yr": 2009,
+        "t": {
+          "fr": "SB XLIII : catch de Santonio Holmes",
+          "en": "SB XLIII: Santonio Holmes' catch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "CLE",
+    "slug": "cle",
+    "name": "Cleveland Browns",
+    "city": "Cleveland, OH",
+    "conf": "AFC",
+    "div": "North",
+    "colors": [
+      "#311D00",
+      "#FF3C00"
+    ],
+    "stadium": "Huntington Bank Field",
+    "capacity": 67895,
+    "founded": 1946,
+    "superBowls": 0,
+    "owner": "Jimmy Haslam",
+    "coach": "Todd Monken",
+    "lat": 41.51,
+    "lon": -81.7,
+    "bio": {
+      "fr": "Franchise historique. Jim Brown, le plus grand RB. 0 Super Bowl.",
+      "en": "Historic franchise. Jim Brown, the greatest RB. 0 Super Bowls."
+    },
+    "keyPlayers": [
+      {
+        "n": "Jim Brown",
+        "pos": "RB",
+        "s": {
+          "fr": "12 312 yards, retraite au sommet",
+          "en": "12,312 yards, retired at his peak"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1964,
+        "t": {
+          "fr": "Dernier titre NFL des Browns avec Jim Brown",
+          "en": "The Browns' last NFL title, with Jim Brown"
+        }
+      }
+    ]
+  },
+  {
+    "id": "CIN",
+    "slug": "cin",
+    "name": "Cincinnati Bengals",
+    "city": "Cincinnati, OH",
+    "conf": "AFC",
+    "div": "North",
+    "colors": [
+      "#FB4F14",
+      "#000000"
+    ],
+    "stadium": "Paycor Stadium",
+    "capacity": 65515,
+    "founded": 1968,
+    "superBowls": 0,
+    "owner": "Mike Brown",
+    "coach": "Zac Taylor",
+    "lat": 39.1,
+    "lon": -84.52,
+    "bio": {
+      "fr": "Franchise en pleine forme avec Burrow et Chase. 3 Super Bowls perdus (XVI, XXIII, LVI).",
+      "en": "Rising franchise with Burrow and Chase. 3 Super Bowls lost (XVI, XXIII, LVI)."
+    },
+    "keyPlayers": [
+      {
+        "n": "Joe Burrow",
+        "pos": "QB",
+        "s": {
+          "fr": "Super Bowl LVI, Comeback Player of the Year",
+          "en": "Super Bowl LVI, Comeback Player of the Year"
+        }
+      },
+      {
+        "n": "Ja'Marr Chase",
+        "pos": "WR",
+        "s": {
+          "fr": "1 455 yards dès sa saison rookie (2021)",
+          "en": "1,455 yards as a rookie (2021)"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2022,
+        "t": {
+          "fr": "SB LVI : Burrow & Chase en finale",
+          "en": "SB LVI: Burrow & Chase in the final"
+        }
+      }
+    ]
+  },
+  {
+    "id": "HOU",
+    "slug": "hou",
+    "name": "Houston Texans",
+    "city": "Houston, TX",
+    "conf": "AFC",
+    "div": "South",
+    "colors": [
+      "#03202F",
+      "#A71930"
+    ],
+    "stadium": "NRG Stadium",
+    "capacity": 72220,
+    "founded": 2002,
+    "superBowls": 0,
+    "owner": "Cal McNair",
+    "coach": "DeMeco Ryans",
+    "lat": 29.68,
+    "lon": -95.41,
+    "bio": {
+      "fr": "Plus jeune franchise NFL (2002). J.J. Watt, légende défensive. C.J. Stroud en 2023.",
+      "en": "Youngest NFL franchise (2002). J.J. Watt, defensive legend. C.J. Stroud in 2023."
+    },
+    "keyPlayers": [
+      {
+        "n": "J.J. Watt",
+        "pos": "DE",
+        "s": {
+          "fr": "20,5 sacks en 2012, 3 fois meilleur défenseur",
+          "en": "20.5 sacks in 2012, 3x Defensive Player of the Year"
+        }
+      },
+      {
+        "n": "C.J. Stroud",
+        "pos": "QB",
+        "s": {
+          "fr": "4 108 yards en rookie",
+          "en": "4,108 yards as a rookie"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2012,
+        "t": {
+          "fr": "J.J. Watt : 20.5 sacks — DPOY",
+          "en": "J.J. Watt: 20.5 sacks — DPOY"
+        }
+      }
+    ]
+  },
+  {
+    "id": "IND",
+    "slug": "ind",
+    "name": "Indianapolis Colts",
+    "city": "Indianapolis, IN",
+    "conf": "AFC",
+    "div": "South",
+    "colors": [
+      "#002C5F",
+      "#A2AAAD"
+    ],
+    "stadium": "Lucas Oil Stadium",
+    "capacity": 67000,
+    "founded": 1953,
+    "superBowls": 2,
+    "owner": "Jim Irsay",
+    "coach": "Shane Steichen",
+    "lat": 39.76,
+    "lon": -86.16,
+    "bio": {
+      "fr": "2 Super Bowls : le V (1971, à Baltimore) et le XLI (2007) avec Peyton Manning.",
+      "en": "2 Super Bowls: V (1971, in Baltimore) and XLI (2007) with Peyton Manning."
+    },
+    "keyPlayers": [
+      {
+        "n": "Peyton Manning",
+        "pos": "QB",
+        "s": {
+          "fr": "4 fois MVP avec les Colts",
+          "en": "4x MVP with the Colts"
+        }
+      },
+      {
+        "n": "Marvin Harrison",
+        "pos": "WR",
+        "s": {
+          "fr": "1 102 réceptions en carrière",
+          "en": "1,102 career receptions"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2004,
+        "t": {
+          "fr": "Manning : 49 TDs — MVP unanime",
+          "en": "Manning: 49 TDs — unanimous MVP"
+        }
+      },
+      {
+        "yr": 2007,
+        "t": {
+          "fr": "SB XLI : Manning MVP, 29-17",
+          "en": "SB XLI: Manning MVP, 29-17"
+        }
+      }
+    ]
+  },
+  {
+    "id": "TEN",
+    "slug": "ten",
+    "name": "Tennessee Titans",
+    "city": "Nashville, TN",
+    "conf": "AFC",
+    "div": "South",
+    "colors": [
+      "#0C2340",
+      "#4B92DB"
+    ],
+    "stadium": "Nissan Stadium",
+    "capacity": 69143,
+    "founded": 1960,
+    "superBowls": 0,
+    "owner": "Amy Adams Strunk",
+    "coach": "Robert Saleh",
+    "lat": 36.17,
+    "lon": -86.77,
+    "bio": {
+      "fr": "Ex-Oilers. SB XXXIV perdu à 1 yard. Derrick Henry, 2000 yards en 2020.",
+      "en": "Former Oilers. SB XXXIV lost by 1 yard. Derrick Henry, 2,000 yards in 2020."
+    },
+    "keyPlayers": [
+      {
+        "n": "Steve McNair",
+        "pos": "QB",
+        "s": {
+          "fr": "Co-MVP de la saison 2003",
+          "en": "2003 co-MVP"
+        }
+      },
+      {
+        "n": "Derrick Henry",
+        "pos": "RB",
+        "s": {
+          "fr": "2 027 yards en 2020",
+          "en": "2,027 yards in 2020"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2000,
+        "t": {
+          "fr": "SB XXXIV : défaite à 1 yard",
+          "en": "SB XXXIV: 1 yard short"
+        }
+      },
+      {
+        "yr": 2020,
+        "t": {
+          "fr": "Derrick Henry : 2 027 yards, 8e joueur à passer les 2 000",
+          "en": "Derrick Henry: 2,027 yards, 8th player to reach 2,000"
+        }
+      }
+    ]
+  },
+  {
+    "id": "JAX",
+    "slug": "jax",
+    "name": "Jacksonville Jaguars",
+    "city": "Jacksonville, FL",
+    "conf": "AFC",
+    "div": "South",
+    "colors": [
+      "#006778",
+      "#D7A22A"
+    ],
+    "stadium": "EverBank Stadium",
+    "capacity": 67814,
+    "founded": 1995,
+    "superBowls": 0,
+    "owner": "Shad Khan",
+    "coach": "Liam Coen",
+    "lat": 30.32,
+    "lon": -81.64,
+    "bio": {
+      "fr": "Expansion 1995. 2 finales AFC en 5 ans. Trevor Lawrence, QB de la nouvelle génération.",
+      "en": "1995 expansion. 2 AFC title games in 5 years. Trevor Lawrence, next-gen QB."
+    },
+    "keyPlayers": [
+      {
+        "n": "Fred Taylor",
+        "pos": "RB",
+        "s": {
+          "fr": "11 271 yards au sol",
+          "en": "11,271 rushing yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1999,
+        "t": {
+          "fr": "2 finales AFC en 5 ans",
+          "en": "2 AFC Championships in 5 years"
+        }
+      }
+    ]
+  },
+  {
+    "id": "DAL",
+    "slug": "dal",
+    "name": "Dallas Cowboys",
+    "city": "Arlington, TX",
+    "conf": "NFC",
+    "div": "East",
+    "colors": [
+      "#003594",
+      "#869397"
+    ],
+    "stadium": "AT&T Stadium",
+    "capacity": 80000,
+    "founded": 1960,
+    "superBowls": 5,
+    "owner": "Jerry Jones",
+    "coach": "Brian Schottenheimer",
+    "lat": 32.75,
+    "lon": -97.09,
+    "bio": {
+      "fr": "America's Team. 5 Super Bowls. Le trio Aikman, Smith, Irvin dans les années 90.",
+      "en": "America's Team. 5 Super Bowls. The 90s trio of Aikman, Smith and Irvin."
+    },
+    "keyPlayers": [
+      {
+        "n": "Emmitt Smith",
+        "pos": "RB",
+        "s": {
+          "fr": "18 355 yards, record absolu",
+          "en": "18,355 yards, all-time record"
+        }
+      },
+      {
+        "n": "Troy Aikman",
+        "pos": "QB",
+        "s": {
+          "fr": "3 Super Bowls gagnés",
+          "en": "3x Super Bowl champion"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1993,
+        "t": {
+          "fr": "3 SB en 4 ans (92, 93, 95)",
+          "en": "3 SBs in 4 years (92, 93, 95)"
+        }
+      },
+      {
+        "yr": 2009,
+        "t": {
+          "fr": "Ouverture de l'AT&T Stadium, extensible à plus de 100 000 places",
+          "en": "AT&T Stadium opens, expandable beyond 100,000 seats"
+        }
+      }
+    ]
+  },
+  {
+    "id": "PHI",
+    "slug": "phi",
+    "name": "Philadelphia Eagles",
+    "city": "Philadelphia, PA",
+    "conf": "NFC",
+    "div": "East",
+    "colors": [
+      "#004C54",
+      "#A5ACAF"
+    ],
+    "stadium": "Lincoln Financial Field",
+    "capacity": 69596,
+    "founded": 1933,
+    "superBowls": 2,
+    "owner": "Jeffrey Lurie",
+    "coach": "Nick Sirianni",
+    "lat": 39.9,
+    "lon": -75.17,
+    "bio": {
+      "fr": "2 Super Bowls : LII (2018) avec Foles et la « Philly Special », LIX (2025) avec Jalen Hurts.",
+      "en": "2 Super Bowls: LII (2018) with Foles and the \"Philly Special\", LIX (2025) with Jalen Hurts."
+    },
+    "keyPlayers": [
+      {
+        "n": "Nick Foles",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du SB LII, la « Philly Special »",
+          "en": "SB LII MVP, the \"Philly Special\""
+        }
+      },
+      {
+        "n": "Jalen Hurts",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du Super Bowl LIX",
+          "en": "Super Bowl LIX MVP"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2018,
+        "t": {
+          "fr": "SB LII : Foles MVP, Philly Special",
+          "en": "SB LII: Foles MVP, Philly Special"
+        }
+      },
+      {
+        "yr": 2025,
+        "t": {
+          "fr": "SB LIX : 40-22 contre les Chiefs, Jalen Hurts MVP",
+          "en": "SB LIX: 40-22 vs the Chiefs, Jalen Hurts MVP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "NYG",
+    "slug": "nyg",
+    "name": "New York Giants",
+    "city": "E. Rutherford, NJ",
+    "conf": "NFC",
+    "div": "East",
+    "colors": [
+      "#0B2265",
+      "#A71930"
+    ],
+    "stadium": "MetLife Stadium",
+    "capacity": 82500,
+    "founded": 1925,
+    "superBowls": 4,
+    "owner": "John Mara",
+    "coach": "John Harbaugh",
+    "lat": 40.81,
+    "lon": -74.07,
+    "bio": {
+      "fr": "4 SB. Eli Manning a battu les Patriots deux fois. LT, meilleur défenseur ever.",
+      "en": "4 Super Bowls. Eli Manning beat the Patriots twice. LT, greatest defender ever."
+    },
+    "keyPlayers": [
+      {
+        "n": "Eli Manning",
+        "pos": "QB",
+        "s": {
+          "fr": "2 fois MVP du Super Bowl",
+          "en": "2x Super Bowl MVP"
+        }
+      },
+      {
+        "n": "Lawrence Taylor",
+        "pos": "LB",
+        "s": {
+          "fr": "Souvent cité comme le meilleur LB de l'histoire",
+          "en": "Often called the greatest LB ever"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2008,
+        "t": {
+          "fr": "SB XLII : Tyree's catch, Eli bat les Pats parfaits",
+          "en": "SB XLII: Tyree's catch, Eli beats perfect Pats"
+        }
+      }
+    ]
+  },
+  {
+    "id": "WSH",
+    "slug": "wsh",
+    "name": "Washington Commanders",
+    "city": "Landover, MD",
+    "conf": "NFC",
+    "div": "East",
+    "colors": [
+      "#5A1414",
+      "#FFB612"
+    ],
+    "stadium": "Northwest Stadium",
+    "capacity": 82000,
+    "founded": 1932,
+    "superBowls": 3,
+    "owner": "Josh Harris",
+    "coach": "Dan Quinn",
+    "lat": 38.91,
+    "lon": -76.86,
+    "bio": {
+      "fr": "3 SB dans les années 80 avec Joe Gibbs. Doug Williams, 1er QB Noir champion.",
+      "en": "3 SBs in the 80s with Joe Gibbs. Doug Williams, 1st Black QB to win SB."
+    },
+    "keyPlayers": [
+      {
+        "n": "John Riggins",
+        "pos": "RB",
+        "s": {
+          "fr": "MVP du SB XVII, 166 yards",
+          "en": "SB XVII MVP, 166 yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1988,
+        "t": {
+          "fr": "SB XXII : Doug Williams 1er QB Noir champion",
+          "en": "SB XXII: Doug Williams 1st Black QB to win SB"
+        }
+      }
+    ]
+  },
+  {
+    "id": "SF",
+    "slug": "sf",
+    "name": "San Francisco 49ers",
+    "city": "Santa Clara, CA",
+    "conf": "NFC",
+    "div": "West",
+    "colors": [
+      "#AA0000",
+      "#B3995D"
+    ],
+    "stadium": "Levi's Stadium",
+    "capacity": 68500,
+    "founded": 1946,
+    "superBowls": 5,
+    "owner": "Denise York",
+    "coach": "Kyle Shanahan",
+    "lat": 37.4,
+    "lon": -121.97,
+    "bio": {
+      "fr": "5 SB. La grande dynasty Montana/Rice/Young (80s-90s).",
+      "en": "5 Super Bowls. The great Montana/Rice/Young dynasty (80s-90s)."
+    },
+    "keyPlayers": [
+      {
+        "n": "Jerry Rice",
+        "pos": "WR",
+        "s": {
+          "fr": "22 895 yards, record absolu",
+          "en": "22,895 yards, all-time record"
+        }
+      },
+      {
+        "n": "Joe Montana",
+        "pos": "QB",
+        "s": {
+          "fr": "4 Super Bowls, 3 fois MVP du Super Bowl",
+          "en": "4 Super Bowls, 3x Super Bowl MVP"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1982,
+        "t": {
+          "fr": "« The Catch » de Dwight Clark en finale NFC contre Dallas",
+          "en": "Dwight Clark's \"The Catch\" in the NFC Championship vs Dallas"
+        }
+      },
+      {
+        "yr": 1995,
+        "t": {
+          "fr": "SB XXIX : 6 passes de TD de Steve Young, 5e titre",
+          "en": "SB XXIX: Steve Young throws 6 TDs, 5th title"
+        }
+      }
+    ]
+  },
+  {
+    "id": "SEA",
+    "slug": "sea",
+    "name": "Seattle Seahawks",
+    "city": "Seattle, WA",
+    "conf": "NFC",
+    "div": "West",
+    "colors": [
+      "#002244",
+      "#69BE28"
+    ],
+    "stadium": "Lumen Field",
+    "capacity": 68740,
+    "founded": 1976,
+    "superBowls": 2,
+    "owner": "Famille Khosla",
+    "coach": "Mike Macdonald",
+    "lat": 47.6,
+    "lon": -122.33,
+    "bio": {
+      "fr": "2 Super Bowls : XLVIII (2014) avec la « Legion of Boom », LX (2026) contre les Patriots.",
+      "en": "2 Super Bowls: XLVIII (2014) with the \"Legion of Boom\", LX (2026) vs the Patriots."
+    },
+    "keyPlayers": [
+      {
+        "n": "Russell Wilson",
+        "pos": "QB",
+        "s": {
+          "fr": "Vainqueur du SB XLVIII",
+          "en": "SB XLVIII champion"
+        }
+      },
+      {
+        "n": "Marshawn Lynch",
+        "pos": "RB",
+        "s": {
+          "fr": "« Beast Mode »",
+          "en": "\"Beast Mode\""
+        }
+      },
+      {
+        "n": "Kenneth Walker III",
+        "pos": "RB",
+        "s": {
+          "fr": "MVP du Super Bowl LX",
+          "en": "Super Bowl LX MVP"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2014,
+        "t": {
+          "fr": "SB XLVIII : 43-8 vs Broncos, Legion of Boom",
+          "en": "SB XLVIII: 43-8 vs Broncos, Legion of Boom"
+        }
+      },
+      {
+        "yr": 2026,
+        "t": {
+          "fr": "SB LX : 29-13 contre les Patriots, Kenneth Walker III MVP",
+          "en": "SB LX: 29-13 vs the Patriots, Kenneth Walker III MVP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "LAR",
+    "slug": "lar",
+    "name": "Los Angeles Rams",
+    "city": "Inglewood, CA",
+    "conf": "NFC",
+    "div": "West",
+    "colors": [
+      "#003594",
+      "#FFA300"
+    ],
+    "stadium": "SoFi Stadium",
+    "capacity": 70240,
+    "founded": 1936,
+    "superBowls": 2,
+    "owner": "Stan Kroenke",
+    "coach": "Sean McVay",
+    "lat": 33.95,
+    "lon": -118.34,
+    "bio": {
+      "fr": "2 SB dans 2 villes (STL 2000, LA 2022). The Greatest Show on Turf.",
+      "en": "2 SBs in 2 cities (STL 2000, LA 2022). The Greatest Show on Turf."
+    },
+    "keyPlayers": [
+      {
+        "n": "Kurt Warner",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du SB XXXIV",
+          "en": "SB XXXIV MVP"
+        }
+      },
+      {
+        "n": "Cooper Kupp",
+        "pos": "WR",
+        "s": {
+          "fr": "MVP du SB LVI, triple couronne en 2021",
+          "en": "SB LVI MVP, 2021 triple crown"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2000,
+        "t": {
+          "fr": "SB XXXIV : Warner MVP",
+          "en": "SB XXXIV: Warner MVP"
+        }
+      },
+      {
+        "yr": 2022,
+        "t": {
+          "fr": "SB LVI : Stafford + Kupp, 23-20",
+          "en": "SB LVI: Stafford + Kupp, 23-20"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ARI",
+    "slug": "ari",
+    "name": "Arizona Cardinals",
+    "city": "Glendale, AZ",
+    "conf": "NFC",
+    "div": "West",
+    "colors": [
+      "#97233F",
+      "#FFB612"
+    ],
+    "stadium": "State Farm Stadium",
+    "capacity": 63400,
+    "founded": 1898,
+    "superBowls": 0,
+    "owner": "Michael Bidwill",
+    "coach": "Mike LaFleur",
+    "lat": 33.53,
+    "lon": -112.26,
+    "bio": {
+      "fr": "Plus ancienne franchise NFL (1898). 0 SB gagné. Larry Fitzgerald, 17 492 yards.",
+      "en": "Oldest NFL franchise (1898). 0 Super Bowls won. Larry Fitzgerald, 17,492 yards."
+    },
+    "keyPlayers": [
+      {
+        "n": "Larry Fitzgerald",
+        "pos": "WR",
+        "s": {
+          "fr": "17 492 yards, 2e de l'histoire",
+          "en": "17,492 yards, 2nd all time"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2009,
+        "t": {
+          "fr": "SB XLIII : défaite 27-23 vs Steelers",
+          "en": "SB XLIII: 27-23 loss vs Steelers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "CHI",
+    "slug": "chi",
+    "name": "Chicago Bears",
+    "city": "Chicago, IL",
+    "conf": "NFC",
+    "div": "North",
+    "colors": [
+      "#0B162A",
+      "#C83803"
+    ],
+    "stadium": "Soldier Field",
+    "capacity": 61500,
+    "founded": 1920,
+    "superBowls": 1,
+    "owner": "George McCaskey",
+    "coach": "Ben Johnson",
+    "lat": 41.86,
+    "lon": -87.62,
+    "bio": {
+      "fr": "1 SB (XX, 1985). Les Monsters of the Midway. Walter Payton, symbole absolu.",
+      "en": "1 Super Bowl (XX, 1985). The Monsters of the Midway. Walter Payton, the ultimate symbol."
+    },
+    "keyPlayers": [
+      {
+        "n": "Walter Payton",
+        "pos": "RB",
+        "s": {
+          "fr": "16 726 yards au sol",
+          "en": "16,726 rushing yards"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1986,
+        "t": {
+          "fr": "SB XX : 46-10, défense 46 légendaire",
+          "en": "SB XX: 46-10, legendary 46 defense"
+        }
+      }
+    ]
+  },
+  {
+    "id": "GB",
+    "slug": "gb",
+    "name": "Green Bay Packers",
+    "city": "Green Bay, WI",
+    "conf": "NFC",
+    "div": "North",
+    "colors": [
+      "#203731",
+      "#FFB612"
+    ],
+    "stadium": "Lambeau Field",
+    "capacity": 81441,
+    "founded": 1919,
+    "superBowls": 4,
+    "owner": "Green Bay Packers, Inc.",
+    "coach": "Matt LaFleur",
+    "lat": 44.5,
+    "lon": -88.06,
+    "bio": {
+      "fr": "Seule franchise NFL détenue par ses fans : plus de 500 000 actionnaires. 4 Super Bowls. Starr, Favre, Rodgers.",
+      "en": "The only fan-owned NFL franchise: over 500,000 shareholders. 4 Super Bowls. Starr, Favre, Rodgers."
+    },
+    "keyPlayers": [
+      {
+        "n": "Brett Favre",
+        "pos": "QB",
+        "s": {
+          "fr": "Vainqueur du SB XXXI",
+          "en": "SB XXXI champion"
+        }
+      },
+      {
+        "n": "Aaron Rodgers",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du SB XLV, 4 fois MVP de la saison",
+          "en": "SB XLV MVP, 4x league MVP"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 1967,
+        "t": {
+          "fr": "Ice Bowl : environ -25 °C à Lambeau, victoire 21-17",
+          "en": "Ice Bowl: about -13 °F at Lambeau, 21-17 win"
+        }
+      },
+      {
+        "yr": 2011,
+        "t": {
+          "fr": "SB XLV : Rodgers MVP, 31-25",
+          "en": "SB XLV: Rodgers MVP, 31-25"
+        }
+      }
+    ]
+  },
+  {
+    "id": "MIN",
+    "slug": "min",
+    "name": "Minnesota Vikings",
+    "city": "Minneapolis, MN",
+    "conf": "NFC",
+    "div": "North",
+    "colors": [
+      "#4F2683",
+      "#FFC62F"
+    ],
+    "stadium": "U.S. Bank Stadium",
+    "capacity": 66860,
+    "founded": 1961,
+    "superBowls": 0,
+    "owner": "Zygi Wilf",
+    "coach": "Kevin O'Connell",
+    "lat": 44.97,
+    "lon": -93.26,
+    "bio": {
+      "fr": "4 Super Bowls joués, aucun gagné. Randy Moss, Adrian Peterson. Toujours en quête du titre.",
+      "en": "4 Super Bowls played, none won. Randy Moss, Adrian Peterson. Still chasing the title."
+    },
+    "keyPlayers": [
+      {
+        "n": "Randy Moss",
+        "pos": "WR",
+        "s": {
+          "fr": "23 TD en 2007 avec New England",
+          "en": "23 TDs in 2007 with New England"
+        }
+      },
+      {
+        "n": "Adrian Peterson",
+        "pos": "RB",
+        "s": {
+          "fr": "2 097 yards en 2012",
+          "en": "2,097 yards in 2012"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2018,
+        "t": {
+          "fr": "Minneapolis Miracle : TD 61 yds de Diggs",
+          "en": "Minneapolis Miracle: Diggs 61-yd TD"
+        }
+      }
+    ]
+  },
+  {
+    "id": "DET",
+    "slug": "det",
+    "name": "Detroit Lions",
+    "city": "Detroit, MI",
+    "conf": "NFC",
+    "div": "North",
+    "colors": [
+      "#0076B6",
+      "#B0B7BC"
+    ],
+    "stadium": "Ford Field",
+    "capacity": 65000,
+    "founded": 1930,
+    "superBowls": 0,
+    "owner": "Sheila Ford Hamp",
+    "coach": "Dan Campbell",
+    "lat": 42.34,
+    "lon": -83.05,
+    "bio": {
+      "fr": "Barry Sanders, légende absolue. Renaissance sous Dan Campbell.",
+      "en": "Barry Sanders, an absolute legend. Renaissance under Dan Campbell."
+    },
+    "keyPlayers": [
+      {
+        "n": "Barry Sanders",
+        "pos": "RB",
+        "s": {
+          "fr": "15 269 yards, retraite avant le record",
+          "en": "15,269 yards, retired before the record"
+        }
+      },
+      {
+        "n": "Calvin Johnson",
+        "pos": "WR",
+        "s": {
+          "fr": "1 964 yards en 2012, record sur une saison",
+          "en": "1,964 yards in 2012, single-season record"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2024,
+        "t": {
+          "fr": "1re finale NFC depuis la saison 1991",
+          "en": "First NFC Championship game since the 1991 season"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ATL",
+    "slug": "atl",
+    "name": "Atlanta Falcons",
+    "city": "Atlanta, GA",
+    "conf": "NFC",
+    "div": "South",
+    "colors": [
+      "#A71930",
+      "#000000"
+    ],
+    "stadium": "Mercedes-Benz Stadium",
+    "capacity": 71000,
+    "founded": 1966,
+    "superBowls": 0,
+    "owner": "Arthur Blank",
+    "coach": "Kevin Stefanski",
+    "lat": 33.76,
+    "lon": -84.4,
+    "bio": {
+      "fr": "0 SB. La collapse de 2017 (menaient 28-3) reste la plus grande remontée de l'histoire.",
+      "en": "0 Super Bowls. The 2017 collapse (led 28-3) remains the greatest comeback ever."
+    },
+    "keyPlayers": [
+      {
+        "n": "Michael Vick",
+        "pos": "QB",
+        "s": {
+          "fr": "1er QB à 1 000 yards à la course",
+          "en": "First QB with 1,000 rushing yards"
+        }
+      },
+      {
+        "n": "Julio Jones",
+        "pos": "WR",
+        "s": {
+          "fr": "1 871 yards en 2015, record du club",
+          "en": "1,871 yards in 2015, team record"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2017,
+        "t": {
+          "fr": "SB LI : mènent 28-3, renversés en OT",
+          "en": "SB LI: led 28-3, reversed in OT"
+        }
+      }
+    ]
+  },
+  {
+    "id": "CAR",
+    "slug": "car",
+    "name": "Carolina Panthers",
+    "city": "Charlotte, NC",
+    "conf": "NFC",
+    "div": "South",
+    "colors": [
+      "#0085CA",
+      "#101820"
+    ],
+    "stadium": "Bank of America Stadium",
+    "capacity": 74455,
+    "founded": 1995,
+    "superBowls": 0,
+    "owner": "David Tepper",
+    "coach": "Dave Canales",
+    "lat": 35.23,
+    "lon": -80.85,
+    "bio": {
+      "fr": "Expansion 1995. 2 SB perdus. Cam Newton MVP 2015.",
+      "en": "1995 expansion. 2 Super Bowls lost. Cam Newton MVP 2015."
+    },
+    "keyPlayers": [
+      {
+        "n": "Cam Newton",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP 2015 : 35 TD à la passe, 10 à la course",
+          "en": "2015 MVP: 35 passing TDs, 10 rushing"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2016,
+        "t": {
+          "fr": "SB 50 : Cam Newton MVP 2015, défaite vs Broncos",
+          "en": "SB 50: Cam Newton 2015 MVP, loss vs Broncos"
+        }
+      }
+    ]
+  },
+  {
+    "id": "NO",
+    "slug": "no",
+    "name": "New Orleans Saints",
+    "city": "New Orleans, LA",
+    "conf": "NFC",
+    "div": "South",
+    "colors": [
+      "#D3BC8D",
+      "#101820"
+    ],
+    "stadium": "Caesars Superdome",
+    "capacity": 73208,
+    "founded": 1967,
+    "superBowls": 1,
+    "owner": "Gayle Benson",
+    "coach": "Kellen Moore",
+    "lat": 29.95,
+    "lon": -90.08,
+    "bio": {
+      "fr": "1 SB (XLIV, 2010). Drew Brees et Payton reconstruisent la ville après Katrina.",
+      "en": "1 Super Bowl (XLIV, 2010). Drew Brees and Payton rebuild after Katrina."
+    },
+    "keyPlayers": [
+      {
+        "n": "Drew Brees",
+        "pos": "QB",
+        "s": {
+          "fr": "80 358 yards, 2e de l'histoire",
+          "en": "80,358 yards, 2nd all time"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2010,
+        "t": {
+          "fr": "SB XLIV : Brees MVP, onside kick décisif",
+          "en": "SB XLIV: Brees MVP, decisive onside kick"
+        }
+      },
+      {
+        "yr": 2011,
+        "t": {
+          "fr": "Brees : 5 476 yards, record de l'époque (battu en 2013)",
+          "en": "Brees: 5,476 yards, a record at the time (broken in 2013)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "TB",
+    "slug": "tb",
+    "name": "Tampa Bay Buccaneers",
+    "city": "Tampa, FL",
+    "conf": "NFC",
+    "div": "South",
+    "colors": [
+      "#D50A0A",
+      "#FF7900"
+    ],
+    "stadium": "Raymond James Stadium",
+    "capacity": 65890,
+    "founded": 1976,
+    "superBowls": 2,
+    "owner": "Glazer Family",
+    "coach": "Todd Bowles",
+    "lat": 27.98,
+    "lon": -82.5,
+    "bio": {
+      "fr": "2 SB. En 2021 : Tom Brady à 43 ans gagne avec les Bucs.",
+      "en": "2 Super Bowls. In 2021: Tom Brady at 43 wins with the Bucs."
+    },
+    "keyPlayers": [
+      {
+        "n": "Tom Brady",
+        "pos": "QB",
+        "s": {
+          "fr": "MVP du SB LV à 43 ans",
+          "en": "SB LV MVP at 43"
+        }
+      },
+      {
+        "n": "Warren Sapp",
+        "pos": "DT",
+        "s": {
+          "fr": "Membre du Hall of Fame",
+          "en": "Hall of Famer"
+        }
+      }
+    ],
+    "moments": [
+      {
+        "yr": 2003,
+        "t": {
+          "fr": "SB XXXVII : 48-21 vs Raiders",
+          "en": "SB XXXVII: 48-21 vs Raiders"
+        }
+      },
+      {
+        "yr": 2021,
+        "t": {
+          "fr": "SB LV : Brady 43 ans + 3 TDs",
+          "en": "SB LV: Brady 43 years old + 3 TDs"
+        }
+      }
+    ]
+  }
+]

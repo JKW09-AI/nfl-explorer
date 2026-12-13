@@ -1,0 +1,54 @@
+import Link from 'next/link';
+import { getDict } from '@/lib/i18n';
+
+export default async function Home({ params }) {
+  const { lang } = await params;
+  const t = getDict(lang);
+  const h = t.home;
+  const explore = [
+    { key: 'learn', href: 'apprendre/' },
+    { key: 'teams', href: 'equipes/' },
+    { key: 'season', href: 'saison/' },
+    { key: 'play', href: 'jouer/' },
+  ];
+  return (
+    <>
+      <section className="hero">
+        <h1>{t.siteName}</h1>
+        <p className="muted">{t.tagline}</p>
+        <div className="badges">{h.badges.map(b => <span key={b} className="badge">{b}</span>)}</div>
+      </section>
+
+      <h2>{h.startTitle}</h2>
+      <div className="grid">
+        {h.paths.map(p => (
+          <Link key={p.title} href={`/${lang}/${p.href}`} className="card card-link accent">
+            <h3>{p.title}</h3>
+            <p className="muted">{p.text}</p>
+            <span className="cta">→</span>
+          </Link>
+        ))}
+      </div>
+
+      <h2>{h.newsTitle}</h2>
+      <div className="grid">
+        {h.news.map(n => (
+          <div key={n.title} className="card">
+            <h3>{n.title}</h3>
+            <p className="muted">{n.text}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2>{h.exploreTitle}</h2>
+      <div className="grid">
+        {explore.map(e => (
+          <Link key={e.key} href={`/${lang}/${e.href}`} className="card card-link">
+            <h3>{t.nav[e.key]}</h3>
+            <p className="muted">{h.explore[e.key]}</p>
+          </Link>
+        ))}
+      </div>
+    </>
+  );
+}
