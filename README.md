@@ -2,7 +2,7 @@
 
 Guide bilingue FR/EN pour comprendre la NFL : règles et tactiques par niveau, 32 équipes, saison et playoffs, Super Bowls, lexique et quiz.
 
-Version 0.3, phase 2 de la feuille de route (décembre 2026).
+Version 0.3, phase 3 de la feuille de route (décembre 2026) : la V1 publique.
 
 ## Ce que contient la phase 1
 
@@ -26,9 +26,9 @@ Version 0.3, phase 2 de la feuille de route (décembre 2026).
 | `data/teams.json` | Les 32 équipes : stade, coach, propriétaire, bio, joueurs, moments |
 | `data/super-bowls.json` | Super Bowls depuis 1994 |
 | `data/glossary.json` | Lexique FR/EN |
-| `data/quiz.json` | Questions du quiz |
+| `data/quiz.json` | Questions du quiz, avec leur niveau (`beginner`, `intermediate`, `expert`) |
+| `data/lessons.json` | Les 8 leçons du parcours « Je découvre », avec leurs 3 questions |
 | `data/passers.json` | Meilleurs passeurs de l'histoire |
-
 | `data/standings.json` | Classement de la saison en cours (automatique) |
 | `data/next-games.json` | Prochaine journée (automatique) |
 | `data/leaders.json` | Leaders statistiques de la saison (automatique) |
@@ -36,6 +36,13 @@ Version 0.3, phase 2 de la feuille de route (décembre 2026).
 | `data/rosters.json` | Effectifs actuels et universités (automatique) |
 | `data/colleges.json` | Universités qui fournissent le plus de joueurs (automatique) |
 | `data/meta.json` | Date de la dernière mise à jour (automatique) |
+
+## Nouveautés de la phase 3
+
+- **Parcours « Je découvre »** (`/fr/apprendre/decouvrir/`) : 8 leçons de 3 minutes, 3 questions chacune. La progression est gardée dans le navigateur.
+- **Lexique cliquable** : dans les leçons, la première apparition d'un terme du lexique s'ouvre en fiche au toucher.
+- **Quiz par niveau** (`/fr/jouer/`) : 10 questions tirées au hasard, dont une partie générée depuis les données (divisions, stades, Super Bowls, leaders de la saison).
+- **Kit Super Bowl LXI** (`/fr/super-bowl/`) : page à partager, avec aperçu prévu pour les réseaux (`public/og-super-bowl.png`).
 
 ## Mise à jour automatique (phase 2)
 

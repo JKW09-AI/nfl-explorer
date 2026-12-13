@@ -608,5 +608,135 @@
       "fr": "Système de Bill Walsh basé sur passes courtes précises pour substituer la course — révolutionnaire.",
       "en": "Bill Walsh's system using precise short passes to substitute running — revolutionary."
     }
+  },
+  {
+    "id": "end-zone",
+    "term": "End Zone",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Zone d’en-but, profonde de 10 yards, à chaque bout du terrain. Y amener le ballon, c’est marquer un touchdown.",
+      "en": "The 10-yard-deep scoring area at each end of the field. Getting the ball there scores a touchdown."
+    }
+  },
+  {
+    "id": "snap",
+    "term": "Snap",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Geste qui lance chaque action : le center passe le ballon entre ses jambes au quarterback.",
+      "en": "The move that starts every play: the center hands the ball back between his legs to the quarterback."
+    }
+  },
+  {
+    "id": "line-of-scrimmage",
+    "term": "Line of Scrimmage",
+    "abbr": "LOS",
+    "cat": "rules",
+    "def": {
+      "fr": "Ligne imaginaire où le ballon est posé avant chaque action. Aucun joueur ne doit la franchir avant le snap. À la télé, c’est souvent la ligne bleue.",
+      "en": "The imaginary line where the ball sits before each play. No player may cross it before the snap. On TV it is often the blue line."
+    }
+  },
+  {
+    "id": "extra-point",
+    "term": "Extra Point",
+    "abbr": "PAT",
+    "cat": "rules",
+    "def": {
+      "fr": "Coup de pied tenté juste après un touchdown. Réussi, il rapporte 1 point.",
+      "en": "A kick attempted right after a touchdown. If good, it is worth 1 point."
+    }
+  },
+  {
+    "id": "timeout",
+    "term": "Timeout",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Temps mort : chaque équipe en a 3 par mi-temps pour arrêter le chrono.",
+      "en": "Each team gets 3 per half to stop the clock."
+    }
+  },
+  {
+    "id": "two-minute-warning",
+    "term": "Two-Minute Warning",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Arrêt automatique du chrono à 2 minutes de la fin de chaque mi-temps.",
+      "en": "Automatic clock stoppage with two minutes left in each half."
+    }
+  },
+  {
+    "id": "play-clock",
+    "term": "Play Clock",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Compte à rebours de 40 secondes entre deux actions. À zéro, c’est une faute (delay of game).",
+      "en": "The 40-second countdown between plays. If it hits zero, it is a delay-of-game penalty."
+    }
+  },
+  {
+    "id": "offside",
+    "term": "Offside",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Faute défensive : un défenseur franchit la ligne de mêlée avant le snap. Recul de 5 yards.",
+      "en": "Defensive foul: a defender crosses the line of scrimmage before the snap. 5-yard penalty."
+    }
+  },
+  {
+    "id": "delay-of-game",
+    "term": "Delay of Game",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Faute de l’attaque qui n’a pas lancé l’action avant la fin du play clock. Recul de 5 yards.",
+      "en": "Offensive foul for not snapping the ball before the play clock expires. 5-yard penalty."
+    }
+  },
+  {
+    "id": "roughing-the-passer",
+    "term": "Roughing the Passer",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Charge irrégulière sur le quarterback après sa passe. 15 yards et first down automatique.",
+      "en": "An illegal hit on the quarterback after he throws. 15 yards and an automatic first down."
+    }
+  },
+  {
+    "id": "special-teams",
+    "term": "Special Teams",
+    "abbr": null,
+    "cat": "rules",
+    "def": {
+      "fr": "Les unités qui entrent pour les coups de pied : kickoff, punt, field goal et retours.",
+      "en": "The units used for kicking plays: kickoffs, punts, field goals and returns."
+    }
+  },
+  {
+    "id": "kicker",
+    "term": "Kicker",
+    "abbr": "K",
+    "cat": "rules",
+    "def": {
+      "fr": "Le spécialiste des coups de pied : field goals, extra points et coups d’envoi.",
+      "en": "The kicking specialist: field goals, extra points and kickoffs."
+    }
+  },
+  {
+    "id": "quarter",
+    "term": "Quarter",
+    "abbr": "Q",
+    "cat": "rules",
+    "def": {
+      "fr": "Quart-temps. Un match en compte 4, de 15 minutes chacun.",
+      "en": "A game has 4 quarters of 15 minutes each."
+    }
   }
 ]

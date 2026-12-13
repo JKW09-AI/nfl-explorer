@@ -3,7 +3,7 @@ import Link from 'next/link';
 import '../globals.css';
 import { getDict, otherLang, formatDate } from '@/lib/i18n';
 import { searchIndex, meta } from '@/lib/data';
-import { LANGS } from '@/config/site';
+import { LANGS, SITE_URL } from '@/config/site';
 import { TopNav, TabBar, LangSwitch } from '@/components/Nav';
 import Search from '@/components/Search';
 import SWRegister from '@/components/SWRegister';
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }) {
   const { lang } = await params;
   const t = getDict(lang);
   return {
+    metadataBase: new URL(SITE_URL),
     title: { default: `${t.siteName} — ${t.tagline}`, template: `%s · ${t.siteName}` },
     description: t.tagline,
     manifest: '/manifest.webmanifest',

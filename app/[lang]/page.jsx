@@ -22,6 +22,11 @@ export default async function Home({ params }) {
         <div className="badges">{h.badges.map(b => <span key={b} className="badge">{b}</span>)}</div>
       </section>
 
+      <Link href={`/${lang}/super-bowl/`} className="card card-link kit-banner">
+        <span aria-hidden="true" style={{ fontSize: '1.6rem' }}>🏆</span>
+        <span><strong>{t.kit.banner}</strong><span className="cta" style={{ display: 'block' }}>→</span></span>
+      </Link>
+
       <h2>{h.startTitle}</h2>
       <div className="grid">
         {h.paths.map(p => (

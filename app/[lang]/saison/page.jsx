@@ -49,6 +49,11 @@ export default async function Season({ params }) {
         {Object.entries(sub).map(([k, v]) => <a key={k} className="chip" href={`#${k}`}>{v}</a>)}
       </nav>
 
+      <Link href={`/${lang}/super-bowl/`} className="card card-link kit-banner" style={{ margin: '1rem 0' }}>
+        <span aria-hidden="true" style={{ fontSize: '1.6rem' }}>🏆</span>
+        <strong>{getDict(lang).kit.banner} →</strong>
+      </Link>
+
       <section id="standings">
         <h2>{L.standingsTitle(standings.season)}</h2>
         {divisionStandings().map(c => (

@@ -1,0 +1,932 @@
+{
+  "fr": [
+    {
+      "slug": "but-du-jeu",
+      "title": "Le but du jeu",
+      "intro": "Deux équipes, un ballon ovale, et une seule obsession : gagner du terrain.",
+      "sections": [
+        {
+          "h": "Deux équipes, deux missions",
+          "p": "Chaque équipe a 11 joueurs sur le terrain. L’équipe qui a le ballon, l’attaque, veut l’amener dans la End Zone adverse. L’autre, la défense, veut l’arrêter et récupérer le ballon."
+        },
+        {
+          "h": "Le terrain",
+          "p": "100 yards (environ 91 mètres) séparent les deux lignes de but, avec une End Zone de 10 yards à chaque bout. Des lignes tous les 5 yards et des chiffres tous les 10 permettent de mesurer chaque gain."
+        },
+        {
+          "h": "Une action à la fois",
+          "p": "Le jeu s’arrête après chaque action. Chaque action commence par le snap : le center passe le ballon entre ses jambes au Quarterback. Elle se termine quand le porteur est plaqué, sort du terrain, ou quand une passe tombe au sol."
+        },
+        {
+          "h": "La durée",
+          "p": "Un match compte 4 quart-temps (Quarter) de 15 minutes. Avec tous les arrêts, il dure environ 3 heures."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Combien de joueurs chaque équipe a-t-elle sur le terrain ?",
+          "o": [
+            "9",
+            "11",
+            "13",
+            "15"
+          ],
+          "a": 1,
+          "e": "11 joueurs par équipe, sur le terrain en même temps."
+        },
+        {
+          "q": "Quel geste lance chaque action ?",
+          "o": [
+            "Le kickoff",
+            "Le snap",
+            "Le punt",
+            "Le huddle"
+          ],
+          "a": 1,
+          "e": "Le snap : le center passe le ballon au quarterback."
+        },
+        {
+          "q": "Où faut-il amener le ballon pour marquer un touchdown ?",
+          "o": [
+            "Au milieu du terrain",
+            "Entre les poteaux",
+            "Dans la end zone adverse",
+            "Derrière sa propre ligne"
+          ],
+          "a": 2,
+          "e": "Dans la zone d’en-but adverse, la end zone."
+        }
+      ]
+    },
+    {
+      "slug": "quatre-downs",
+      "title": "Les 4 downs et les 10 yards",
+      "intro": "La règle qui rend le football américain unique : avancer par paliers de 10 yards.",
+      "figure": "downs",
+      "sections": [
+        {
+          "h": "4 essais pour 10 yards",
+          "p": "L’attaque a 4 tentatives, les downs, pour avancer de 10 yards. Si elle y arrive, elle obtient un nouveau first down et le compteur repart à zéro."
+        },
+        {
+          "h": "Un exemple",
+          "p": "1st & 10 : l’attaque gagne 4 yards. 2nd & 6 : elle en gagne 7. Les 10 yards sont franchis : nouveau first down, « 1st & 10 » à nouveau."
+        },
+        {
+          "h": "Lire la situation",
+          "p": "« 3rd & 2 » se lit : 3e tentative, 2 yards à gagner. C’est l’information la plus importante à l’écran pour comprendre ce qui va se passer."
+        },
+        {
+          "h": "Le 4e down, moment de vérité",
+          "p": "Au 4e down, trois choix : un punt pour renvoyer le ballon loin, un field goal si l’on est assez près, ou tenter sa chance. En cas d’échec, l’adversaire récupère le ballon à cet endroit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Que signifie « 3rd & 2 » ?",
+          "o": [
+            "3 points, 2 minutes",
+            "3e tentative, 2 yards à gagner",
+            "3e quart-temps, 2e action",
+            "3 yards gagnés, 2 tentatives restantes"
+          ],
+          "a": 1,
+          "e": "3e tentative, 2 yards à gagner pour le first down."
+        },
+        {
+          "q": "Que fait souvent une équipe au 4e down, loin de la end zone adverse ?",
+          "o": [
+            "Un punt",
+            "Un field goal",
+            "Un temps mort",
+            "Une passe longue"
+          ],
+          "a": 0,
+          "e": "Elle dégage au pied (punt) pour repousser l’adversaire."
+        },
+        {
+          "q": "Au 1er down, l’attaque gagne 12 yards. Quelle est la situation suivante ?",
+          "o": [
+            "2nd & -2",
+            "1st & 10",
+            "2nd & 10",
+            "4th & 1"
+          ],
+          "a": 1,
+          "e": "Plus de 10 yards gagnés : nouveau first down, 1st & 10."
+        }
+      ]
+    },
+    {
+      "slug": "marquer",
+      "title": "Marquer des points",
+      "intro": "Cinq façons de marquer, et pourquoi les scores ressemblent souvent à 24-17.",
+      "sections": [
+        {
+          "h": "Le touchdown : 6 points",
+          "p": "Porter le ballon dans la End Zone adverse, ou y attraper une passe. C’est l’objectif numéro un."
+        },
+        {
+          "h": "Après le touchdown : 1 ou 2 points",
+          "p": "L’équipe choisit : un extra point au pied pour 1 point, presque toujours réussi, ou une two-point conversion, une action jouée près de la ligne de but, pour 2 points."
+        },
+        {
+          "h": "Le field goal : 3 points",
+          "p": "Un coup de pied entre les poteaux, souvent tenté au 4e down quand l’attaque est bloquée assez près du but."
+        },
+        {
+          "h": "Le safety : 2 points pour la défense",
+          "p": "Si le porteur du ballon est plaqué dans sa propre End Zone, la défense marque 2 points et récupère le ballon."
+        },
+        {
+          "h": "Les scores typiques",
+          "p": "Touchdown et transformation font 7 points, un field goal 3 : c’est pour ça qu’on voit souvent des scores comme 24-17 ou 27-20."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Combien rapporte un field goal ?",
+          "o": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "6 points"
+          ],
+          "a": 2,
+          "e": "3 points pour un coup de pied réussi entre les poteaux."
+        },
+        {
+          "q": "Après un touchdown, combien vaut une transformation à 2 points ?",
+          "o": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "6 points"
+          ],
+          "a": 1,
+          "e": "2 points, contre 1 pour l’extra point au pied."
+        },
+        {
+          "q": "Qui marque les points d’un safety ?",
+          "o": [
+            "L’attaque",
+            "La défense",
+            "Le kicker",
+            "Personne"
+          ],
+          "a": 1,
+          "e": "La défense, qui marque 2 points et récupère le ballon."
+        }
+      ]
+    },
+    {
+      "slug": "postes",
+      "title": "Qui fait quoi",
+      "intro": "Trois unités, une vingtaine de rôles : voici ceux qu’il faut connaître.",
+      "sections": [
+        {
+          "h": "L’attaque",
+          "p": "Le Quarterback (QB) dirige et lance. La ligne offensive, 5 joueurs, le protège. Le Running Back (RB) court avec le ballon, les Wide Receiver (WR) et le Tight End (TE) attrapent les passes."
+        },
+        {
+          "h": "La défense",
+          "p": "La ligne défensive (Defensive End, Defensive Tackle) charge le QB et bloque la course. Les Linebacker (LB) font un peu de tout. Les Cornerback (CB) et les safeties couvrent les receveurs."
+        },
+        {
+          "h": "Les équipes spéciales",
+          "p": "Les special teams entrent pour les coups de pied : le kicker pour les field goals et coups d’envoi, le punter pour les punts, et les retourneurs."
+        },
+        {
+          "h": "Un effectif de 53",
+          "p": "Chaque équipe compte 53 joueurs, mais seuls 11 sont sur le terrain à la fois. Les joueurs d’attaque et de défense sont presque toujours différents."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Qui protège le quarterback ?",
+          "o": [
+            "Les cornerbacks",
+            "La ligne offensive",
+            "Les safeties",
+            "Le kicker"
+          ],
+          "a": 1,
+          "e": "Les 5 joueurs de la ligne offensive."
+        },
+        {
+          "q": "Quel défenseur couvre en priorité les wide receivers ?",
+          "o": [
+            "Le cornerback",
+            "Le defensive tackle",
+            "Le kicker",
+            "Le center"
+          ],
+          "a": 0,
+          "e": "Le cornerback suit les receveurs."
+        },
+        {
+          "q": "Qui tire les field goals ?",
+          "o": [
+            "Le quarterback",
+            "Le punter",
+            "Le kicker",
+            "Le running back"
+          ],
+          "a": 2,
+          "e": "Le kicker, spécialiste des coups de pied au but."
+        }
+      ]
+    },
+    {
+      "slug": "ecran-tv",
+      "title": "Lire l’écran télé",
+      "intro": "Le bandeau en bas de l’écran raconte tout le match. Voici comment le lire.",
+      "figure": "scorebug",
+      "sections": [
+        {
+          "h": "Le bandeau",
+          "p": "On y lit les deux équipes et leur score, le quart-temps (quarter) en cours et le temps restant, puis la situation : « 3rd & 4 » par exemple."
+        },
+        {
+          "h": "Les deux lignes sur le terrain",
+          "p": "La ligne bleue, dessinée par la télé, marque la line of scrimmage, d’où part l’action. La ligne jaune montre jusqu’où il faut aller pour obtenir le first down."
+        },
+        {
+          "h": "Le chrono des actions",
+          "p": "Un petit compteur affiche le play clock : 40 secondes pour lancer l’action suivante. Les points sous chaque équipe indiquent ses temps morts restants, 3 par mi-temps."
+        },
+        {
+          "h": "Le drapeau jaune",
+          "p": "Quand « FLAG » s’affiche, un arbitre a signalé une faute. L’explication suit juste après l’action."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Que montre la ligne jaune dessinée sur le terrain ?",
+          "o": [
+            "La ligne de mêlée",
+            "La ligne à atteindre pour le first down",
+            "La limite du terrain",
+            "La zone du kicker"
+          ],
+          "a": 1,
+          "e": "Elle indique où il faut aller pour obtenir un nouveau first down."
+        },
+        {
+          "q": "Combien de temps morts chaque équipe a-t-elle par mi-temps ?",
+          "o": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "a": 2,
+          "e": "3 temps morts par mi-temps."
+        },
+        {
+          "q": "De combien de secondes l’attaque dispose-t-elle entre deux actions ?",
+          "o": [
+            "15",
+            "25",
+            "40",
+            "60"
+          ],
+          "a": 2,
+          "e": "40 secondes au play clock."
+        }
+      ]
+    },
+    {
+      "slug": "penalites",
+      "title": "Le drapeau jaune",
+      "intro": "Les 6 fautes que tu verras à chaque match, et ce qu’elles coûtent.",
+      "sections": [
+        {
+          "h": "Comment ça marche",
+          "p": "Un arbitre lance un mouchoir jaune. L’équipe fautive recule, ou l’adversaire avance, d’un certain nombre de yards. L’équipe victime peut refuser la pénalité si l’action lui a été plus favorable."
+        },
+        {
+          "h": "Les fautes d’avant-action",
+          "p": "False Start : un attaquant bouge avant le snap, 5 yards. Offside : un défenseur franchit la ligne trop tôt, 5 yards. Delay of Game : l’attaque est trop lente à lancer l’action, 5 yards."
+        },
+        {
+          "h": "Les fautes pendant l’action",
+          "p": "Holding : retenir un adversaire, 10 yards contre l’attaque, 5 yards et un first down automatique contre la défense. Pass Interference d’un défenseur : le ballon est placé à l’endroit de la faute, avec un first down."
+        },
+        {
+          "h": "Protéger le quarterback",
+          "p": "Roughing the Passer : charge irrégulière sur le QB après sa passe. 15 yards et first down automatique."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Combien coûte un false start ?",
+          "o": [
+            "5 yards",
+            "10 yards",
+            "15 yards",
+            "Une perte de balle"
+          ],
+          "a": 0,
+          "e": "5 yards de recul pour l’attaque."
+        },
+        {
+          "q": "Combien coûte un holding de l’attaque ?",
+          "o": [
+            "5 yards",
+            "10 yards",
+            "15 yards",
+            "20 yards"
+          ],
+          "a": 1,
+          "e": "10 yards de recul."
+        },
+        {
+          "q": "L’équipe victime d’une faute peut-elle refuser la pénalité ?",
+          "o": [
+            "Non, jamais",
+            "Oui, si l’action lui est plus favorable",
+            "Seulement en playoffs",
+            "Seulement au 4e down"
+          ],
+          "a": 1,
+          "e": "Oui : elle garde alors le résultat de l’action."
+        }
+      ]
+    },
+    {
+      "slug": "chrono",
+      "title": "Pourquoi le chrono s’arrête tout le temps",
+      "intro": "60 minutes de jeu, 3 heures de match : la gestion du temps est une arme.",
+      "sections": [
+        {
+          "h": "Ce qui arrête le chrono",
+          "p": "Une passe incomplète, un porteur qui sort du terrain, un Timeout, une faute, un score ou un changement de possession. Le two-minute warning l’arrête aussi à 2 minutes de la fin de chaque mi-temps."
+        },
+        {
+          "h": "Entre deux actions",
+          "p": "Le play clock laisse 40 secondes à l’attaque pour lancer l’action suivante. Une équipe peut donc « manger » près de 40 secondes à chaque action."
+        },
+        {
+          "h": "La gestion du temps",
+          "p": "Une équipe qui mène court beaucoup avec le ballon et reste dans le terrain : le chrono tourne. Une équipe menée passe vers les bords du terrain et utilise ses temps morts pour l’arrêter."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Que fait le chrono après une passe incomplète ?",
+          "o": [
+            "Il continue",
+            "Il s’arrête",
+            "Il recule de 10 secondes",
+            "Il repart à zéro"
+          ],
+          "a": 1,
+          "e": "Une passe incomplète arrête le chrono."
+        },
+        {
+          "q": "Pourquoi une équipe qui mène court-elle davantage ?",
+          "o": [
+            "Pour marquer plus vite",
+            "Pour faire tourner le chrono",
+            "Parce que c’est obligatoire",
+            "Pour éviter les pénalités"
+          ],
+          "a": 1,
+          "e": "Les courses dans le terrain laissent tourner le chrono."
+        },
+        {
+          "q": "Quand a lieu le two-minute warning ?",
+          "o": [
+            "À la 2e minute du match",
+            "À 2 minutes de la fin de chaque mi-temps",
+            "Après 2 fautes",
+            "Au 2e down"
+          ],
+          "a": 1,
+          "e": "À 2 minutes de la fin de chaque mi-temps."
+        }
+      ]
+    },
+    {
+      "slug": "saison-super-bowl",
+      "title": "De la saison au Super Bowl",
+      "intro": "32 équipes en septembre, 2 en février. Voici le chemin.",
+      "figure": "season",
+      "sections": [
+        {
+          "h": "La saison régulière",
+          "p": "32 équipes, 2 conférences (AFC et NFC), 8 divisions de 4. Chaque équipe joue 17 matchs en 18 semaines, de septembre à début janvier, avec une bye week."
+        },
+        {
+          "h": "Les playoffs",
+          "p": "14 équipes se qualifient, 7 par conférence : les champions de division et des wild cards. En janvier, tout se joue en un seul match, élimination directe."
+        },
+        {
+          "h": "Le Super Bowl",
+          "p": "Les champions AFC et NFC se retrouvent sur terrain neutre. Le Super Bowl LXI se joue le dimanche 14 février 2027 au SoFi Stadium, près de Los Angeles : coup d’envoi à 0 h 30, heure de Paris, dans la nuit de dimanche à lundi."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Combien de matchs chaque équipe joue-t-elle en saison régulière ?",
+          "o": [
+            "12",
+            "16",
+            "17",
+            "20"
+          ],
+          "a": 2,
+          "e": "17 matchs en 18 semaines."
+        },
+        {
+          "q": "Combien d’équipes se qualifient pour les playoffs ?",
+          "o": [
+            "8",
+            "12",
+            "14",
+            "16"
+          ],
+          "a": 2,
+          "e": "14 équipes, 7 par conférence."
+        },
+        {
+          "q": "Quand se joue le Super Bowl LXI ?",
+          "o": [
+            "Le 7 février 2027",
+            "Le 14 février 2027",
+            "Le 31 janvier 2027",
+            "Le 21 février 2027"
+          ],
+          "a": 1,
+          "e": "Le dimanche 14 février 2027, au SoFi Stadium."
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "slug": "but-du-jeu",
+      "title": "The goal of the game",
+      "intro": "Two teams, an oval ball and a single obsession: gaining ground.",
+      "sections": [
+        {
+          "h": "Two teams, two missions",
+          "p": "Each team has 11 players on the field. The team with the ball, the offense, wants to take it into the opponent’s End Zone. The other, the defense, wants to stop it and win the ball back."
+        },
+        {
+          "h": "The field",
+          "p": "100 yards separate the two goal lines, with a 10-yard End Zone at each end. Lines every 5 yards and numbers every 10 let you measure every gain."
+        },
+        {
+          "h": "One play at a time",
+          "p": "The game stops after every play. Each play starts with the Snap: the center hands the ball back to the Quarterback. It ends when the ball carrier is tackled, goes out of bounds, or a pass hits the ground."
+        },
+        {
+          "h": "How long it lasts",
+          "p": "A game has 4 quarters of 15 minutes. With all the stoppages, it lasts about 3 hours."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many players does each team have on the field?",
+          "o": [
+            "9",
+            "11",
+            "13",
+            "15"
+          ],
+          "a": 1,
+          "e": "11 players per team on the field at once."
+        },
+        {
+          "q": "What starts every play?",
+          "o": [
+            "The kickoff",
+            "The snap",
+            "The punt",
+            "The huddle"
+          ],
+          "a": 1,
+          "e": "The snap: the center hands the ball to the quarterback."
+        },
+        {
+          "q": "Where must the ball go to score a touchdown?",
+          "o": [
+            "Midfield",
+            "Between the uprights",
+            "Into the opponent’s end zone",
+            "Behind your own line"
+          ],
+          "a": 2,
+          "e": "Into the opponent’s end zone."
+        }
+      ]
+    },
+    {
+      "slug": "quatre-downs",
+      "title": "Four downs and 10 yards",
+      "intro": "The rule that makes American football unique: moving forward 10 yards at a time.",
+      "figure": "downs",
+      "sections": [
+        {
+          "h": "Four tries for 10 yards",
+          "p": "The offense gets 4 attempts, called downs, to gain 10 yards. If it does, it earns a new First Down and the count starts over."
+        },
+        {
+          "h": "An example",
+          "p": "1st & 10: the offense gains 4 yards. 2nd & 6: it gains 7. The 10 yards are reached: new first down, “1st & 10” again."
+        },
+        {
+          "h": "Reading the situation",
+          "p": "“3rd & 2” means third attempt, 2 yards to go. It is the most important piece of information on screen to understand what comes next."
+        },
+        {
+          "h": "Fourth down, moment of truth",
+          "p": "On 4th down there are three options: a Punt to send the ball far away, a Field Goal if close enough, or going for it. If that fails, the opponent takes over at that spot."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does “3rd & 2” mean?",
+          "o": [
+            "3 points, 2 minutes",
+            "Third attempt, 2 yards to go",
+            "Third quarter, second play",
+            "3 yards gained, 2 tries left"
+          ],
+          "a": 1,
+          "e": "Third attempt, 2 yards to go for a first down."
+        },
+        {
+          "q": "What does a team usually do on 4th down far from the opponent’s end zone?",
+          "o": [
+            "Punt",
+            "Kick a field goal",
+            "Call a timeout",
+            "Throw deep"
+          ],
+          "a": 0,
+          "e": "It punts to push the opponent back."
+        },
+        {
+          "q": "On 1st down, the offense gains 12 yards. What comes next?",
+          "o": [
+            "2nd & -2",
+            "1st & 10",
+            "2nd & 10",
+            "4th & 1"
+          ],
+          "a": 1,
+          "e": "More than 10 yards gained: a new first down, 1st & 10."
+        }
+      ]
+    },
+    {
+      "slug": "marquer",
+      "title": "Scoring points",
+      "intro": "Five ways to score, and why scores often look like 24-17.",
+      "sections": [
+        {
+          "h": "Touchdown: 6 points",
+          "p": "Carry the ball into the opponent’s End Zone, or catch a pass there. That is the number one goal."
+        },
+        {
+          "h": "After a touchdown: 1 or 2 points",
+          "p": "The team chooses: an Extra Point kick for 1 point, almost always good, or a Two-Point Conversion, a play run near the goal line, for 2 points."
+        },
+        {
+          "h": "Field goal: 3 points",
+          "p": "A kick through the uprights, often tried on 4th down when the offense stalls close enough to the goal."
+        },
+        {
+          "h": "Safety: 2 points for the defense",
+          "p": "If the ball carrier is tackled in his own End Zone, the defense scores 2 points and gets the ball."
+        },
+        {
+          "h": "Typical scores",
+          "p": "A touchdown plus the kick makes 7, a field goal 3: that is why you often see scores like 24-17 or 27-20."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many points is a field goal worth?",
+          "o": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "6 points"
+          ],
+          "a": 2,
+          "e": "3 points for a kick through the uprights."
+        },
+        {
+          "q": "After a touchdown, how much is a two-point conversion worth?",
+          "o": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "6 points"
+          ],
+          "a": 1,
+          "e": "2 points, versus 1 for the extra-point kick."
+        },
+        {
+          "q": "Who scores the points on a safety?",
+          "o": [
+            "The offense",
+            "The defense",
+            "The kicker",
+            "Nobody"
+          ],
+          "a": 1,
+          "e": "The defense, which scores 2 points and gets the ball."
+        }
+      ]
+    },
+    {
+      "slug": "postes",
+      "title": "Who does what",
+      "intro": "Three units and about twenty roles: here are the ones to know.",
+      "sections": [
+        {
+          "h": "Offense",
+          "p": "The Quarterback (QB) leads and throws. The offensive line, 5 players, protects him. The Running Back (RB) runs with the ball, while the Wide Receiver (WR) and Tight End (TE) catch passes."
+        },
+        {
+          "h": "Defense",
+          "p": "The defensive line (Defensive End, Defensive Tackle) rushes the QB and stops the run. Each Linebacker (LB) does a bit of everything. The Cornerback (CB) and safeties cover receivers."
+        },
+        {
+          "h": "Special teams",
+          "p": "Special Teams come on for kicking plays: the Kicker for field goals and kickoffs, the punter for punts, and the returners."
+        },
+        {
+          "h": "A 53-man roster",
+          "p": "Each team has 53 players, but only 11 are on the field at once. Offensive and defensive players are almost always different people."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who protects the quarterback?",
+          "o": [
+            "The cornerbacks",
+            "The offensive line",
+            "The safeties",
+            "The kicker"
+          ],
+          "a": 1,
+          "e": "The 5 players of the offensive line."
+        },
+        {
+          "q": "Which defender mainly covers the wide receivers?",
+          "o": [
+            "The cornerback",
+            "The defensive tackle",
+            "The kicker",
+            "The center"
+          ],
+          "a": 0,
+          "e": "The cornerback follows the receivers."
+        },
+        {
+          "q": "Who kicks field goals?",
+          "o": [
+            "The quarterback",
+            "The punter",
+            "The kicker",
+            "The running back"
+          ],
+          "a": 2,
+          "e": "The kicker, the place-kicking specialist."
+        }
+      ]
+    },
+    {
+      "slug": "ecran-tv",
+      "title": "Reading the TV screen",
+      "intro": "The bar at the bottom of the screen tells the whole story. Here is how to read it.",
+      "figure": "scorebug",
+      "sections": [
+        {
+          "h": "The score bar",
+          "p": "It shows both teams and their score, the current Quarter and time left, then the situation: “3rd & 4” for example."
+        },
+        {
+          "h": "The two lines on the field",
+          "p": "The blue line, drawn by TV, marks the Line of Scrimmage where the play starts. The yellow line shows how far the offense must go for a First Down."
+        },
+        {
+          "h": "The play clock",
+          "p": "A small counter shows the Play Clock: 40 seconds to start the next play. The dots under each team show its remaining timeouts, 3 per half."
+        },
+        {
+          "h": "The yellow flag",
+          "p": "When “FLAG” appears, an official has called a foul. The explanation comes right after the play."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does the yellow line on the field show?",
+          "o": [
+            "The line of scrimmage",
+            "The line to reach for a first down",
+            "The sideline",
+            "The kicker’s zone"
+          ],
+          "a": 1,
+          "e": "It shows where the offense must get for a new first down."
+        },
+        {
+          "q": "How many timeouts does each team get per half?",
+          "o": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "a": 2,
+          "e": "3 timeouts per half."
+        },
+        {
+          "q": "How many seconds does the offense have between plays?",
+          "o": [
+            "15",
+            "25",
+            "40",
+            "60"
+          ],
+          "a": 2,
+          "e": "40 seconds on the play clock."
+        }
+      ]
+    },
+    {
+      "slug": "penalites",
+      "title": "The yellow flag",
+      "intro": "The 6 fouls you will see every game, and what they cost.",
+      "sections": [
+        {
+          "h": "How it works",
+          "p": "An official throws a yellow flag. The guilty team moves back, or the opponent moves forward, a set number of yards. The fouled team can decline the penalty if the play went better for it."
+        },
+        {
+          "h": "Before the snap",
+          "p": "False Start: an offensive player moves before the snap, 5 yards. Offside: a defender crosses the line too early, 5 yards. Delay of Game: the offense is too slow to start the play, 5 yards."
+        },
+        {
+          "h": "During the play",
+          "p": "Holding: grabbing an opponent, 10 yards against the offense, 5 yards and an automatic first down against the defense. Defensive Pass Interference: the ball is placed at the spot of the foul, with a first down."
+        },
+        {
+          "h": "Protecting the quarterback",
+          "p": "Roughing the Passer: an illegal hit on the QB after he throws. 15 yards and an automatic first down."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How much does a false start cost?",
+          "o": [
+            "5 yards",
+            "10 yards",
+            "15 yards",
+            "A turnover"
+          ],
+          "a": 0,
+          "e": "5 yards against the offense."
+        },
+        {
+          "q": "How much does offensive holding cost?",
+          "o": [
+            "5 yards",
+            "10 yards",
+            "15 yards",
+            "20 yards"
+          ],
+          "a": 1,
+          "e": "10 yards."
+        },
+        {
+          "q": "Can the fouled team decline a penalty?",
+          "o": [
+            "No, never",
+            "Yes, if the play went better for it",
+            "Only in the playoffs",
+            "Only on 4th down"
+          ],
+          "a": 1,
+          "e": "Yes: it then keeps the result of the play."
+        }
+      ]
+    },
+    {
+      "slug": "chrono",
+      "title": "Why the clock keeps stopping",
+      "intro": "60 minutes of play, 3 hours of game: managing time is a weapon.",
+      "sections": [
+        {
+          "h": "What stops the clock",
+          "p": "An incomplete pass, a ball carrier going out of bounds, a Timeout, a foul, a score or a change of possession. The Two-Minute Warning also stops it with two minutes left in each half."
+        },
+        {
+          "h": "Between plays",
+          "p": "The Play Clock gives the offense 40 seconds to start the next play, so a team can burn close to 40 seconds per play."
+        },
+        {
+          "h": "Clock management",
+          "p": "A team with the lead runs the ball and stays in bounds: the clock keeps running. A trailing team throws toward the sidelines and uses its timeouts to stop it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What happens to the clock after an incomplete pass?",
+          "o": [
+            "It keeps running",
+            "It stops",
+            "It goes back 10 seconds",
+            "It resets"
+          ],
+          "a": 1,
+          "e": "An incomplete pass stops the clock."
+        },
+        {
+          "q": "Why does a team with the lead run the ball more?",
+          "o": [
+            "To score faster",
+            "To keep the clock running",
+            "Because it is required",
+            "To avoid penalties"
+          ],
+          "a": 1,
+          "e": "Runs that stay in bounds keep the clock moving."
+        },
+        {
+          "q": "When does the two-minute warning happen?",
+          "o": [
+            "In the 2nd minute",
+            "With 2 minutes left in each half",
+            "After 2 fouls",
+            "On 2nd down"
+          ],
+          "a": 1,
+          "e": "With two minutes left in each half."
+        }
+      ]
+    },
+    {
+      "slug": "saison-super-bowl",
+      "title": "From the season to the Super Bowl",
+      "intro": "32 teams in September, 2 in February. Here is the road.",
+      "figure": "season",
+      "sections": [
+        {
+          "h": "Regular season",
+          "p": "32 teams, 2 conferences (AFC and NFC), 8 divisions of 4. Each team plays 17 games over 18 weeks, from September to early January, with a Bye Week."
+        },
+        {
+          "h": "Playoffs",
+          "p": "14 teams qualify, 7 per conference: the division winners and the Wild Card teams. In January, it is single elimination."
+        },
+        {
+          "h": "The Super Bowl",
+          "p": "The AFC and NFC champions meet at a neutral site. Super Bowl LXI is on Sunday, February 14, 2027, at SoFi Stadium near Los Angeles, with kickoff at 6:30 p.m. Eastern Time."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many regular-season games does each team play?",
+          "o": [
+            "12",
+            "16",
+            "17",
+            "20"
+          ],
+          "a": 2,
+          "e": "17 games over 18 weeks."
+        },
+        {
+          "q": "How many teams make the playoffs?",
+          "o": [
+            "8",
+            "12",
+            "14",
+            "16"
+          ],
+          "a": 2,
+          "e": "14 teams, 7 per conference."
+        },
+        {
+          "q": "When is Super Bowl LXI?",
+          "o": [
+            "February 7, 2027",
+            "February 14, 2027",
+            "January 31, 2027",
+            "February 21, 2027"
+          ],
+          "a": 1,
+          "e": "Sunday, February 14, 2027, at SoFi Stadium."
+        }
+      ]
+    }
+  ]
+}

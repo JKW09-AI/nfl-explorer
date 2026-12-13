@@ -23,10 +23,10 @@ export default function Search({ items, labels }) {
     const hit = items.filter(i => norm(i.label).includes(nq) || norm(i.sub).includes(nq));
     const seen = new Set();
     const uniq = hit.filter(i => { const k = i.type + i.label; if (seen.has(k)) return false; seen.add(k); return true; });
-    return ['team', 'player', 'term'].map(type => ({ type, list: uniq.filter(i => i.type === type).slice(0, 5) })).filter(g => g.list.length);
+    return ['lesson', 'team', 'player', 'term'].map(type => ({ type, list: uniq.filter(i => i.type === type).slice(0, 5) })).filter(g => g.list.length);
   }, [q, items]);
 
-  const names = { team: labels.teams, player: labels.players, term: labels.terms };
+  const names = { lesson: labels.lessons, team: labels.teams, player: labels.players, term: labels.terms };
 
   return (
     <div className="search" ref={ref}>

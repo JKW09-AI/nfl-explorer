@@ -1,6 +1,7 @@
 {
   "fr": [
     {
+      "level": "beginner",
       "q": "Combien de downs une équipe a-t-elle pour avancer de 10 yards ?",
       "o": [
         "3",
@@ -12,6 +13,7 @@
       "e": "4 downs pour 10 yards. Si l'équipe y arrive, nouveau set de 4 downs. Sinon, perte de balle."
     },
     {
+      "level": "beginner",
       "q": "Combien de points vaut un touchdown ?",
       "o": [
         "3 pts",
@@ -23,6 +25,7 @@
       "e": "6 points pour le TD. Ensuite 1 pt (extra point) ou 2 pts (conversion à 2) possibles."
     },
     {
+      "level": "intermediate",
       "q": "Combien de Super Bowls les Pittsburgh Steelers ont-ils gagnés ?",
       "o": [
         "4",
@@ -34,6 +37,7 @@
       "e": "Les Steelers en ont gagné 6, autant que les Patriots : c'est le record."
     },
     {
+      "level": "intermediate",
       "q": "Quel QB détient le record de yards en carrière ?",
       "o": [
         "Peyton Manning",
@@ -45,6 +49,7 @@
       "e": "Tom Brady détient le record avec 89 214 yards en carrière NFL."
     },
     {
+      "level": "intermediate",
       "q": "Que signifie 'RPO' ?",
       "o": [
         "Rapid Pass Offense",
@@ -56,6 +61,7 @@
       "e": "Run-Pass Option : le QB décide après le snap de courir ou passer selon la défense."
     },
     {
+      "level": "expert",
       "q": "Quel est le record de TDs en une saison (passes) ?",
       "o": [
         "49 TDs (Manning 2004)",
@@ -67,6 +73,7 @@
       "e": "Peyton Manning a lancé 55 TDs en 2013 avec Denver — record absolu NFL."
     },
     {
+      "level": "intermediate",
       "q": "Quelle équipe a réalisé la seule saison parfaite de l'histoire NFL ?",
       "o": [
         "Patriots 2007",
@@ -78,6 +85,7 @@
       "e": "Les Dolphins de 1972 (17-0-0) restent la seule équipe invincible de l'histoire NFL."
     },
     {
+      "level": "expert",
       "q": "Qu'est-ce que la 'Legion of Boom' ?",
       "o": [
         "L'attaque des Cowboys 90s",
@@ -89,6 +97,7 @@
       "e": "La légendaire défense des Seahawks (Sherman, Chancellor, Thomas, Maxwell) qui a gagné le SB XLVIII 43-8."
     },
     {
+      "level": "intermediate",
       "q": "Quelle franchise a une appartenance publique unique ?",
       "o": [
         "Dallas Cowboys",
@@ -100,6 +109,7 @@
       "e": "Les Packers sont la seule franchise NFL détenue par ses fans : plus de 500 000 actionnaires."
     },
     {
+      "level": "beginner",
       "q": "Combien d'équipes participent aux playoffs NFL ?",
       "o": [
         "8",
@@ -109,10 +119,191 @@
       ],
       "a": 2,
       "e": "14 équipes (7 par conférence) depuis 2020."
+    },
+    {
+      "level": "intermediate",
+      "q": "Qu’est-ce qu’un « audible » ?",
+      "o": [
+        "Un temps mort demandé par le coach",
+        "Un changement de jeu annoncé par le QB sur la ligne",
+        "Un cri du public pour gêner l’attaque",
+        "Un signal de l’arbitre"
+      ],
+      "a": 1,
+      "e": "Le QB lit la défense et change le jeu prévu juste avant le snap."
+    },
+    {
+      "level": "intermediate",
+      "q": "Combien d’équipes compte chaque division ?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "a": 1,
+      "e": "8 divisions de 4 équipes : 32 franchises au total."
+    },
+    {
+      "level": "intermediate",
+      "q": "Qu’appelle-t-on la « red zone » ?",
+      "o": [
+        "Les 20 derniers yards avant l’en-but adverse",
+        "La zone du kicker",
+        "Le banc des remplaçants",
+        "La zone neutre entre les lignes"
+      ],
+      "a": 0,
+      "e": "Entre la ligne des 20 yards adverse et la end zone : marquer y devient prioritaire."
+    },
+    {
+      "level": "intermediate",
+      "q": "Combien de joueurs compte un effectif NFL actif ?",
+      "o": [
+        "45",
+        "53",
+        "60",
+        "70"
+      ],
+      "a": 1,
+      "e": "53 joueurs, plus une practice squad pour l’entraînement."
+    },
+    {
+      "level": "intermediate",
+      "q": "À quoi sert le « salary cap » ?",
+      "o": [
+        "Limiter la durée des contrats",
+        "Plafonner la masse salariale de chaque équipe",
+        "Fixer le prix des billets",
+        "Payer les arbitres"
+      ],
+      "a": 1,
+      "e": "Chaque équipe a le même plafond salarial : c’est une clé de l’équilibre de la NFL."
+    },
+    {
+      "level": "intermediate",
+      "q": "Un fumble récupéré par la défense, c’est…",
+      "o": [
+        "Une pénalité",
+        "Un turnover : la défense récupère le ballon",
+        "Un touchdown automatique",
+        "Un down rejoué"
+      ],
+      "a": 1,
+      "e": "Le ballon change de camp : c’est un turnover."
+    },
+    {
+      "level": "intermediate",
+      "q": "Qu’est-ce qu’un « nickel back » ?",
+      "o": [
+        "Un 5e défenseur arrière ajouté contre la passe",
+        "Un kicker remplaçant",
+        "Un joueur payé au minimum",
+        "Un receveur de petite taille"
+      ],
+      "a": 0,
+      "e": "Le nickel ajoute un 5e defensive back. C’est aujourd’hui la défense la plus utilisée."
+    },
+    {
+      "level": "expert",
+      "q": "En Cover 2, combien de safeties couvrent la profondeur ?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 1,
+      "e": "Deux safeties se partagent chacun une moitié du fond du terrain."
+    },
+    {
+      "level": "expert",
+      "q": "En Cover 3, en combien de zones est divisée la profondeur ?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 1,
+      "e": "Deux cornerbacks et un safety prennent chacun un tiers du fond du terrain."
+    },
+    {
+      "level": "expert",
+      "q": "Qu’est-ce qui distingue le Tampa 2 d’un Cover 2 classique ?",
+      "o": [
+        "Le middle linebacker recule couvrir le milieu profond",
+        "Les cornerbacks blitzent",
+        "Il n’y a plus de safety",
+        "Le kicker joue en défense"
+      ],
+      "a": 0,
+      "e": "Le linebacker central court vers le fond pour boucher le trou entre les deux safeties."
+    },
+    {
+      "level": "expert",
+      "q": "Dans un RPO, sur quoi le QB base-t-il sa décision ?",
+      "o": [
+        "Le signal du coach",
+        "La réaction d’un défenseur précis après le snap",
+        "Le score",
+        "Le temps restant"
+      ],
+      "a": 1,
+      "e": "Il lit un défenseur, souvent un linebacker, puis donne le ballon ou passe."
+    },
+    {
+      "level": "expert",
+      "q": "Quel coach a popularisé la West Coast Offense ?",
+      "o": [
+        "Bill Belichick",
+        "Bill Walsh",
+        "Andy Reid",
+        "Vince Lombardi"
+      ],
+      "a": 1,
+      "e": "Bill Walsh, avec les 49ers des années 1980 : passes courtes et rythmées."
+    },
+    {
+      "level": "expert",
+      "q": "À quoi sert le « franchise tag » ?",
+      "o": [
+        "Changer le nom d’une franchise",
+        "Retenir un joueur un an avec un salaire imposé",
+        "Déménager une équipe",
+        "Bloquer un transfert"
+      ],
+      "a": 1,
+      "e": "L’équipe garde son joueur une saison, contre un salaire fixé selon les mieux payés du poste."
+    },
+    {
+      "level": "expert",
+      "q": "Combien d’équipes sont qualifiées en wild card dans chaque conférence ?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "a": 1,
+      "e": "4 champions de division et 3 wild cards par conférence."
+    },
+    {
+      "level": "expert",
+      "q": "Que cherche un « play action » ?",
+      "o": [
+        "Faire croire à une course avant de passer",
+        "Gagner du temps",
+        "Provoquer une faute",
+        "Préparer un field goal"
+      ],
+      "a": 0,
+      "e": "Le QB simule une remise au running back pour attirer la défense, puis lance."
     }
   ],
   "en": [
     {
+      "level": "beginner",
       "q": "How many downs does a team have to advance 10 yards?",
       "o": [
         "3",
@@ -124,6 +315,7 @@
       "e": "4 downs to gain 10 yards. If successful, new set of 4 downs. Otherwise, turnover on downs."
     },
     {
+      "level": "beginner",
       "q": "How many points is a touchdown worth?",
       "o": [
         "3 pts",
@@ -135,6 +327,7 @@
       "e": "6 points for a TD. Then 1 pt (extra point) or 2 pts (2-point conversion) possible."
     },
     {
+      "level": "intermediate",
       "q": "How many Super Bowls have the Pittsburgh Steelers won?",
       "o": [
         "4",
@@ -146,6 +339,7 @@
       "e": "The Steelers have won 6, tied with the Patriots for the record."
     },
     {
+      "level": "intermediate",
       "q": "Which QB holds the career passing yards record?",
       "o": [
         "Peyton Manning",
@@ -157,6 +351,7 @@
       "e": "Tom Brady holds the record with 89,214 career NFL yards."
     },
     {
+      "level": "intermediate",
       "q": "What does 'RPO' stand for?",
       "o": [
         "Rapid Pass Offense",
@@ -168,6 +363,7 @@
       "e": "Run-Pass Option: the QB decides after the snap to run or pass based on the defense."
     },
     {
+      "level": "expert",
       "q": "What is the single-season TD record (passing)?",
       "o": [
         "49 TDs (Manning 2004)",
@@ -179,6 +375,7 @@
       "e": "Peyton Manning threw 55 TDs in 2013 with Denver — the absolute NFL record."
     },
     {
+      "level": "intermediate",
       "q": "Which team completed the only perfect season in NFL history?",
       "o": [
         "Patriots 2007",
@@ -190,6 +387,7 @@
       "e": "The 1972 Dolphins (17-0-0) remain the only undefeated team in NFL history."
     },
     {
+      "level": "expert",
       "q": "What was the 'Legion of Boom'?",
       "o": [
         "Cowboys 90s offense",
@@ -201,6 +399,7 @@
       "e": "The legendary Seahawks defense (Sherman, Chancellor, Thomas, Maxwell) that won SB XLVIII 43-8."
     },
     {
+      "level": "intermediate",
       "q": "Which franchise has unique public ownership?",
       "o": [
         "Dallas Cowboys",
@@ -212,6 +411,7 @@
       "e": "The Packers are the only fan-owned NFL franchise, with over 500,000 shareholders."
     },
     {
+      "level": "beginner",
       "q": "How many teams participate in the NFL playoffs?",
       "o": [
         "8",
@@ -221,6 +421,186 @@
       ],
       "a": 2,
       "e": "14 teams (7 per conference) since 2020."
+    },
+    {
+      "level": "intermediate",
+      "q": "What is an “audible”?",
+      "o": [
+        "A timeout called by the coach",
+        "A play change called by the QB at the line",
+        "Crowd noise against the offense",
+        "A referee signal"
+      ],
+      "a": 1,
+      "e": "The QB reads the defense and changes the planned play just before the snap."
+    },
+    {
+      "level": "intermediate",
+      "q": "How many teams are in each division?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "a": 1,
+      "e": "8 divisions of 4 teams: 32 franchises in all."
+    },
+    {
+      "level": "intermediate",
+      "q": "What is the “red zone”?",
+      "o": [
+        "The last 20 yards before the opponent’s end zone",
+        "The kicker’s area",
+        "The bench",
+        "The neutral zone between the lines"
+      ],
+      "a": 0,
+      "e": "From the opponent’s 20-yard line to the end zone: scoring there becomes the priority."
+    },
+    {
+      "level": "intermediate",
+      "q": "How many players are on an NFL active roster?",
+      "o": [
+        "45",
+        "53",
+        "60",
+        "70"
+      ],
+      "a": 1,
+      "e": "53 players, plus a practice squad."
+    },
+    {
+      "level": "intermediate",
+      "q": "What does the salary cap do?",
+      "o": [
+        "Limits contract length",
+        "Caps each team’s total payroll",
+        "Sets ticket prices",
+        "Pays the officials"
+      ],
+      "a": 1,
+      "e": "Every team has the same payroll ceiling: a key to NFL parity."
+    },
+    {
+      "level": "intermediate",
+      "q": "A fumble recovered by the defense is…",
+      "o": [
+        "A penalty",
+        "A turnover: the defense gets the ball",
+        "An automatic touchdown",
+        "A replayed down"
+      ],
+      "a": 1,
+      "e": "Possession changes sides: that is a turnover."
+    },
+    {
+      "level": "intermediate",
+      "q": "What is a “nickel back”?",
+      "o": [
+        "A fifth defensive back added against the pass",
+        "A backup kicker",
+        "A minimum-salary player",
+        "A small receiver"
+      ],
+      "a": 0,
+      "e": "Nickel adds a fifth defensive back. It is now the most-used defense."
+    },
+    {
+      "level": "expert",
+      "q": "In Cover 2, how many safeties play deep?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 1,
+      "e": "Two safeties each take one half of the deep field."
+    },
+    {
+      "level": "expert",
+      "q": "In Cover 3, how many deep zones are there?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 1,
+      "e": "Two cornerbacks and a safety each take a third of the deep field."
+    },
+    {
+      "level": "expert",
+      "q": "What sets Tampa 2 apart from a classic Cover 2?",
+      "o": [
+        "The middle linebacker drops into the deep middle",
+        "The cornerbacks blitz",
+        "There is no safety",
+        "The kicker plays defense"
+      ],
+      "a": 0,
+      "e": "The middle linebacker runs deep to fill the hole between the two safeties."
+    },
+    {
+      "level": "expert",
+      "q": "In an RPO, what drives the QB’s decision?",
+      "o": [
+        "The coach’s signal",
+        "How one specific defender reacts after the snap",
+        "The score",
+        "The time left"
+      ],
+      "a": 1,
+      "e": "He reads one defender, often a linebacker, then hands off or throws."
+    },
+    {
+      "level": "expert",
+      "q": "Which coach popularized the West Coast Offense?",
+      "o": [
+        "Bill Belichick",
+        "Bill Walsh",
+        "Andy Reid",
+        "Vince Lombardi"
+      ],
+      "a": 1,
+      "e": "Bill Walsh, with the 1980s 49ers: short, rhythmic passes."
+    },
+    {
+      "level": "expert",
+      "q": "What is the franchise tag for?",
+      "o": [
+        "Renaming a franchise",
+        "Keeping a player one year at a set salary",
+        "Relocating a team",
+        "Blocking a trade"
+      ],
+      "a": 1,
+      "e": "The team keeps the player one season, at a salary based on the top earners at his position."
+    },
+    {
+      "level": "expert",
+      "q": "How many wild-card teams qualify in each conference?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "a": 1,
+      "e": "4 division winners and 3 wild cards per conference."
+    },
+    {
+      "level": "expert",
+      "q": "What is a play action trying to do?",
+      "o": [
+        "Fake a run before passing",
+        "Burn clock",
+        "Draw a penalty",
+        "Set up a field goal"
+      ],
+      "a": 0,
+      "e": "The QB fakes a handoff to pull the defense in, then throws."
     }
   ]
 }

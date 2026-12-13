@@ -21,6 +21,11 @@ export default async function Learn({ params }) {
   return (
     <>
       <h1>{t.learn.title}</h1>
+      <Link href={`/${lang}/apprendre/decouvrir/`} className="card card-link accent" style={{ margin: '1rem 0' }}>
+        <h3 style={{ marginTop: 0 }}>{t.discover.title}</h3>
+        <p className="muted">{t.discover.intro}</p>
+        <span className="cta">{t.discover.start} →</span>
+      </Link>
       <p className="muted">{t.learn.intro}</p>
       <LevelTabs levels={levels} />
       <div className="btn-row">

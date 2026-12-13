@@ -7,6 +7,7 @@ const teams = read('teams.json');
 const sbs = read('super-bowls.json');
 const glossary = read('glossary.json');
 const quiz = read('quiz.json');
+const lessons = read('lessons.json');
 const standings = read('standings.json');
 const seasons = read('seasons.json');
 const rosters = read('rosters.json');
@@ -27,6 +28,16 @@ for (const t of teams) {
   check(t.bio?.fr && t.bio?.en, `${t.id} : bio incomplète`);
   check(typeof t.lat === 'number' && typeof t.lon === 'number', `${t.id} : coordonnées manquantes`);
 }
+// Parcours « Je découvre » : 8 leçons, mêmes slugs en FR et EN, 3 questions valides chacune.
+for (const lang of ['fr', 'en']) {
+  check(lessons[lang]?.length === 8, `${lang} : 8 leçons attendues`);
+  for (const l of lessons[lang] || []) {
+    check(l.title && l.intro && l.sections?.length >= 3, `${lang}/${l.slug} : leçon incomplète`);
+    check(l.quiz?.length === 3, `${lang}/${l.slug} : 3 questions attendues`);
+    for (const q of l.quiz || []) check(q.o?.length === 4 && q.a >= 0 && q.a < 4 && q.e, `${lang}/${l.slug} : question invalide « ${q.q} »`);
+  }
+}
+check(JSON.stringify(lessons.fr.map(l => l.slug)) === JSON.stringify(lessons.en.map(l => l.slug)), 'leçons : slugs FR et EN différents');
 const years = sbs.map(s => s.year);
 check(new Set(years).size === years.length, 'Super Bowls en double');
 for (const s of sbs) check(s.winner && s.loser && /^\d+-\d+/.test(s.score), `Super Bowl ${s.number} incomplet`);
@@ -43,9 +54,10 @@ check(new Set(glossary.map(g => g.id)).size === glossary.length, 'identifiants d
 for (const g of glossary) check(g.def?.fr && g.def?.en, `lexique ${g.id} : définition incomplète`);
 check(quiz.fr.length === quiz.en.length, 'le quiz n’a pas le même nombre de questions en FR et en EN');
 for (const lang of ['fr', 'en']) quiz[lang].forEach((q, i) => check(q.a >= 0 && q.a < q.o.length, `quiz ${lang} ${i + 1} : réponse hors limites`));
+for (const lang of ['fr', 'en']) quiz[lang].forEach((q, i) => check(['beginner', 'intermediate', 'expert'].includes(q.level), `quiz ${lang} ${i + 1} : niveau inconnu`));
 
 if (errors.length) {
   console.error('Données incohérentes :\n- ' + errors.join('\n- '));
   process.exit(1);
 }
-console.log(`Données OK : ${teams.length} équipes, ${sbs.length} Super Bowls, ${Object.values(rosters).flat().length} joueurs, ${glossary.length} termes, ${quiz.fr.length} questions.`);
+console.log(`Données OK : ${teams.length} équipes, ${sbs.length} Super Bowls, ${Object.values(rosters).flat().length} joueurs, ${glossary.length} termes, ${quiz.fr.length} questions, ${lessons.fr.length} leçons.`);

@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 
-export default function Quiz({ questions, labels }) {
+export default function Quiz({ questions, labels, onRestart, extra }) {
   const [idx, setIdx] = useState(0);
   const [answer, setAnswer] = useState(null);
   const [score, setScore] = useState(0);
@@ -19,7 +19,7 @@ export default function Quiz({ questions, labels }) {
     setIdx(i => i + 1);
     setAnswer(null);
   };
-  const restart = () => { setIdx(0); setAnswer(null); setScore(0); setDone(false); };
+  const restart = () => { setIdx(0); setAnswer(null); setScore(0); setDone(false); onRestart?.(); };
 
   if (done) {
     const ratio = score / questions.length;
@@ -29,7 +29,10 @@ export default function Quiz({ questions, labels }) {
         <h2 style={{ marginTop: 0 }}>{labels.done}</h2>
         <p className="display" style={{ fontSize: '3rem', color: 'var(--gold)', margin: '0.5rem 0' }}>{score} / {questions.length}</p>
         <p>{verdict}</p>
-        <button className="btn primary" onClick={restart}>{labels.restart}</button>
+        <div className="btn-row">
+          <button className="btn primary" onClick={restart}>{labels.restart}</button>
+          {extra && <button className="btn" onClick={extra.onClick}>{extra.label}</button>}
+        </div>
       </div>
     );
   }
