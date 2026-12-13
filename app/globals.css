@@ -125,7 +125,7 @@ td.win { color: var(--green); font-weight: 600; }
 .nowrap { white-space: nowrap; }
 .input { width: 100%; max-width: 340px; min-height: 44px; background: var(--card2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); padding: 0.5rem 0.75rem; font: inherit; font-size: 16px; }
 .subnav { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.25rem; margin: 0.5rem 0 1rem; }
-.subnav a { flex: none; }
+.subnav a { flex: none; text-decoration: none; display: inline-flex; align-items: center; }
 section[id] { scroll-margin-top: 80px; }
 
 /* Barres */

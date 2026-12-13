@@ -7,6 +7,12 @@ const teams = read('teams.json');
 const sbs = read('super-bowls.json');
 const glossary = read('glossary.json');
 const quiz = read('quiz.json');
+const standings = read('standings.json');
+const seasons = read('seasons.json');
+const rosters = read('rosters.json');
+const nextGames = read('next-games.json');
+const leaders = read('leaders.json');
+const meta = read('meta.json');
 const errors = [];
 const check = (ok, msg) => { if (!ok) errors.push(msg); };
 
@@ -24,6 +30,15 @@ for (const t of teams) {
 const years = sbs.map(s => s.year);
 check(new Set(years).size === years.length, 'Super Bowls en double');
 for (const s of sbs) check(s.winner && s.loser && /^\d+-\d+/.test(s.score), `Super Bowl ${s.number} incomplet`);
+const ids = new Set(teams.map(t => t.id));
+check(standings.teams.length === 32 && standings.teams.every(r => ids.has(r.id)), 'classement : 32 équipes connues attendues');
+check(Object.keys(seasons).length === 32, `bilans : 32 équipes attendues, ${Object.keys(seasons).length} trouvées`);
+for (const [id, list] of Object.entries(seasons)) check(ids.has(id) && list.every(x => x.w + x.l + x.t <= 17), `bilans incohérents pour ${id}`);
+check(Object.keys(rosters).length === 32, `effectifs : 32 équipes attendues, ${Object.keys(rosters).length} trouvées`);
+for (const [id, list] of Object.entries(rosters)) check(list.length >= 40 && list.length <= 60, `effectif anormal pour ${id} : ${list.length} joueurs`);
+for (const g of nextGames.games) check(ids.has(g.home) && ids.has(g.away), `match à venir avec une équipe inconnue : ${g.away} @ ${g.home}`);
+for (const k of ['passingYards', 'rushingYards', 'receivingYards']) check(leaders[k]?.length > 0, `leaders ${k} vides`);
+check(!Number.isNaN(Date.parse(meta.updatedAt)), 'date de mise à jour invalide');
 check(new Set(glossary.map(g => g.id)).size === glossary.length, 'identifiants du lexique en double');
 for (const g of glossary) check(g.def?.fr && g.def?.en, `lexique ${g.id} : définition incomplète`);
 check(quiz.fr.length === quiz.en.length, 'le quiz n’a pas le même nombre de questions en FR et en EN');
@@ -33,4 +48,4 @@ if (errors.length) {
   console.error('Données incohérentes :\n- ' + errors.join('\n- '));
   process.exit(1);
 }
-console.log(`Données OK : ${teams.length} équipes, ${sbs.length} Super Bowls, ${glossary.length} termes, ${quiz.fr.length} questions.`);
+console.log(`Données OK : ${teams.length} équipes, ${sbs.length} Super Bowls, ${Object.values(rosters).flat().length} joueurs, ${glossary.length} termes, ${quiz.fr.length} questions.`);

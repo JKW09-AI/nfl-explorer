@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { getDict } from '@/lib/i18n';
-import { teams, byDivision } from '@/lib/data';
+import { teams, byDivision, colleges } from '@/lib/data';
 import TeamMap from '@/components/TeamMap';
 
 export async function generateMetadata({ params }) {
@@ -10,7 +10,10 @@ export async function generateMetadata({ params }) {
 
 export default async function Teams({ params }) {
   const { lang } = await params;
-  const t = getDict(lang).teams;
+  const dict = getDict(lang);
+  const t = dict.teams;
+  const L = dict.live;
+  const max = colleges[0]?.players || 1;
   return (
     <>
       <h1>{t.title}</h1>
@@ -39,6 +42,19 @@ export default async function Teams({ params }) {
       <h2>{t.mapTitle}</h2>
       <div className="map-wrap">
         <TeamMap teams={teams} lang={lang} label={t.mapTitle} />
+      </div>
+      <h2>{L.collegesTitle}</h2>
+      <p className="muted">{L.collegesNote}</p>
+      <div className="bars">
+        {colleges.map(c => (
+          <div key={c.college} className="bar">
+            <span>{c.college}</span>
+            <span className="bar-track">
+              <span className="bar-fill" style={{ width: `${(c.players / max) * 100}%`, display: 'block' }} />
+              <span className="bar-value">{c.players}</span>
+            </span>
+          </div>
+        ))}
       </div>
     </>
   );

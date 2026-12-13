@@ -1,0 +1,46 @@
+# Robot de mise à jour des données NFL.
+# Tourne deux fois par jour (vers 6 h et 14 h à Paris) et à la demande (onglet Actions > Run workflow).
+# S'il trouve des données nouvelles et que les contrôles passent, il les enregistre :
+# Netlify republie alors le site tout seul. Si un contrôle échoue, rien n'est publié.
+name: Mise à jour des données NFL
+
+on:
+  schedule:
+    - cron: '17 5,13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Télécharger les données nflverse
+        run: node scripts/update-data.mjs
+
+      - name: Contrôler la cohérence des données
+        run: node scripts/check-data.mjs
+
+      - name: Enregistrer les changements
+        run: |
+          if git diff --quiet -- data; then
+            echo "Aucune donnée nouvelle, rien à publier."
+            exit 0
+          fi
+          git config user.name "premier-down-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Données NFL du $(date -u +%Y-%m-%d)"
+          git push

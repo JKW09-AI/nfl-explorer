@@ -1,0 +1,165 @@
+{
+  "season": 2026,
+  "passingYards": [
+    {
+      "name": "Kirk Cousins",
+      "team": "MIN",
+      "value": 3616
+    },
+    {
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "value": 3542
+    },
+    {
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "value": 3533
+    },
+    {
+      "name": "Jordan Love",
+      "team": "GB",
+      "value": 3380
+    },
+    {
+      "name": "Jared Goff",
+      "team": "DET",
+      "value": 3287
+    }
+  ],
+  "passingTds": [
+    {
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "value": 30
+    },
+    {
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "value": 28
+    },
+    {
+      "name": "Brock Purdy",
+      "team": "SF",
+      "value": 27
+    },
+    {
+      "name": "Kirk Cousins",
+      "team": "MIN",
+      "value": 25
+    },
+    {
+      "name": "C.J. Stroud",
+      "team": "HOU",
+      "value": 25
+    }
+  ],
+  "rushingYards": [
+    {
+      "name": "Jahmyr Gibbs",
+      "team": "DET",
+      "value": 1337
+    },
+    {
+      "name": "James Cook",
+      "team": "BUF",
+      "value": 1230
+    },
+    {
+      "name": "Bucky Irving",
+      "team": "TB",
+      "value": 1122
+    },
+    {
+      "name": "Bijan Robinson",
+      "team": "ATL",
+      "value": 1120
+    },
+    {
+      "name": "Chuba Hubbard",
+      "team": "CAR",
+      "value": 1080
+    }
+  ],
+  "receivingYards": [
+    {
+      "name": "Jaxon Smith-Njigba",
+      "team": "SEA",
+      "value": 1377
+    },
+    {
+      "name": "CeeDee Lamb",
+      "team": "DAL",
+      "value": 1341
+    },
+    {
+      "name": "Ja'Marr Chase",
+      "team": "CIN",
+      "value": 1096
+    },
+    {
+      "name": "Christian Watson",
+      "team": "GB",
+      "value": 1084
+    },
+    {
+      "name": "Matthew Golden",
+      "team": "GB",
+      "value": 1028
+    }
+  ],
+  "sacks": [
+    {
+      "name": "Boye Mafe",
+      "team": "CIN",
+      "value": 12.5
+    },
+    {
+      "name": "Greg Rousseau",
+      "team": "BUF",
+      "value": 12
+    },
+    {
+      "name": "Will Anderson Jr.",
+      "team": "HOU",
+      "value": 11.5
+    },
+    {
+      "name": "David Bailey",
+      "team": "NYJ",
+      "value": 11.5
+    },
+    {
+      "name": "Carl Granderson",
+      "team": "NO",
+      "value": 10.5
+    }
+  ],
+  "interceptions": [
+    {
+      "name": "Xavier McKinney",
+      "team": "GB",
+      "value": 7
+    },
+    {
+      "name": "Alex Anzalone",
+      "team": "TB",
+      "value": 5
+    },
+    {
+      "name": "Byron Murphy",
+      "team": "MIN",
+      "value": 5
+    },
+    {
+      "name": "Amani Hooker",
+      "team": "BUF",
+      "value": 5
+    },
+    {
+      "name": "Jevon Holland",
+      "team": "NYG",
+      "value": 5
+    }
+  ]
+}

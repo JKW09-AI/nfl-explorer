@@ -1,0 +1,8996 @@
+{
+  "ARI": [
+    {
+      "season": 2026,
+      "w": 4,
+      "l": 9,
+      "t": 0,
+      "pf": 247,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 355,
+      "pa": 488,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 400,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 330,
+      "pa": 455,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 340,
+      "pa": 449,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 449,
+      "pa": 366,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 410,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 5,
+      "l": 10,
+      "t": 1,
+      "pf": 361,
+      "pa": 442,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 225,
+      "pa": 425,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 295,
+      "pa": 361,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 7,
+      "l": 8,
+      "t": 1,
+      "pf": 418,
+      "pa": 362,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 489,
+      "pa": 313,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 310,
+      "pa": 299,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 379,
+      "pa": 324,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 250,
+      "pa": 357,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 312,
+      "pa": 348,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 289,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 375,
+      "pa": 325,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 427,
+      "pa": 426,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 404,
+      "pa": 399,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 314,
+      "pa": 389,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 311,
+      "pa": 387,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 284,
+      "pa": 322,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 225,
+      "pa": 452,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 262,
+      "pa": 417,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 295,
+      "pa": 343,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 210,
+      "pa": 443,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 245,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "ATL": [
+    {
+      "season": 2026,
+      "w": 3,
+      "l": 9,
+      "t": 0,
+      "pf": 227,
+      "pa": 306,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 353,
+      "pa": 401,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 389,
+      "pa": 423,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 321,
+      "pa": 373,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 365,
+      "pa": 386,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 313,
+      "pa": 459,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 396,
+      "pa": 414,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 381,
+      "pa": 399,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 414,
+      "pa": 423,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 353,
+      "pa": 315,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 540,
+      "pa": 406,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 339,
+      "pa": 345,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 381,
+      "pa": 417,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 353,
+      "pa": 443,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 419,
+      "pa": 299,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 402,
+      "pa": 350,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 414,
+      "pa": 288,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 363,
+      "pa": 325,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 391,
+      "pa": 325,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 259,
+      "pa": 414,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 292,
+      "pa": 328,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 351,
+      "pa": 341,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 340,
+      "pa": 337,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 299,
+      "pa": 422,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 6,
+      "t": 1,
+      "pf": 402,
+      "pa": 314,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 291,
+      "pa": 377,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 252,
+      "pa": 413,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 285,
+      "pa": 380,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "BAL": [
+    {
+      "season": 2026,
+      "w": 4,
+      "l": 8,
+      "t": 0,
+      "pf": 265,
+      "pa": 320,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 424,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 518,
+      "pa": 361,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 483,
+      "pa": 280,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 350,
+      "pa": 315,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 387,
+      "pa": 392,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 468,
+      "pa": 303,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 531,
+      "pa": 282,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 389,
+      "pa": 287,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 395,
+      "pa": 303,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 343,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 328,
+      "pa": 401,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 409,
+      "pa": 302,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 320,
+      "pa": 352,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 398,
+      "pa": 344,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2011,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 378,
+      "pa": 266,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 357,
+      "pa": 270,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 391,
+      "pa": 261,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 385,
+      "pa": 244,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 275,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 353,
+      "pa": 201,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 265,
+      "pa": 299,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 317,
+      "pa": 268,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 391,
+      "pa": 281,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 316,
+      "pa": 354,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 303,
+      "pa": 265,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 333,
+      "pa": 165,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 324,
+      "pa": 277,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "BUF": [
+    {
+      "season": 2026,
+      "w": 10,
+      "l": 2,
+      "t": 0,
+      "pf": 350,
+      "pa": 244,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 481,
+      "pa": 365,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 525,
+      "pa": 368,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 451,
+      "pa": 311,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 455,
+      "pa": 286,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 483,
+      "pa": 289,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 501,
+      "pa": 375,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 314,
+      "pa": 259,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 269,
+      "pa": 374,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 302,
+      "pa": 359,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 399,
+      "pa": 378,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 379,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 343,
+      "pa": 289,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 339,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 344,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 372,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 283,
+      "pa": 425,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 258,
+      "pa": 326,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 336,
+      "pa": 342,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 252,
+      "pa": 354,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 300,
+      "pa": 311,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 271,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 395,
+      "pa": 284,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 243,
+      "pa": 279,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 379,
+      "pa": 397,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 265,
+      "pa": 420,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 315,
+      "pa": 350,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 320,
+      "pa": 229,
+      "playoff": "WC",
+      "champion": false
+    }
+  ],
+  "CAR": [
+    {
+      "season": 2026,
+      "w": 6,
+      "l": 6,
+      "t": 0,
+      "pf": 309,
+      "pa": 319,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 311,
+      "pa": 380,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 341,
+      "pa": 534,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 2,
+      "l": 15,
+      "t": 0,
+      "pf": 236,
+      "pa": 416,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 347,
+      "pa": 374,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 304,
+      "pa": 404,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 350,
+      "pa": 402,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 340,
+      "pa": 470,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 376,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 363,
+      "pa": 327,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 369,
+      "pa": 402,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 15,
+      "l": 1,
+      "t": 0,
+      "pf": 500,
+      "pa": 308,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 7,
+      "l": 8,
+      "t": 1,
+      "pf": 339,
+      "pa": 374,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 366,
+      "pa": 241,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 357,
+      "pa": 363,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 406,
+      "pa": 429,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 196,
+      "pa": 408,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 315,
+      "pa": 308,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 414,
+      "pa": 329,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 267,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 270,
+      "pa": 305,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 391,
+      "pa": 259,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 355,
+      "pa": 339,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 325,
+      "pa": 304,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 258,
+      "pa": 302,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 253,
+      "pa": 410,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 310,
+      "pa": 310,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 421,
+      "pa": 381,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "CHI": [
+    {
+      "season": 2026,
+      "w": 10,
+      "l": 2,
+      "t": 0,
+      "pf": 328,
+      "pa": 241,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 441,
+      "pa": 415,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 310,
+      "pa": 370,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 360,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 326,
+      "pa": 463,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 311,
+      "pa": 407,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 372,
+      "pa": 370,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 280,
+      "pa": 298,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 421,
+      "pa": 283,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 264,
+      "pa": 320,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 279,
+      "pa": 399,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 335,
+      "pa": 397,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 319,
+      "pa": 442,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 445,
+      "pa": 478,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 375,
+      "pa": 277,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 353,
+      "pa": 341,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 334,
+      "pa": 286,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 327,
+      "pa": 375,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 375,
+      "pa": 350,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 334,
+      "pa": 348,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 427,
+      "pa": 255,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 260,
+      "pa": 202,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 231,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 283,
+      "pa": 346,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 281,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 338,
+      "pa": 203,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 216,
+      "pa": 355,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 272,
+      "pa": 341,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "CIN": [
+    {
+      "season": 2026,
+      "w": 8,
+      "l": 4,
+      "t": 0,
+      "pf": 327,
+      "pa": 251,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 414,
+      "pa": 492,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 472,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 366,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 418,
+      "pa": 322,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 460,
+      "pa": 376,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 4,
+      "l": 11,
+      "t": 1,
+      "pf": 311,
+      "pa": 424,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 279,
+      "pa": 420,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 368,
+      "pa": 455,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 290,
+      "pa": 349,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 6,
+      "l": 9,
+      "t": 1,
+      "pf": 325,
+      "pa": 315,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 419,
+      "pa": 279,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 10,
+      "l": 5,
+      "t": 1,
+      "pf": 365,
+      "pa": 344,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 430,
+      "pa": 305,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 391,
+      "pa": 320,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 344,
+      "pa": 323,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 322,
+      "pa": 395,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 305,
+      "pa": 291,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 4,
+      "l": 11,
+      "t": 1,
+      "pf": 204,
+      "pa": 364,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 380,
+      "pa": 385,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 373,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 421,
+      "pa": 350,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 374,
+      "pa": 372,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 346,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 279,
+      "pa": 456,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 226,
+      "pa": 309,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 185,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 283,
+      "pa": 460,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "CLE": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 228,
+      "pa": 246,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 279,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 258,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 396,
+      "pa": 362,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 361,
+      "pa": 381,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 349,
+      "pa": 371,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 408,
+      "pa": 419,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 335,
+      "pa": 393,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 7,
+      "l": 8,
+      "t": 1,
+      "pf": 359,
+      "pa": 392,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 0,
+      "l": 16,
+      "t": 0,
+      "pf": 234,
+      "pa": 410,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 264,
+      "pa": 452,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 278,
+      "pa": 432,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 299,
+      "pa": 337,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 308,
+      "pa": 406,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 302,
+      "pa": 368,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 218,
+      "pa": 307,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 271,
+      "pa": 332,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 245,
+      "pa": 375,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 232,
+      "pa": 350,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 402,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 238,
+      "pa": 356,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 232,
+      "pa": 301,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 276,
+      "pa": 390,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 254,
+      "pa": 322,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 344,
+      "pa": 320,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 285,
+      "pa": 319,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 161,
+      "pa": 419,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 217,
+      "pa": 437,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "DAL": [
+    {
+      "season": 2026,
+      "w": 5,
+      "l": 8,
+      "t": 0,
+      "pf": 385,
+      "pa": 387,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 7,
+      "l": 9,
+      "t": 1,
+      "pf": 471,
+      "pa": 511,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 350,
+      "pa": 468,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 509,
+      "pa": 315,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 467,
+      "pa": 342,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 530,
+      "pa": 358,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 395,
+      "pa": 473,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 434,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 339,
+      "pa": 324,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 354,
+      "pa": 332,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 421,
+      "pa": 306,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 275,
+      "pa": 374,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 467,
+      "pa": 352,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 439,
+      "pa": 432,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 376,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 369,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 394,
+      "pa": 436,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 361,
+      "pa": 250,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 362,
+      "pa": 365,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 455,
+      "pa": 325,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 425,
+      "pa": 350,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 325,
+      "pa": 308,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 293,
+      "pa": 405,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 289,
+      "pa": 260,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 217,
+      "pa": 329,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 246,
+      "pa": 338,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 294,
+      "pa": 361,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 352,
+      "pa": 276,
+      "playoff": "WC",
+      "champion": false
+    }
+  ],
+  "DEN": [
+    {
+      "season": 2026,
+      "w": 9,
+      "l": 3,
+      "t": 0,
+      "pf": 282,
+      "pa": 247,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 401,
+      "pa": 311,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 425,
+      "pa": 311,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 357,
+      "pa": 413,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 287,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 335,
+      "pa": 322,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 323,
+      "pa": 446,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 282,
+      "pa": 316,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 329,
+      "pa": 349,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 289,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 333,
+      "pa": 297,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 355,
+      "pa": 296,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2014,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 482,
+      "pa": 354,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 606,
+      "pa": 399,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 481,
+      "pa": 289,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 309,
+      "pa": 390,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 344,
+      "pa": 471,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 326,
+      "pa": 324,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 370,
+      "pa": 448,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 320,
+      "pa": 409,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 319,
+      "pa": 305,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 395,
+      "pa": 258,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 381,
+      "pa": 304,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 381,
+      "pa": 301,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 392,
+      "pa": 344,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 340,
+      "pa": 339,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 485,
+      "pa": 369,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 314,
+      "pa": 318,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "DET": [
+    {
+      "season": 2026,
+      "w": 9,
+      "l": 3,
+      "t": 0,
+      "pf": 343,
+      "pa": 271,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 481,
+      "pa": 413,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 15,
+      "l": 2,
+      "t": 0,
+      "pf": 564,
+      "pa": 342,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 461,
+      "pa": 395,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 453,
+      "pa": 427,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 3,
+      "l": 13,
+      "t": 1,
+      "pf": 325,
+      "pa": 467,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 377,
+      "pa": 519,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 3,
+      "l": 12,
+      "t": 1,
+      "pf": 341,
+      "pa": 423,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 324,
+      "pa": 360,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 410,
+      "pa": 376,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 346,
+      "pa": 358,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 358,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 321,
+      "pa": 282,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 395,
+      "pa": 376,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 372,
+      "pa": 437,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 474,
+      "pa": 387,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 362,
+      "pa": 369,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 262,
+      "pa": 494,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 0,
+      "l": 16,
+      "t": 0,
+      "pf": 268,
+      "pa": 517,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 346,
+      "pa": 444,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 305,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 254,
+      "pa": 345,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 296,
+      "pa": 350,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 270,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 306,
+      "pa": 451,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 270,
+      "pa": 424,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 307,
+      "pa": 307,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 322,
+      "pa": 323,
+      "playoff": "WC",
+      "champion": false
+    }
+  ],
+  "GB": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 272,
+      "pa": 267,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 9,
+      "l": 7,
+      "t": 1,
+      "pf": 391,
+      "pa": 360,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 460,
+      "pa": 338,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 383,
+      "pa": 350,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 370,
+      "pa": 371,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 450,
+      "pa": 371,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 509,
+      "pa": 369,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 376,
+      "pa": 313,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 6,
+      "l": 9,
+      "t": 1,
+      "pf": 376,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 320,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 432,
+      "pa": 388,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 368,
+      "pa": 323,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 486,
+      "pa": 348,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 7,
+      "t": 1,
+      "pf": 417,
+      "pa": 428,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 433,
+      "pa": 336,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 15,
+      "l": 1,
+      "t": 0,
+      "pf": 560,
+      "pa": 359,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 388,
+      "pa": 240,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2009,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 461,
+      "pa": 297,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 419,
+      "pa": 380,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 435,
+      "pa": 291,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 301,
+      "pa": 366,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 298,
+      "pa": 344,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 424,
+      "pa": 380,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 442,
+      "pa": 307,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 398,
+      "pa": 328,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 390,
+      "pa": 266,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 353,
+      "pa": 323,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 357,
+      "pa": 341,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "HOU": [
+    {
+      "season": 2026,
+      "w": 5,
+      "l": 7,
+      "t": 0,
+      "pf": 295,
+      "pa": 258,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 404,
+      "pa": 295,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 372,
+      "pa": 372,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 377,
+      "pa": 353,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 3,
+      "l": 13,
+      "t": 1,
+      "pf": 289,
+      "pa": 420,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 280,
+      "pa": 452,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 384,
+      "pa": 464,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 378,
+      "pa": 385,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 402,
+      "pa": 316,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 338,
+      "pa": 436,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 279,
+      "pa": 328,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 339,
+      "pa": 313,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 372,
+      "pa": 307,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 276,
+      "pa": 428,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 416,
+      "pa": 331,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 381,
+      "pa": 278,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 390,
+      "pa": 427,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 388,
+      "pa": 333,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 366,
+      "pa": 394,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 379,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 267,
+      "pa": 366,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 260,
+      "pa": 431,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 309,
+      "pa": 339,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 255,
+      "pa": 380,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 213,
+      "pa": 356,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "IND": [
+    {
+      "season": 2026,
+      "w": 3,
+      "l": 9,
+      "t": 0,
+      "pf": 241,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 466,
+      "pa": 412,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 377,
+      "pa": 427,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 396,
+      "pa": 415,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 4,
+      "l": 12,
+      "t": 1,
+      "pf": 289,
+      "pa": 427,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 451,
+      "pa": 365,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 451,
+      "pa": 362,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 361,
+      "pa": 373,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 433,
+      "pa": 344,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 263,
+      "pa": 404,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 411,
+      "pa": 392,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 333,
+      "pa": 408,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 458,
+      "pa": 369,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 391,
+      "pa": 336,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 357,
+      "pa": 387,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 243,
+      "pa": 430,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 435,
+      "pa": 388,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 416,
+      "pa": 307,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 377,
+      "pa": 298,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 450,
+      "pa": 262,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 427,
+      "pa": 360,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2005,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 439,
+      "pa": 247,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 522,
+      "pa": 351,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 447,
+      "pa": 336,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 349,
+      "pa": 313,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 413,
+      "pa": 486,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 429,
+      "pa": 326,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 423,
+      "pa": 333,
+      "playoff": "DIV",
+      "champion": false
+    }
+  ],
+  "JAX": [
+    {
+      "season": 2026,
+      "w": 8,
+      "l": 4,
+      "t": 0,
+      "pf": 333,
+      "pa": 214,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 474,
+      "pa": 336,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 320,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 377,
+      "pa": 371,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 404,
+      "pa": 350,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 253,
+      "pa": 457,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 306,
+      "pa": 492,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 300,
+      "pa": 397,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 245,
+      "pa": 316,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 417,
+      "pa": 268,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 318,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 376,
+      "pa": 448,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 249,
+      "pa": 412,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 247,
+      "pa": 449,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 255,
+      "pa": 444,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 243,
+      "pa": 329,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 353,
+      "pa": 419,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 290,
+      "pa": 380,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 302,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 411,
+      "pa": 304,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 371,
+      "pa": 274,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 361,
+      "pa": 269,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 261,
+      "pa": 280,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 276,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 328,
+      "pa": 315,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 294,
+      "pa": 286,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 367,
+      "pa": 327,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 396,
+      "pa": 217,
+      "playoff": "CON",
+      "champion": false
+    }
+  ],
+  "KC": [
+    {
+      "season": 2026,
+      "w": 9,
+      "l": 3,
+      "t": 0,
+      "pf": 298,
+      "pa": 186,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 362,
+      "pa": 328,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 15,
+      "l": 2,
+      "t": 0,
+      "pf": 385,
+      "pa": 326,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 371,
+      "pa": 294,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2022,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 496,
+      "pa": 369,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2021,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 480,
+      "pa": 364,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 473,
+      "pa": 362,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 451,
+      "pa": 308,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2018,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 565,
+      "pa": 421,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 415,
+      "pa": 339,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 389,
+      "pa": 311,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 405,
+      "pa": 287,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 353,
+      "pa": 281,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 430,
+      "pa": 305,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 211,
+      "pa": 425,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 212,
+      "pa": 338,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 366,
+      "pa": 326,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 294,
+      "pa": 424,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 291,
+      "pa": 440,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 226,
+      "pa": 335,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 331,
+      "pa": 315,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 403,
+      "pa": 325,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 483,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 484,
+      "pa": 332,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 467,
+      "pa": 399,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 320,
+      "pa": 344,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 355,
+      "pa": 354,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 390,
+      "pa": 322,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "LAC": [
+    {
+      "season": 2026,
+      "w": 1,
+      "l": 11,
+      "t": 0,
+      "pf": 190,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 368,
+      "pa": 340,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 402,
+      "pa": 301,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 346,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 391,
+      "pa": 384,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 474,
+      "pa": 459,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 384,
+      "pa": 426,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 337,
+      "pa": 345,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 428,
+      "pa": 329,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 355,
+      "pa": 272,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 410,
+      "pa": 423,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 320,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 348,
+      "pa": 348,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 396,
+      "pa": 348,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 350,
+      "pa": 350,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 406,
+      "pa": 377,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 441,
+      "pa": 322,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 454,
+      "pa": 320,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 439,
+      "pa": 347,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 412,
+      "pa": 284,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 492,
+      "pa": 303,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 418,
+      "pa": 312,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 446,
+      "pa": 313,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 313,
+      "pa": 441,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 333,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 332,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 269,
+      "pa": 440,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 269,
+      "pa": 316,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "LAR": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 284,
+      "pa": 217,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 518,
+      "pa": 346,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 367,
+      "pa": 386,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 404,
+      "pa": 377,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 307,
+      "pa": 384,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 460,
+      "pa": 372,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2020,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 372,
+      "pa": 296,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 394,
+      "pa": 364,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 527,
+      "pa": 384,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 478,
+      "pa": 329,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 224,
+      "pa": 394,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 280,
+      "pa": 330,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 324,
+      "pa": 354,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 348,
+      "pa": 364,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 8,
+      "t": 1,
+      "pf": 299,
+      "pa": 348,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 193,
+      "pa": 407,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 289,
+      "pa": 328,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 175,
+      "pa": 436,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 232,
+      "pa": 465,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 263,
+      "pa": 438,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 367,
+      "pa": 381,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 363,
+      "pa": 429,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 319,
+      "pa": 392,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 447,
+      "pa": 328,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 316,
+      "pa": 369,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 503,
+      "pa": 273,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 540,
+      "pa": 471,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 526,
+      "pa": 242,
+      "playoff": "SB",
+      "champion": true
+    }
+  ],
+  "LV": [
+    {
+      "season": 2026,
+      "w": 5,
+      "l": 7,
+      "t": 0,
+      "pf": 291,
+      "pa": 340,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 241,
+      "pa": 432,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 309,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 332,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 395,
+      "pa": 418,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 374,
+      "pa": 439,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 434,
+      "pa": 478,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 313,
+      "pa": 419,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 290,
+      "pa": 467,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 301,
+      "pa": 373,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 416,
+      "pa": 385,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 359,
+      "pa": 399,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 253,
+      "pa": 452,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 322,
+      "pa": 453,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 290,
+      "pa": 443,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 359,
+      "pa": 433,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 410,
+      "pa": 371,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 197,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 263,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 283,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 168,
+      "pa": 332,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 290,
+      "pa": 383,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 320,
+      "pa": 442,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 270,
+      "pa": 379,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 450,
+      "pa": 304,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 399,
+      "pa": 327,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 479,
+      "pa": 299,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 390,
+      "pa": 329,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "MIA": [
+    {
+      "season": 2026,
+      "w": 1,
+      "l": 11,
+      "t": 0,
+      "pf": 179,
+      "pa": 314,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 347,
+      "pa": 424,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 345,
+      "pa": 364,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 496,
+      "pa": 391,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 397,
+      "pa": 399,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 341,
+      "pa": 373,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 404,
+      "pa": 338,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 306,
+      "pa": 494,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 319,
+      "pa": 433,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 281,
+      "pa": 393,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 363,
+      "pa": 380,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 310,
+      "pa": 389,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 388,
+      "pa": 373,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 317,
+      "pa": 335,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 288,
+      "pa": 317,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 329,
+      "pa": 313,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 273,
+      "pa": 333,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 360,
+      "pa": 390,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 345,
+      "pa": 317,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 1,
+      "l": 15,
+      "t": 0,
+      "pf": 267,
+      "pa": 437,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 260,
+      "pa": 283,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 318,
+      "pa": 317,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 275,
+      "pa": 354,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 311,
+      "pa": 261,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 378,
+      "pa": 301,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 344,
+      "pa": 290,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 323,
+      "pa": 226,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 326,
+      "pa": 336,
+      "playoff": "DIV",
+      "champion": false
+    }
+  ],
+  "MIN": [
+    {
+      "season": 2026,
+      "w": 10,
+      "l": 3,
+      "t": 0,
+      "pf": 254,
+      "pa": 201,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 344,
+      "pa": 333,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 432,
+      "pa": 332,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 344,
+      "pa": 362,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 424,
+      "pa": 427,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 425,
+      "pa": 426,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 430,
+      "pa": 475,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 407,
+      "pa": 303,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 8,
+      "l": 7,
+      "t": 1,
+      "pf": 360,
+      "pa": 341,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 382,
+      "pa": 252,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 327,
+      "pa": 307,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 365,
+      "pa": 302,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 325,
+      "pa": 343,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 5,
+      "l": 10,
+      "t": 1,
+      "pf": 391,
+      "pa": 480,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 379,
+      "pa": 348,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 340,
+      "pa": 449,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 281,
+      "pa": 348,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 470,
+      "pa": 312,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 379,
+      "pa": 333,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 365,
+      "pa": 311,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 282,
+      "pa": 327,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 306,
+      "pa": 344,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 405,
+      "pa": 395,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 416,
+      "pa": 353,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 390,
+      "pa": 442,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 290,
+      "pa": 390,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 397,
+      "pa": 371,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 399,
+      "pa": 335,
+      "playoff": "DIV",
+      "champion": false
+    }
+  ],
+  "NE": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 6,
+      "t": 0,
+      "pf": 291,
+      "pa": 286,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 490,
+      "pa": 320,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 289,
+      "pa": 417,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 236,
+      "pa": 366,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 364,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 462,
+      "pa": 303,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 326,
+      "pa": 353,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 420,
+      "pa": 225,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 436,
+      "pa": 325,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2017,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 458,
+      "pa": 296,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 441,
+      "pa": 250,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2015,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 465,
+      "pa": 315,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 468,
+      "pa": 313,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2013,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 444,
+      "pa": 338,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 557,
+      "pa": 331,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 513,
+      "pa": 342,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 518,
+      "pa": 313,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 427,
+      "pa": 285,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 410,
+      "pa": 309,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 16,
+      "l": 0,
+      "t": 0,
+      "pf": 589,
+      "pa": 274,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 385,
+      "pa": 237,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 379,
+      "pa": 338,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 437,
+      "pa": 260,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2003,
+      "w": 14,
+      "l": 2,
+      "t": 0,
+      "pf": 348,
+      "pa": 238,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 381,
+      "pa": 346,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 371,
+      "pa": 272,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2000,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 276,
+      "pa": 338,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 299,
+      "pa": 284,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "NO": [
+    {
+      "season": 2026,
+      "w": 3,
+      "l": 9,
+      "t": 0,
+      "pf": 244,
+      "pa": 309,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 306,
+      "pa": 383,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 338,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 402,
+      "pa": 327,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 330,
+      "pa": 345,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 364,
+      "pa": 335,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 482,
+      "pa": 337,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 458,
+      "pa": 341,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 504,
+      "pa": 353,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 448,
+      "pa": 326,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 469,
+      "pa": 454,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 408,
+      "pa": 476,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 401,
+      "pa": 424,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 414,
+      "pa": 304,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 461,
+      "pa": 454,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 547,
+      "pa": 339,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 384,
+      "pa": 307,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 510,
+      "pa": 341,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2008,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 463,
+      "pa": 393,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 379,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 413,
+      "pa": 322,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 235,
+      "pa": 398,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 348,
+      "pa": 405,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 340,
+      "pa": 326,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 432,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 333,
+      "pa": 409,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 354,
+      "pa": 305,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 260,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "NYG": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 4,
+      "t": 1,
+      "pf": 283,
+      "pa": 277,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 381,
+      "pa": 439,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 273,
+      "pa": 415,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 266,
+      "pa": 407,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 7,
+      "t": 1,
+      "pf": 365,
+      "pa": 371,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 258,
+      "pa": 416,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 280,
+      "pa": 357,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 341,
+      "pa": 451,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 369,
+      "pa": 412,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 246,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 310,
+      "pa": 284,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 420,
+      "pa": 442,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 380,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 294,
+      "pa": 383,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 429,
+      "pa": 344,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 394,
+      "pa": 400,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 394,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 402,
+      "pa": 427,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 427,
+      "pa": 294,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 373,
+      "pa": 351,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 355,
+      "pa": 362,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 422,
+      "pa": 314,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 303,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 243,
+      "pa": 387,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 320,
+      "pa": 279,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 294,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 328,
+      "pa": 246,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 299,
+      "pa": 358,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "NYJ": [
+    {
+      "season": 2026,
+      "w": 4,
+      "l": 8,
+      "t": 0,
+      "pf": 244,
+      "pa": 290,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 300,
+      "pa": 503,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 338,
+      "pa": 404,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 268,
+      "pa": 355,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 296,
+      "pa": 316,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 310,
+      "pa": 504,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 243,
+      "pa": 457,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 276,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 333,
+      "pa": 441,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 298,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 275,
+      "pa": 409,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 387,
+      "pa": 314,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 283,
+      "pa": 401,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 290,
+      "pa": 387,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 281,
+      "pa": 375,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 377,
+      "pa": 363,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 367,
+      "pa": 304,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 348,
+      "pa": 236,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 405,
+      "pa": 356,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 268,
+      "pa": 355,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 316,
+      "pa": 295,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 240,
+      "pa": 355,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 333,
+      "pa": 261,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 283,
+      "pa": 299,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 359,
+      "pa": 336,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 308,
+      "pa": 295,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 321,
+      "pa": 321,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 308,
+      "pa": 309,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "PHI": [
+    {
+      "season": 2026,
+      "w": 4,
+      "l": 8,
+      "t": 0,
+      "pf": 244,
+      "pa": 314,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 379,
+      "pa": 325,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 463,
+      "pa": 303,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2023,
+      "w": 11,
+      "l": 6,
+      "t": 0,
+      "pf": 433,
+      "pa": 428,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 477,
+      "pa": 344,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 444,
+      "pa": 385,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 4,
+      "l": 11,
+      "t": 1,
+      "pf": 334,
+      "pa": 418,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 385,
+      "pa": 354,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 367,
+      "pa": 348,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 457,
+      "pa": 295,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2016,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 367,
+      "pa": 331,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 377,
+      "pa": 430,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 474,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 442,
+      "pa": 382,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 280,
+      "pa": 444,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 396,
+      "pa": 328,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 439,
+      "pa": 377,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 429,
+      "pa": 337,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 6,
+      "t": 1,
+      "pf": 416,
+      "pa": 289,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 336,
+      "pa": 300,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 398,
+      "pa": 328,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 310,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 386,
+      "pa": 260,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 374,
+      "pa": 287,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 415,
+      "pa": 241,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 343,
+      "pa": 208,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 351,
+      "pa": 245,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 272,
+      "pa": 357,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "PIT": [
+    {
+      "season": 2026,
+      "w": 8,
+      "l": 4,
+      "t": 0,
+      "pf": 254,
+      "pa": 216,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 397,
+      "pa": 387,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 380,
+      "pa": 347,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 304,
+      "pa": 324,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 308,
+      "pa": 346,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 9,
+      "l": 7,
+      "t": 1,
+      "pf": 343,
+      "pa": 398,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 416,
+      "pa": 312,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 289,
+      "pa": 303,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 9,
+      "l": 6,
+      "t": 1,
+      "pf": 428,
+      "pa": 360,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 406,
+      "pa": 308,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 399,
+      "pa": 327,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 423,
+      "pa": 319,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 436,
+      "pa": 368,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 379,
+      "pa": 370,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 336,
+      "pa": 314,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 325,
+      "pa": 227,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 375,
+      "pa": 232,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 368,
+      "pa": 324,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 347,
+      "pa": 223,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2007,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 393,
+      "pa": 269,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 353,
+      "pa": 315,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 389,
+      "pa": 258,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2004,
+      "w": 15,
+      "l": 1,
+      "t": 0,
+      "pf": 372,
+      "pa": 251,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 300,
+      "pa": 327,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 10,
+      "l": 5,
+      "t": 1,
+      "pf": 390,
+      "pa": 345,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 352,
+      "pa": 212,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 321,
+      "pa": 255,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 317,
+      "pa": 320,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "SEA": [
+    {
+      "season": 2026,
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 276,
+      "pa": 205,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 14,
+      "l": 3,
+      "t": 0,
+      "pf": 483,
+      "pa": 292,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 375,
+      "pa": 368,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 364,
+      "pa": 402,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 407,
+      "pa": 401,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 395,
+      "pa": 366,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 459,
+      "pa": 371,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 405,
+      "pa": 398,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 428,
+      "pa": 347,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 366,
+      "pa": 332,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 10,
+      "l": 5,
+      "t": 1,
+      "pf": 354,
+      "pa": 292,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 423,
+      "pa": 277,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 394,
+      "pa": 254,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 417,
+      "pa": 231,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2012,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 412,
+      "pa": 245,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 321,
+      "pa": 315,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 310,
+      "pa": 407,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 280,
+      "pa": 390,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 294,
+      "pa": 392,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 393,
+      "pa": 291,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 335,
+      "pa": 341,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 452,
+      "pa": 271,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 371,
+      "pa": 373,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 404,
+      "pa": 327,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 355,
+      "pa": 369,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 301,
+      "pa": 324,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 320,
+      "pa": 405,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 338,
+      "pa": 298,
+      "playoff": "WC",
+      "champion": false
+    }
+  ],
+  "SF": [
+    {
+      "season": 2026,
+      "w": 11,
+      "l": 1,
+      "t": 0,
+      "pf": 369,
+      "pa": 246,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 437,
+      "pa": 371,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 389,
+      "pa": 436,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 491,
+      "pa": 298,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 450,
+      "pa": 277,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 427,
+      "pa": 365,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 376,
+      "pa": 390,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 479,
+      "pa": 310,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 342,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 331,
+      "pa": 383,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 309,
+      "pa": 480,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 238,
+      "pa": 387,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 306,
+      "pa": 340,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 406,
+      "pa": 272,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 11,
+      "l": 4,
+      "t": 1,
+      "pf": 397,
+      "pa": 273,
+      "playoff": "SB",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 380,
+      "pa": 229,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 305,
+      "pa": 346,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 330,
+      "pa": 281,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 339,
+      "pa": 381,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 219,
+      "pa": 364,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 298,
+      "pa": 412,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 239,
+      "pa": 428,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 259,
+      "pa": 452,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 384,
+      "pa": 337,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 367,
+      "pa": 351,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 409,
+      "pa": 282,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 388,
+      "pa": 422,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 295,
+      "pa": 453,
+      "playoff": null,
+      "champion": false
+    }
+  ],
+  "TB": [
+    {
+      "season": 2026,
+      "w": 4,
+      "l": 8,
+      "t": 0,
+      "pf": 263,
+      "pa": 259,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 380,
+      "pa": 411,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 10,
+      "l": 7,
+      "t": 0,
+      "pf": 502,
+      "pa": 385,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 9,
+      "l": 8,
+      "t": 0,
+      "pf": 348,
+      "pa": 325,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 8,
+      "l": 9,
+      "t": 0,
+      "pf": 313,
+      "pa": 358,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 13,
+      "l": 4,
+      "t": 0,
+      "pf": 511,
+      "pa": 353,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 492,
+      "pa": 355,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2019,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 458,
+      "pa": 449,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 396,
+      "pa": 464,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 335,
+      "pa": 382,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 354,
+      "pa": 369,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 342,
+      "pa": 417,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 277,
+      "pa": 410,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 288,
+      "pa": 389,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 389,
+      "pa": 394,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 287,
+      "pa": 494,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 341,
+      "pa": 318,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 244,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 361,
+      "pa": 323,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 334,
+      "pa": 270,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 211,
+      "pa": 353,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 300,
+      "pa": 274,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 301,
+      "pa": 304,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 301,
+      "pa": 264,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 346,
+      "pa": 196,
+      "playoff": "SB",
+      "champion": true
+    },
+    {
+      "season": 2001,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 324,
+      "pa": 280,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 388,
+      "pa": 269,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 270,
+      "pa": 235,
+      "playoff": "CON",
+      "champion": false
+    }
+  ],
+  "TEN": [
+    {
+      "season": 2026,
+      "w": 2,
+      "l": 10,
+      "t": 0,
+      "pf": 244,
+      "pa": 347,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 284,
+      "pa": 478,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 3,
+      "l": 14,
+      "t": 0,
+      "pf": 311,
+      "pa": 460,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 6,
+      "l": 11,
+      "t": 0,
+      "pf": 305,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 298,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 419,
+      "pa": 354,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 491,
+      "pa": 439,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 402,
+      "pa": 331,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 310,
+      "pa": 303,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 334,
+      "pa": 356,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 381,
+      "pa": 378,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 299,
+      "pa": 423,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 2,
+      "l": 14,
+      "t": 0,
+      "pf": 254,
+      "pa": 438,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 362,
+      "pa": 381,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 330,
+      "pa": 471,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 325,
+      "pa": 317,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 356,
+      "pa": 339,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 354,
+      "pa": 402,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 375,
+      "pa": 234,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 301,
+      "pa": 297,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 324,
+      "pa": 400,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 299,
+      "pa": 421,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 344,
+      "pa": 439,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 12,
+      "l": 4,
+      "t": 0,
+      "pf": 435,
+      "pa": 324,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 11,
+      "l": 5,
+      "t": 0,
+      "pf": 367,
+      "pa": 324,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 336,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 346,
+      "pa": 191,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 13,
+      "l": 3,
+      "t": 0,
+      "pf": 392,
+      "pa": 324,
+      "playoff": "SB",
+      "champion": false
+    }
+  ],
+  "WSH": [
+    {
+      "season": 2026,
+      "w": 5,
+      "l": 6,
+      "t": 1,
+      "pf": 265,
+      "pa": 287,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2025,
+      "w": 5,
+      "l": 12,
+      "t": 0,
+      "pf": 356,
+      "pa": 451,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2024,
+      "w": 12,
+      "l": 5,
+      "t": 0,
+      "pf": 485,
+      "pa": 391,
+      "playoff": "CON",
+      "champion": false
+    },
+    {
+      "season": 2023,
+      "w": 4,
+      "l": 13,
+      "t": 0,
+      "pf": 329,
+      "pa": 518,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2022,
+      "w": 8,
+      "l": 8,
+      "t": 1,
+      "pf": 321,
+      "pa": 343,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2021,
+      "w": 7,
+      "l": 10,
+      "t": 0,
+      "pf": 335,
+      "pa": 434,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2020,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 335,
+      "pa": 329,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2019,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 266,
+      "pa": 435,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2018,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 281,
+      "pa": 359,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2017,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 342,
+      "pa": 388,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2016,
+      "w": 8,
+      "l": 7,
+      "t": 1,
+      "pf": 396,
+      "pa": 383,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2015,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 388,
+      "pa": 379,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2014,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 301,
+      "pa": 438,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2013,
+      "w": 3,
+      "l": 13,
+      "t": 0,
+      "pf": 334,
+      "pa": 478,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2012,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 436,
+      "pa": 388,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2011,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 288,
+      "pa": 367,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2010,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 302,
+      "pa": 377,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2009,
+      "w": 4,
+      "l": 12,
+      "t": 0,
+      "pf": 266,
+      "pa": 336,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2008,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 265,
+      "pa": 296,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2007,
+      "w": 9,
+      "l": 7,
+      "t": 0,
+      "pf": 334,
+      "pa": 310,
+      "playoff": "WC",
+      "champion": false
+    },
+    {
+      "season": 2006,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 307,
+      "pa": 376,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2005,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 359,
+      "pa": 293,
+      "playoff": "DIV",
+      "champion": false
+    },
+    {
+      "season": 2004,
+      "w": 6,
+      "l": 10,
+      "t": 0,
+      "pf": 240,
+      "pa": 265,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2003,
+      "w": 5,
+      "l": 11,
+      "t": 0,
+      "pf": 287,
+      "pa": 372,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2002,
+      "w": 7,
+      "l": 9,
+      "t": 0,
+      "pf": 307,
+      "pa": 365,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2001,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 256,
+      "pa": 303,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 2000,
+      "w": 8,
+      "l": 8,
+      "t": 0,
+      "pf": 281,
+      "pa": 269,
+      "playoff": null,
+      "champion": false
+    },
+    {
+      "season": 1999,
+      "w": 10,
+      "l": 6,
+      "t": 0,
+      "pf": 443,
+      "pa": 377,
+      "playoff": "DIV",
+      "champion": false
+    }
+  ]
+}

@@ -1,10 +1,13 @@
 import Link from 'next/link';
 import { getDict } from '@/lib/i18n';
+import { standings, teamById } from '@/lib/data';
 
 export default async function Home({ params }) {
   const { lang } = await params;
   const t = getDict(lang);
   const h = t.home;
+  const best = standings.teams[0];
+  const bestTeam = teamById(best.id);
   const explore = [
     { key: 'learn', href: 'apprendre/' },
     { key: 'teams', href: 'equipes/' },
@@ -32,6 +35,10 @@ export default async function Home({ params }) {
 
       <h2>{h.newsTitle}</h2>
       <div className="grid">
+        <Link href={`/${lang}/saison/#standings`} className="card card-link">
+          <h3>{t.live.bestRecord} {standings.season}</h3>
+          <p className="muted">{bestTeam.name} : {best.w}-{best.l}{best.t ? `-${best.t}` : ''}</p>
+        </Link>
         {h.news.map(n => (
           <div key={n.title} className="card">
             <h3>{n.title}</h3>

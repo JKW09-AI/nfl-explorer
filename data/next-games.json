@@ -1,0 +1,118 @@
+{
+  "season": 2026,
+  "week": 14,
+  "games": [
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "TB",
+      "home": "BAL",
+      "stadium": "M&T Bank Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "NO",
+      "home": "CAR",
+      "stadium": "Bank of America Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "ATL",
+      "home": "CLE",
+      "stadium": "Huntington Bank Field"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "TEN",
+      "home": "DET",
+      "stadium": "Ford Field"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "CHI",
+      "home": "MIA",
+      "stadium": "Hard Rock Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "DEN",
+      "home": "NYJ",
+      "stadium": "MetLife Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "IND",
+      "home": "PHI",
+      "stadium": "Lincoln Financial Field"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "HOU",
+      "home": "WSH",
+      "stadium": "Northwest Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "away": "KC",
+      "home": "CIN",
+      "stadium": "Paycor Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T21:05:00.000Z",
+      "away": "LAC",
+      "home": "LV",
+      "stadium": "Allegiant Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T21:25:00.000Z",
+      "away": "NYG",
+      "home": "SEA",
+      "stadium": "Lumen Field"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-13T21:25:00.000Z",
+      "away": "LAR",
+      "home": "SF",
+      "stadium": "Levi's Stadium"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-14T01:20:00.000Z",
+      "away": "BUF",
+      "home": "GB",
+      "stadium": "Lambeau Field"
+    },
+    {
+      "week": 14,
+      "type": "REG",
+      "kickoff": "2026-12-15T01:15:00.000Z",
+      "away": "PIT",
+      "home": "JAX",
+      "stadium": "EverBank Stadium"
+    }
+  ]
+}

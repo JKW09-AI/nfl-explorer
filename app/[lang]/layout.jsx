@@ -2,8 +2,8 @@ import { Oswald, Barlow } from 'next/font/google';
 import Link from 'next/link';
 import '../globals.css';
 import { getDict, otherLang, formatDate } from '@/lib/i18n';
-import { searchIndex } from '@/lib/data';
-import { LANGS, DATA_CHECKED } from '@/config/site';
+import { searchIndex, meta } from '@/lib/data';
+import { LANGS } from '@/config/site';
 import { TopNav, TabBar, LangSwitch } from '@/components/Nav';
 import Search from '@/components/Search';
 import SWRegister from '@/components/SWRegister';
@@ -54,7 +54,7 @@ export default async function LangLayout({ children, params }) {
         <main className="container">
           {children}
           <footer className="footer">
-            <p>{t.footer.independent} {t.footer.checked} {formatDate(DATA_CHECKED, lang)}.</p>
+            <p>{t.footer.independent} {t.live.updated} {formatDate(meta.updatedAt.slice(0, 10), lang)}. {t.live.source}</p>
           </footer>
         </main>
         <TabBar lang={lang} labels={t.nav} />

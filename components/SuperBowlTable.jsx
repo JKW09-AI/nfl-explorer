@@ -7,7 +7,7 @@ export default function SuperBowlTable({ rows, labels }) {
   const [q, setQ] = useState('');
   const list = useMemo(() => {
     const nq = norm(q.trim());
-    return rows.filter(r => !nq || [r.winner, r.loser, r.mvp].some(v => norm(v).includes(nq)));
+    return rows.filter(r => !nq || [r.winner, r.loser, r.mvp || ''].some(v => norm(v).includes(nq)));
   }, [q, rows]);
   return (
     <>
@@ -27,7 +27,7 @@ export default function SuperBowlTable({ rows, labels }) {
                 <td className="win">{r.winner}</td>
                 <td className="nowrap">{r.score}</td>
                 <td>{r.loser}</td>
-                <td>{r.mvp}</td>
+                <td>{r.mvp || '—'}</td>
                 <td className="muted">{r.venue}</td>
               </tr>
             ))}
