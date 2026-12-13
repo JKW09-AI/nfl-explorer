@@ -1,4 +1,4 @@
-# Foot US Explorer (nom provisoire)
+# Premier Down
 
 Guide bilingue FR/EN pour comprendre la NFL : règles et tactiques par niveau, 32 équipes, saison et playoffs, Super Bowls, lexique et quiz.
 
@@ -16,7 +16,7 @@ Version 0.2, phase 1 de la feuille de route (décembre 2026).
 
 ## Changer le nom
 
-1. Ouvre `config/site.js` et remplace `Foot US Explorer`.
+1. Ouvre `config/site.js` et remplace `Premier Down`.
 2. Fais de même dans `public/manifest.webmanifest` (champs `name` et `short_name`).
 
 ## Où sont les données

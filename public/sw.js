@@ -1,6 +1,6 @@
 // Service worker : le site reste consultable hors ligne.
 // Pages : réseau d'abord (données fraîches), sinon cache. Fichiers du build : cache d'abord.
-const CACHE = 'foot-us-v2';
+const CACHE = 'premier-down-v3';
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(c => c.addAll(['/fr/', '/en/', '/manifest.webmanifest', '/icon.svg'])));
