@@ -2,29 +2,29 @@
   "season": 2026,
   "passingYards": [
     {
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "value": 3759
+    },
+    {
+      "name": "Jordan Love",
+      "team": "GB",
+      "value": 3662
+    },
+    {
       "name": "Kirk Cousins",
       "team": "MIN",
       "value": 3616
     },
     {
-      "name": "Joe Burrow",
-      "team": "CIN",
-      "value": 3542
+      "name": "Jared Goff",
+      "team": "DET",
+      "value": 3573
     },
     {
       "name": "Dak Prescott",
       "team": "DAL",
       "value": 3533
-    },
-    {
-      "name": "Jordan Love",
-      "team": "GB",
-      "value": 3380
-    },
-    {
-      "name": "Jared Goff",
-      "team": "DET",
-      "value": 3287
     }
   ],
   "passingTds": [
@@ -34,24 +34,24 @@
       "value": 30
     },
     {
+      "name": "Brock Purdy",
+      "team": "SF",
+      "value": 29
+    },
+    {
       "name": "Dak Prescott",
       "team": "DAL",
       "value": 28
     },
     {
-      "name": "Brock Purdy",
-      "team": "SF",
+      "name": "Jordan Love",
+      "team": "GB",
       "value": 27
     },
     {
-      "name": "Kirk Cousins",
-      "team": "MIN",
-      "value": 25
-    },
-    {
-      "name": "C.J. Stroud",
-      "team": "HOU",
-      "value": 25
+      "name": "Bryce Young",
+      "team": "CAR",
+      "value": 26
     }
   ],
   "rushingYards": [
@@ -63,29 +63,29 @@
     {
       "name": "James Cook",
       "team": "BUF",
-      "value": 1230
-    },
-    {
-      "name": "Bucky Irving",
-      "team": "TB",
-      "value": 1122
-    },
-    {
-      "name": "Bijan Robinson",
-      "team": "ATL",
-      "value": 1120
+      "value": 1326
     },
     {
       "name": "Chuba Hubbard",
       "team": "CAR",
-      "value": 1080
+      "value": 1254
+    },
+    {
+      "name": "Bucky Irving",
+      "team": "TB",
+      "value": 1170
+    },
+    {
+      "name": "Bijan Robinson",
+      "team": "ATL",
+      "value": 1151
     }
   ],
   "receivingYards": [
     {
       "name": "Jaxon Smith-Njigba",
       "team": "SEA",
-      "value": 1377
+      "value": 1548
     },
     {
       "name": "CeeDee Lamb",
@@ -95,23 +95,28 @@
     {
       "name": "Ja'Marr Chase",
       "team": "CIN",
-      "value": 1096
+      "value": 1176
+    },
+    {
+      "name": "Chris Olave",
+      "team": "NO",
+      "value": 1150
     },
     {
       "name": "Christian Watson",
       "team": "GB",
-      "value": 1084
-    },
-    {
-      "name": "Matthew Golden",
-      "team": "GB",
-      "value": 1028
+      "value": 1132
     }
   ],
   "sacks": [
     {
       "name": "Boye Mafe",
       "team": "CIN",
+      "value": 13.5
+    },
+    {
+      "name": "David Bailey",
+      "team": "NYJ",
       "value": 12.5
     },
     {
@@ -125,11 +130,6 @@
       "value": 11.5
     },
     {
-      "name": "David Bailey",
-      "team": "NYJ",
-      "value": 11.5
-    },
-    {
       "name": "Carl Granderson",
       "team": "NO",
       "value": 10.5
@@ -139,7 +139,7 @@
     {
       "name": "Xavier McKinney",
       "team": "GB",
-      "value": 7
+      "value": 8
     },
     {
       "name": "Alex Anzalone",

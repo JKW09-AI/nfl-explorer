@@ -285,10 +285,10 @@
     {
       "season": 2026,
       "w": 3,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 227,
-      "pa": 306,
+      "pf": 240,
+      "pa": 333,
       "playoff": null,
       "champion": false
     },
@@ -567,10 +567,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 265,
-      "pa": 320,
+      "pf": 297,
+      "pa": 353,
       "playoff": null,
       "champion": false
     },
@@ -848,11 +848,11 @@
   "BUF": [
     {
       "season": 2026,
-      "w": 10,
+      "w": 11,
       "l": 2,
       "t": 0,
-      "pf": 350,
-      "pa": 244,
+      "pf": 390,
+      "pa": 281,
       "playoff": null,
       "champion": false
     },
@@ -1130,11 +1130,11 @@
   "CAR": [
     {
       "season": 2026,
-      "w": 6,
+      "w": 7,
       "l": 6,
       "t": 0,
-      "pf": 309,
-      "pa": 319,
+      "pf": 361,
+      "pa": 354,
       "playoff": null,
       "champion": false
     },
@@ -1412,11 +1412,11 @@
   "CHI": [
     {
       "season": 2026,
-      "w": 10,
+      "w": 11,
       "l": 2,
       "t": 0,
-      "pf": 328,
-      "pa": 241,
+      "pf": 357,
+      "pa": 264,
       "playoff": null,
       "champion": false
     },
@@ -1694,11 +1694,11 @@
   "CIN": [
     {
       "season": 2026,
-      "w": 8,
+      "w": 9,
       "l": 4,
       "t": 0,
-      "pf": 327,
-      "pa": 251,
+      "pf": 357,
+      "pa": 271,
       "playoff": null,
       "champion": false
     },
@@ -1976,11 +1976,11 @@
   "CLE": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 0,
-      "pf": 228,
-      "pa": 246,
+      "pf": 255,
+      "pa": 259,
       "playoff": null,
       "champion": false
     },
@@ -2540,11 +2540,11 @@
   "DEN": [
     {
       "season": 2026,
-      "w": 9,
+      "w": 10,
       "l": 3,
       "t": 0,
-      "pf": 282,
-      "pa": 247,
+      "pf": 306,
+      "pa": 269,
       "playoff": null,
       "champion": false
     },
@@ -2822,11 +2822,11 @@
   "DET": [
     {
       "season": 2026,
-      "w": 9,
+      "w": 10,
       "l": 3,
       "t": 0,
-      "pf": 343,
-      "pa": 271,
+      "pf": 374,
+      "pa": 295,
       "playoff": null,
       "champion": false
     },
@@ -3105,10 +3105,10 @@
     {
       "season": 2026,
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 272,
-      "pa": 267,
+      "pf": 309,
+      "pa": 307,
       "playoff": null,
       "champion": false
     },
@@ -3387,10 +3387,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pf": 295,
-      "pa": 258,
+      "pf": 314,
+      "pa": 280,
       "playoff": null,
       "champion": false
     },
@@ -3638,10 +3638,10 @@
   "IND": [
     {
       "season": 2026,
-      "w": 3,
+      "w": 4,
       "l": 9,
       "t": 0,
-      "pf": 241,
+      "pf": 268,
       "pa": 331,
       "playoff": null,
       "champion": false
@@ -4203,10 +4203,10 @@
     {
       "season": 2026,
       "w": 9,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pf": 298,
-      "pa": 186,
+      "pf": 318,
+      "pa": 216,
       "playoff": null,
       "champion": false
     },
@@ -4484,11 +4484,11 @@
   "LAC": [
     {
       "season": 2026,
-      "w": 1,
+      "w": 2,
       "l": 11,
       "t": 0,
-      "pf": 190,
-      "pa": 321,
+      "pf": 231,
+      "pa": 339,
       "playoff": null,
       "champion": false
     },
@@ -4767,10 +4767,10 @@
     {
       "season": 2026,
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 284,
-      "pa": 217,
+      "pf": 296,
+      "pa": 244,
       "playoff": null,
       "champion": false
     },
@@ -5049,10 +5049,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pf": 291,
-      "pa": 340,
+      "pf": 309,
+      "pa": 381,
       "playoff": null,
       "champion": false
     },
@@ -5331,10 +5331,10 @@
     {
       "season": 2026,
       "w": 1,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "pf": 179,
-      "pa": 314,
+      "pf": 202,
+      "pa": 343,
       "playoff": null,
       "champion": false
     },
@@ -6177,10 +6177,10 @@
     {
       "season": 2026,
       "w": 3,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 244,
-      "pa": 309,
+      "pf": 279,
+      "pa": 361,
       "playoff": null,
       "champion": false
     },
@@ -6459,10 +6459,10 @@
     {
       "season": 2026,
       "w": 7,
-      "l": 4,
+      "l": 5,
       "t": 1,
-      "pf": 283,
-      "pa": 277,
+      "pf": 293,
+      "pa": 315,
       "playoff": null,
       "champion": false
     },
@@ -6741,10 +6741,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 244,
-      "pa": 290,
+      "pf": 266,
+      "pa": 314,
       "playoff": null,
       "champion": false
     },
@@ -7023,10 +7023,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "pf": 244,
-      "pa": 314,
+      "pa": 341,
       "playoff": null,
       "champion": false
     },
@@ -7586,11 +7586,11 @@
   "SEA": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 0,
-      "pf": 276,
-      "pa": 205,
+      "pf": 314,
+      "pa": 215,
       "playoff": null,
       "champion": false
     },
@@ -7868,11 +7868,11 @@
   "SF": [
     {
       "season": 2026,
-      "w": 11,
+      "w": 12,
       "l": 1,
       "t": 0,
-      "pf": 369,
-      "pa": 246,
+      "pf": 396,
+      "pa": 258,
       "playoff": null,
       "champion": false
     },
@@ -8150,11 +8150,11 @@
   "TB": [
     {
       "season": 2026,
-      "w": 4,
+      "w": 5,
       "l": 8,
       "t": 0,
-      "pf": 263,
-      "pa": 259,
+      "pf": 296,
+      "pa": 291,
       "playoff": null,
       "champion": false
     },
@@ -8433,10 +8433,10 @@
     {
       "season": 2026,
       "w": 2,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pf": 244,
-      "pa": 347,
+      "pf": 268,
+      "pa": 378,
       "playoff": null,
       "champion": false
     },
@@ -8714,11 +8714,11 @@
   "WSH": [
     {
       "season": 2026,
-      "w": 5,
+      "w": 6,
       "l": 6,
       "t": 1,
-      "pf": 265,
-      "pa": 287,
+      "pf": 287,
+      "pa": 306,
       "playoff": null,
       "champion": false
     },
