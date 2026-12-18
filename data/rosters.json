@@ -4654,7 +4654,7 @@
     {
       "name": "Christian Barmore",
       "pos": "DL",
-      "num": 90,
+      "num": 58,
       "college": "Alabama",
       "exp": 5
     },
@@ -8650,13 +8650,6 @@
       "exp": 6
     },
     {
-      "name": "Bryan Hudson",
-      "pos": "OL",
-      "num": 60,
-      "college": "Louisville",
-      "exp": 2
-    },
-    {
       "name": "Francis Mauigoa",
       "pos": "OL",
       "num": 65,
@@ -8697,6 +8690,13 @@
       "num": 67,
       "college": "Oklahoma State / West Virginia",
       "exp": 4
+    },
+    {
+      "name": "Kendrick Green",
+      "pos": "OL",
+      "num": 53,
+      "college": "Illinois",
+      "exp": 5
     },
     {
       "name": "Marcus Mbow",
@@ -9881,6 +9881,13 @@
       "exp": 1
     },
     {
+      "name": "Jacoby Windmon",
+      "pos": "LB",
+      "num": 53,
+      "college": "Michigan State / UNLV",
+      "exp": 2
+    },
+    {
       "name": "Nick Herbig",
       "pos": "LB",
       "num": 51,
@@ -11018,6 +11025,13 @@
       "pos": "DB",
       "num": 25,
       "college": "Kansas State",
+      "exp": 1
+    },
+    {
+      "name": "JJ Roberts",
+      "pos": "DB",
+      "num": 36,
+      "college": "Marshall",
       "exp": 1
     },
     {
