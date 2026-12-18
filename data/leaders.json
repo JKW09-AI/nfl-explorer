@@ -29,14 +29,14 @@
   ],
   "passingTds": [
     {
+      "name": "Brock Purdy",
+      "team": "SF",
+      "value": 32
+    },
+    {
       "name": "Joe Burrow",
       "team": "CIN",
       "value": 30
-    },
-    {
-      "name": "Brock Purdy",
-      "team": "SF",
-      "value": 29
     },
     {
       "name": "Dak Prescott",

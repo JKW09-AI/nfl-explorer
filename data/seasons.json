@@ -4485,10 +4485,10 @@
     {
       "season": 2026,
       "w": 2,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "pf": 231,
-      "pa": 339,
+      "pf": 252,
+      "pa": 370,
       "playoff": null,
       "champion": false
     },
@@ -7868,11 +7868,11 @@
   "SF": [
     {
       "season": 2026,
-      "w": 12,
+      "w": 13,
       "l": 1,
       "t": 0,
-      "pf": 396,
-      "pa": 258,
+      "pf": 427,
+      "pa": 279,
       "playoff": null,
       "champion": false
     },
