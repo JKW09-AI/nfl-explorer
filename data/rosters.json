@@ -409,13 +409,6 @@
       "exp": 5
     },
     {
-      "name": "Beaux Collins",
-      "pos": "WR",
-      "num": 88,
-      "college": "Notre Dame / Clemson",
-      "exp": 1
-    },
-    {
       "name": "Chris Blair",
       "pos": "WR",
       "num": 19,
@@ -1011,13 +1004,6 @@
       "num": 32,
       "college": "Clemson",
       "exp": 3
-    },
-    {
-      "name": "Trey Hendrickson",
-      "pos": "LB",
-      "num": 91,
-      "college": "Florida Atlantic",
-      "exp": 9
     },
     {
       "name": "Zion Young",
@@ -9333,6 +9319,13 @@
       "exp": 5
     },
     {
+      "name": "Erik Ezukanma",
+      "pos": "WR",
+      "num": 82,
+      "college": "Texas Tech",
+      "exp": 4
+    },
+    {
       "name": "Makai Lemon",
       "pos": "WR",
       "num": 9,
@@ -9459,6 +9452,13 @@
       "exp": 3
     },
     {
+      "name": "Gabe Hall",
+      "pos": "DL",
+      "num": 96,
+      "college": "Baylor",
+      "exp": 2
+    },
+    {
       "name": "Jalen Carter",
       "pos": "DL",
       "num": 98,
@@ -9513,6 +9513,13 @@
       "num": 11,
       "college": "Alabama",
       "exp": 1
+    },
+    {
+      "name": "Keyshawn James-Newby",
+      "pos": "LB",
+      "num": 50,
+      "college": "New Mexico / Idaho / Montana College of Technology",
+      "exp": 0
     },
     {
       "name": "Mason Reiger",
@@ -10322,6 +10329,20 @@
       "num": 20,
       "college": "Notre Dame",
       "exp": 7
+    },
+    {
+      "name": "Maxen Hook",
+      "pos": "DB",
+      "num": 43,
+      "college": "Toledo",
+      "exp": 1
+    },
+    {
+      "name": "Michael Dansby",
+      "pos": "DB",
+      "num": 37,
+      "college": "Arizona / San Jose State",
+      "exp": 0
     },
     {
       "name": "Nehemiah Pritchett",
