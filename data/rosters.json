@@ -64,6 +64,13 @@
       "exp": 1
     },
     {
+      "name": "Phillip Dorsett",
+      "pos": "WR",
+      "num": 23,
+      "college": "Miami",
+      "exp": 11
+    },
+    {
       "name": "Reggie Virgil",
       "pos": "WR",
       "num": 82,
@@ -90,6 +97,13 @@
       "num": 89,
       "college": "Boston College",
       "exp": 5
+    },
+    {
+      "name": "Shawn Bowman",
+      "pos": "TE",
+      "num": 44,
+      "college": "Rutgers / Maine",
+      "exp": 2
     },
     {
       "name": "Teagan Quitoriano",
@@ -381,11 +395,11 @@
       "exp": 15
     },
     {
-      "name": "Jack Strand",
+      "name": "Daniel Jones",
       "pos": "QB",
-      "num": 18,
-      "college": "Minnesota State",
-      "exp": 0
+      "num": 6,
+      "college": "Duke",
+      "exp": 7
     },
     {
       "name": "Bijan Robinson",
@@ -395,11 +409,11 @@
       "exp": 3
     },
     {
-      "name": "Jam Miller",
+      "name": "Brian Robinson",
       "pos": "RB",
-      "num": 38,
+      "num": 15,
       "college": "Alabama",
-      "exp": 0
+      "exp": 4
     },
     {
       "name": "Khalil Herbert",
@@ -428,13 +442,6 @@
       "num": 4,
       "college": "Penn State",
       "exp": 4
-    },
-    {
-      "name": "Olamide Zaccheaus",
-      "pos": "WR",
-      "num": 14,
-      "college": "Virginia",
-      "exp": 7
     },
     {
       "name": "Zachariah Branch",
@@ -477,13 +484,6 @@
       "num": 74,
       "college": "USC",
       "exp": 3
-    },
-    {
-      "name": "Cameron Williams",
-      "pos": "OL",
-      "num": 73,
-      "college": "Texas",
-      "exp": 1
     },
     {
       "name": "Chris Lindstrom",
@@ -654,13 +654,6 @@
       "exp": 0
     },
     {
-      "name": "Billy Bowman Jr.",
-      "pos": "DB",
-      "num": 33,
-      "college": "Oklahoma",
-      "exp": 1
-    },
-    {
       "name": "C.J. Henderson",
       "pos": "DB",
       "num": 26,
@@ -694,13 +687,6 @@
       "num": 21,
       "college": "UCF / Garden City CC / North Carolina",
       "exp": 8
-    },
-    {
-      "name": "Robert Longerbeam",
-      "pos": "DB",
-      "num": 37,
-      "college": "Rutgers",
-      "exp": 1
     },
     {
       "name": "Sydney Brown",
@@ -754,13 +740,6 @@
       "exp": 0
     },
     {
-      "name": "Adam Randall",
-      "pos": "RB",
-      "num": 23,
-      "college": "Clemson",
-      "exp": 0
-    },
-    {
       "name": "Derrick Henry",
       "pos": "RB",
       "num": 22,
@@ -782,11 +761,11 @@
       "exp": 2
     },
     {
-      "name": "Devontez Walker",
+      "name": "Devin Duvernay",
       "pos": "WR",
       "num": 81,
-      "college": "North Carolina / Kent State / North Carolina Central",
-      "exp": 2
+      "college": "Texas",
+      "exp": 6
     },
     {
       "name": "Elijah Sarratt",
@@ -794,13 +773,6 @@
       "num": 13,
       "college": "Indiana / James Madison / St. Francis PA",
       "exp": 0
-    },
-    {
-      "name": "Gage Larvadain",
-      "pos": "WR",
-      "num": 82,
-      "college": "South Carolina / Miami (Ohio)",
-      "exp": 1
     },
     {
       "name": "Ja'Kobi Lane",
@@ -873,13 +845,6 @@
       "exp": 7
     },
     {
-      "name": "Emery Jones Jr.",
-      "pos": "OL",
-      "num": 51,
-      "college": "LSU",
-      "exp": 1
-    },
-    {
       "name": "John Simpson",
       "pos": "OL",
       "num": 74,
@@ -915,13 +880,6 @@
       "exp": 5
     },
     {
-      "name": "Aeneas Peebles",
-      "pos": "DL",
-      "num": 90,
-      "college": "Virginia Tech / Duke",
-      "exp": 1
-    },
-    {
       "name": "Broderick Washington",
       "pos": "DL",
       "num": 96,
@@ -943,13 +901,6 @@
       "exp": 2
     },
     {
-      "name": "John Jenkins",
-      "pos": "DL",
-      "num": 94,
-      "college": "Georgia / Gulf Coast CC / Mississippi",
-      "exp": 13
-    },
-    {
       "name": "Nnamdi Madubuike",
       "pos": "DL",
       "num": 92,
@@ -964,6 +915,13 @@
       "exp": 4
     },
     {
+      "name": "Adisa Isaac",
+      "pos": "LB",
+      "num": 50,
+      "college": "Penn State",
+      "exp": 2
+    },
+    {
       "name": "Ethan Burke",
       "pos": "LB",
       "num": 97,
@@ -975,6 +933,13 @@
       "pos": "LB",
       "num": 49,
       "college": "Iowa",
+      "exp": 1
+    },
+    {
+      "name": "Kaimon Rucker",
+      "pos": "LB",
+      "num": 56,
+      "college": "North Carolina",
       "exp": 1
     },
     {
@@ -1013,6 +978,13 @@
       "exp": 0
     },
     {
+      "name": "Amani Oruwariye",
+      "pos": "DB",
+      "num": 28,
+      "college": "Penn State",
+      "exp": 7
+    },
+    {
       "name": "Chandler Rivers",
       "pos": "DB",
       "num": 29,
@@ -1041,13 +1013,6 @@
       "exp": 1
     },
     {
-      "name": "Keyon Martin",
-      "pos": "DB",
-      "num": 38,
-      "college": "Louisiana-Lafayette / Youngstown State",
-      "exp": 1
-    },
-    {
       "name": "Kyle Hamilton",
       "pos": "DB",
       "num": 14,
@@ -1069,13 +1034,6 @@
       "exp": 9
     },
     {
-      "name": "Nate Wiggins",
-      "pos": "DB",
-      "num": 2,
-      "college": "Clemson",
-      "exp": 2
-    },
-    {
       "name": "T.J. Tampa",
       "pos": "DB",
       "num": 27,
@@ -1083,11 +1041,11 @@
       "exp": 2
     },
     {
-      "name": "Riley Patterson",
+      "name": "Tyler Loop",
       "pos": "K",
-      "num": 35,
-      "college": "Memphis",
-      "exp": 5
+      "num": 33,
+      "college": "Arizona",
+      "exp": 1
     },
     {
       "name": "Ryan Eckley",
@@ -1451,13 +1409,6 @@
       "exp": 3
     },
     {
-      "name": "Haynes King",
-      "pos": "QB",
-      "num": 16,
-      "college": "Georgia Tech / Texas A&M",
-      "exp": 0
-    },
-    {
       "name": "Kenny Pickett",
       "pos": "QB",
       "num": 12,
@@ -1500,6 +1451,13 @@
       "exp": 3
     },
     {
+      "name": "David Moore",
+      "pos": "WR",
+      "num": 83,
+      "college": "East Central",
+      "exp": 9
+    },
+    {
       "name": "Jalen Coker",
       "pos": "WR",
       "num": 18,
@@ -1519,20 +1477,6 @@
       "num": 4,
       "college": "Arizona",
       "exp": 1
-    },
-    {
-      "name": "Darren Waller",
-      "pos": "TE",
-      "num": 88,
-      "college": "Georgia Tech",
-      "exp": 11
-    },
-    {
-      "name": "Feleipe Franks",
-      "pos": "TE",
-      "num": 81,
-      "college": "Arkansas",
-      "exp": 5
     },
     {
       "name": "Ja'Tavion Sanders",
@@ -1598,13 +1542,6 @@
       "exp": 6
     },
     {
-      "name": "Sam Hecht",
-      "pos": "OL",
-      "num": 75,
-      "college": "Kansas State",
-      "exp": 0
-    },
-    {
       "name": "Stone Forsythe",
       "pos": "OL",
       "num": 73,
@@ -1647,13 +1584,6 @@
       "exp": 0
     },
     {
-      "name": "TeRah Edwards",
-      "pos": "DL",
-      "num": 93,
-      "college": "Illinois / Northwestern",
-      "exp": 1
-    },
-    {
       "name": "Tershawn Wharton",
       "pos": "DL",
       "num": 98,
@@ -1675,11 +1605,11 @@
       "exp": 7
     },
     {
-      "name": "Devin Lloyd",
+      "name": "Ja'Markis Weston",
       "pos": "LB",
-      "num": 55,
-      "college": "Utah",
-      "exp": 4
+      "num": 47,
+      "college": "Florida",
+      "exp": 1
     },
     {
       "name": "Jackson Kuwatch",
@@ -1693,13 +1623,6 @@
       "pos": "LB",
       "num": 5,
       "college": "Miami",
-      "exp": 5
-    },
-    {
-      "name": "Patrick Jones II",
-      "pos": "LB",
-      "num": 91,
-      "college": "Pittsburgh",
       "exp": 5
     },
     {
@@ -2225,13 +2148,6 @@
       "exp": 5
     },
     {
-      "name": "Mitchell Tinsley",
-      "pos": "WR",
-      "num": 82,
-      "college": "Penn State / Western Kentucky",
-      "exp": 3
-    },
-    {
       "name": "Tee Higgins",
       "pos": "WR",
       "num": 5,
@@ -2274,13 +2190,6 @@
       "exp": 2
     },
     {
-      "name": "Brian Parker II",
-      "pos": "OL",
-      "num": 62,
-      "college": "Duke",
-      "exp": 0
-    },
-    {
       "name": "Connor Lew",
       "pos": "OL",
       "num": 65,
@@ -2299,13 +2208,6 @@
       "pos": "OL",
       "num": 63,
       "college": "Georgia",
-      "exp": 1
-    },
-    {
-      "name": "Jacob Bayer",
-      "pos": "OL",
-      "num": 69,
-      "college": "Arkansas State / Lamar",
       "exp": 1
     },
     {
@@ -2377,13 +2279,6 @@
       "num": 90,
       "college": "Michigan",
       "exp": 2
-    },
-    {
-      "name": "Landon Robinson",
-      "pos": "DL",
-      "num": 96,
-      "college": "Navy",
-      "exp": 0
     },
     {
       "name": "Myles Murphy",
@@ -2470,13 +2365,6 @@
       "exp": 3
     },
     {
-      "name": "Jalen Davis",
-      "pos": "DB",
-      "num": 35,
-      "college": "Utah State",
-      "exp": 8
-    },
-    {
       "name": "Jordan Battle",
       "pos": "DB",
       "num": 27,
@@ -2549,13 +2437,6 @@
       "exp": 1
     },
     {
-      "name": "Taylen Green",
-      "pos": "QB",
-      "num": 15,
-      "college": "Arkansas / Boise State",
-      "exp": 0
-    },
-    {
       "name": "Dylan Sampson",
       "pos": "RB",
       "num": 22,
@@ -2563,11 +2444,11 @@
       "exp": 1
     },
     {
-      "name": "Quinshon Judkins",
+      "name": "Hassan Haskins",
       "pos": "RB",
-      "num": 10,
-      "college": "Ohio State / Mississippi",
-      "exp": 1
+      "num": 27,
+      "college": "Michigan",
+      "exp": 4
     },
     {
       "name": "Raheim Sanders",
@@ -2589,13 +2470,6 @@
       "num": 89,
       "college": "Georgia",
       "exp": 0
-    },
-    {
-      "name": "Isaiah Bond",
-      "pos": "WR",
-      "num": 0,
-      "college": "Texas / Alabama",
-      "exp": 1
     },
     {
       "name": "Jerry Jeudy",
@@ -2682,13 +2556,6 @@
       "exp": 3
     },
     {
-      "name": "Parker Brailsford",
-      "pos": "OL",
-      "num": 52,
-      "college": "Alabama / Washington",
-      "exp": 0
-    },
-    {
       "name": "Spencer Fano",
       "pos": "OL",
       "num": 55,
@@ -2759,13 +2626,6 @@
       "exp": 1
     },
     {
-      "name": "Mike Hall Jr.",
-      "pos": "DL",
-      "num": 51,
-      "college": "Ohio State",
-      "exp": 2
-    },
-    {
       "name": "Sam Kamara",
       "pos": "DL",
       "num": 92,
@@ -2787,11 +2647,11 @@
       "exp": 1
     },
     {
-      "name": "Justin Jefferson",
+      "name": "Krys Barnes",
       "pos": "LB",
-      "num": 17,
-      "college": "Alabama",
-      "exp": 0
+      "num": 43,
+      "college": "UCLA",
+      "exp": 6
     },
     {
       "name": "Quincy Williams",
@@ -2871,13 +2731,6 @@
       "exp": 3
     },
     {
-      "name": "Toriano Pride Jr.",
-      "pos": "DB",
-      "num": 35,
-      "college": "Missouri / Clemson",
-      "exp": 0
-    },
-    {
       "name": "Tyson Campbell",
       "pos": "DB",
       "num": 7,
@@ -2929,11 +2782,25 @@
       "exp": 3
     },
     {
+      "name": "Jashaun Corbin",
+      "pos": "RB",
+      "num": 36,
+      "college": "Florida State",
+      "exp": 4
+    },
+    {
       "name": "Javonte Williams",
       "pos": "RB",
       "num": 33,
       "college": "North Carolina",
       "exp": 5
+    },
+    {
+      "name": "Anthony Smith",
+      "pos": "WR",
+      "num": 83,
+      "college": "East Carolina / N.C. State",
+      "exp": 0
     },
     {
       "name": "Camden Brown",
@@ -3337,6 +3204,13 @@
       "exp": 5
     },
     {
+      "name": "Lil'Jordan Humphrey",
+      "pos": "WR",
+      "num": 5,
+      "college": "Texas",
+      "exp": 7
+    },
+    {
       "name": "Marvin Mims Jr.",
       "pos": "WR",
       "num": 19,
@@ -3668,6 +3542,13 @@
       "exp": 4
     },
     {
+      "name": "Jabari Small",
+      "pos": "RB",
+      "num": 26,
+      "college": "Tennessee",
+      "exp": 2
+    },
+    {
       "name": "Jacob Saylors",
       "pos": "RB",
       "num": 25,
@@ -3694,6 +3575,13 @@
       "num": 14,
       "college": "USC",
       "exp": 5
+    },
+    {
+      "name": "Cedrick Wilson Jr.",
+      "pos": "WR",
+      "num": 80,
+      "college": "Boise State / Coffeyville CC",
+      "exp": 8
     },
     {
       "name": "DeAndre Carter",
@@ -3773,6 +3661,13 @@
       "exp": 4
     },
     {
+      "name": "Jimmy Morrissey",
+      "pos": "OL",
+      "num": 67,
+      "college": "Pittsburgh",
+      "exp": 5
+    },
+    {
       "name": "Juice Scruggs",
       "pos": "OL",
       "num": 70,
@@ -3798,13 +3693,6 @@
       "pos": "OL",
       "num": 71,
       "college": "LSU / Florida International",
-      "exp": 1
-    },
-    {
-      "name": "Seth McLaughlin",
-      "pos": "OL",
-      "num": 65,
-      "college": "Ohio State / Alabama",
       "exp": 1
     },
     {
@@ -4062,13 +3950,6 @@
       "exp": 1
     },
     {
-      "name": "MarShawn Lloyd",
-      "pos": "RB",
-      "num": 32,
-      "college": "USC / South Carolina",
-      "exp": 2
-    },
-    {
       "name": "Bo Melton",
       "pos": "WR",
       "num": 16,
@@ -4111,6 +3992,13 @@
       "exp": 4
     },
     {
+      "name": "Drake Dabney",
+      "pos": "TE",
+      "num": 49,
+      "college": "TCU / Baylor",
+      "exp": 1
+    },
+    {
       "name": "Jonnu Smith",
       "pos": "TE",
       "num": 18,
@@ -4125,20 +4013,6 @@
       "exp": 1
     },
     {
-      "name": "Tanner Arkin",
-      "pos": "TE",
-      "num": 84,
-      "college": "Illinois / Colorado State",
-      "exp": 0
-    },
-    {
-      "name": "Aaron Banks",
-      "pos": "OL",
-      "num": 65,
-      "college": "Notre Dame",
-      "exp": 5
-    },
-    {
       "name": "Anthony Belton",
       "pos": "OL",
       "num": 71,
@@ -4146,25 +4020,11 @@
       "exp": 1
     },
     {
-      "name": "Donovan Jennings",
-      "pos": "OL",
-      "num": 67,
-      "college": "University of South Florida",
-      "exp": 2
-    },
-    {
       "name": "Jacob Monk",
       "pos": "OL",
       "num": 62,
       "college": "Duke",
       "exp": 2
-    },
-    {
-      "name": "Jager Burton",
-      "pos": "OL",
-      "num": 52,
-      "college": "Kentucky",
-      "exp": 0
     },
     {
       "name": "John Williams",
@@ -4237,10 +4097,10 @@
       "exp": 4
     },
     {
-      "name": "Karl Brooks",
+      "name": "Mazi Smith",
       "pos": "DL",
-      "num": 94,
-      "college": "Bowling Green",
+      "num": 63,
+      "college": "Michigan",
       "exp": 3
     },
     {
@@ -4319,13 +4179,6 @@
       "num": 21,
       "college": "Minnesota",
       "exp": 5
-    },
-    {
-      "name": "Brandon Cisse",
-      "pos": "DB",
-      "num": 2,
-      "college": "South Carolina / N.C. State",
-      "exp": 0
     },
     {
       "name": "Carrington Valentine",
@@ -4421,18 +4274,18 @@
       "exp": 3
     },
     {
+      "name": "Jawhar Jordan",
+      "pos": "RB",
+      "num": 25,
+      "college": "Louisville / Syracuse",
+      "exp": 2
+    },
+    {
       "name": "Woody Marks",
       "pos": "RB",
       "num": 4,
       "college": "USC / Mississippi State",
       "exp": 1
-    },
-    {
-      "name": "Kayshon Boutte",
-      "pos": "WR",
-      "num": 14,
-      "college": "LSU",
-      "exp": 3
     },
     {
       "name": "Marvin Harrison Jr.",
@@ -4498,13 +4351,6 @@
       "exp": 7
     },
     {
-      "name": "Marlin Klein",
-      "pos": "TE",
-      "num": 83,
-      "college": "Michigan",
-      "exp": 0
-    },
-    {
       "name": "Aireontae Ersery",
       "pos": "OL",
       "num": 79,
@@ -4517,13 +4363,6 @@
       "num": 71,
       "college": "Auburn",
       "exp": 8
-    },
-    {
-      "name": "Ed Ingram",
-      "pos": "OL",
-      "num": 69,
-      "college": "LSU",
-      "exp": 4
     },
     {
       "name": "Evan Brown",
@@ -4568,13 +4407,6 @@
       "exp": 11
     },
     {
-      "name": "Wyatt Teller",
-      "pos": "OL",
-      "num": 75,
-      "college": "Virginia Tech",
-      "exp": 8
-    },
-    {
       "name": "Christian Barmore",
       "pos": "DL",
       "num": 58,
@@ -4608,13 +4440,6 @@
       "num": 93,
       "college": "Ohio State",
       "exp": 0
-    },
-    {
-      "name": "Logan Hall",
-      "pos": "DL",
-      "num": 96,
-      "college": "Houston",
-      "exp": 4
     },
     {
       "name": "Naquan Jones",
@@ -4664,13 +4489,6 @@
       "num": 39,
       "college": "Alabama / Tennessee",
       "exp": 3
-    },
-    {
-      "name": "Jake Hansen",
-      "pos": "LB",
-      "num": 35,
-      "college": "Illinois",
-      "exp": 4
     },
     {
       "name": "Kenneth Murray, Jr.",
@@ -4787,13 +4605,6 @@
       "exp": 1
     },
     {
-      "name": "Shane Buechele",
-      "pos": "QB",
-      "num": 4,
-      "college": "SMU",
-      "exp": 5
-    },
-    {
       "name": "DJ Giddens",
       "pos": "RB",
       "num": 21,
@@ -4850,13 +4661,6 @@
       "exp": 6
     },
     {
-      "name": "Andrew Ogletree",
-      "pos": "TE",
-      "num": 85,
-      "college": "Youngstown State",
-      "exp": 4
-    },
-    {
       "name": "Harrison Bryant",
       "pos": "TE",
       "num": 83,
@@ -4871,18 +4675,18 @@
       "exp": 9
     },
     {
+      "name": "Sean McKeon",
+      "pos": "TE",
+      "num": 48,
+      "college": "Michigan",
+      "exp": 6
+    },
+    {
       "name": "Tyler Warren",
       "pos": "TE",
       "num": 84,
       "college": "Penn State",
       "exp": 1
-    },
-    {
-      "name": "Will Mallory",
-      "pos": "TE",
-      "num": 86,
-      "college": "Miami",
-      "exp": 3
     },
     {
       "name": "Bernhard Raimann",
@@ -4897,13 +4701,6 @@
       "num": 68,
       "college": "Marshall",
       "exp": 2
-    },
-    {
-      "name": "Easton Kilty",
-      "pos": "OL",
-      "num": 64,
-      "college": "Kansas State / North Dakota",
-      "exp": 1
     },
     {
       "name": "Jalen Farmer",
@@ -4948,13 +4745,6 @@
       "exp": 2
     },
     {
-      "name": "Wanya Morris",
-      "pos": "OL",
-      "num": 73,
-      "college": "Oklahoma / Tennessee",
-      "exp": 3
-    },
-    {
       "name": "Adetomiwa Adebawore",
       "pos": "DL",
       "num": 95,
@@ -4962,18 +4752,11 @@
       "exp": 3
     },
     {
-      "name": "Arden Key",
+      "name": "Cameron Sample",
       "pos": "DL",
-      "num": 98,
-      "college": "LSU",
-      "exp": 8
-    },
-    {
-      "name": "Carl Lawson",
-      "pos": "DL",
-      "num": 96,
-      "college": "Auburn",
-      "exp": 9
+      "num": 69,
+      "college": "Tulane",
+      "exp": 5
     },
     {
       "name": "George Gumbs Jr.",
@@ -5018,11 +4801,11 @@
       "exp": 2
     },
     {
-      "name": "Tim Smith",
+      "name": "Micheal Clemons",
       "pos": "DL",
-      "num": 93,
-      "college": "Alabama",
-      "exp": 1
+      "num": 72,
+      "college": "Texas A&M",
+      "exp": 4
     },
     {
       "name": "Austin Ajiake",
@@ -5146,18 +4929,18 @@
   ],
   "JAX": [
     {
+      "name": "Carter Bradley",
+      "pos": "QB",
+      "num": 14,
+      "college": "South Alabama / Toledo",
+      "exp": 2
+    },
+    {
       "name": "Quinn Ewers",
       "pos": "QB",
       "num": 10,
       "college": "Texas / Ohio State",
       "exp": 1
-    },
-    {
-      "name": "Trevor Lawrence",
-      "pos": "QB",
-      "num": 16,
-      "college": "Clemson",
-      "exp": 5
     },
     {
       "name": "Ameer Abdullah",
@@ -5200,13 +4983,6 @@
       "num": 7,
       "college": "LSU",
       "exp": 2
-    },
-    {
-      "name": "C.J. Williams",
-      "pos": "WR",
-      "num": 18,
-      "college": "Stanford / Wisconsin",
-      "exp": 0
     },
     {
       "name": "Jakobi Meyers",
@@ -5321,25 +5097,11 @@
       "exp": 1
     },
     {
-      "name": "Albert Regis",
-      "pos": "DL",
-      "num": 98,
-      "college": "Texas A&M",
-      "exp": 0
-    },
-    {
       "name": "Arik Armstead",
       "pos": "DL",
       "num": 91,
       "college": "Oregon",
       "exp": 11
-    },
-    {
-      "name": "Bryan Thomas Jr.",
-      "pos": "DL",
-      "num": 57,
-      "college": "South Carolina",
-      "exp": 0
     },
     {
       "name": "Danny Striggow",
@@ -5419,13 +5181,6 @@
       "exp": 7
     },
     {
-      "name": "Jalen McLeod",
-      "pos": "LB",
-      "num": 35,
-      "college": "Auburn / Appalachian State",
-      "exp": 1
-    },
-    {
       "name": "Ventrell Miller",
       "pos": "LB",
       "num": 51,
@@ -5447,13 +5202,6 @@
       "exp": 1
     },
     {
-      "name": "Jalen Huskey",
-      "pos": "DB",
-      "num": 22,
-      "college": "Maryland / Bowling Green",
-      "exp": 0
-    },
-    {
       "name": "Jaylon Jones",
       "pos": "DB",
       "num": 36,
@@ -5463,7 +5211,7 @@
     {
       "name": "Jessie Bates",
       "pos": "DB",
-      "num": 3,
+      "num": 0,
       "college": "Wake Forest",
       "exp": 8
     },
@@ -5475,11 +5223,11 @@
       "exp": 9
     },
     {
-      "name": "Kaevon Merriweather",
+      "name": "Keith Taylor",
       "pos": "DB",
-      "num": 26,
-      "college": "Iowa",
-      "exp": 3
+      "num": 32,
+      "college": "Washington",
+      "exp": 5
     },
     {
       "name": "Montaric Brown",
@@ -6461,6 +6209,13 @@
       "exp": 5
     },
     {
+      "name": "Jon Rhattigan",
+      "pos": "LB",
+      "num": 58,
+      "college": "Army",
+      "exp": 5
+    },
+    {
       "name": "Josaiah Stewart",
       "pos": "LB",
       "num": 10,
@@ -6508,6 +6263,13 @@
       "num": 21,
       "college": "Washington State / Utah State",
       "exp": 2
+    },
+    {
+      "name": "David Long",
+      "pos": "DB",
+      "num": 45,
+      "college": "Michigan",
+      "exp": 7
     },
     {
       "name": "Emmanuel Forbes",
@@ -6656,6 +6418,13 @@
       "pos": "WR",
       "num": 81,
       "college": "Lenoir Rhyne",
+      "exp": 4
+    },
+    {
+      "name": "Deven Thompkins",
+      "pos": "WR",
+      "num": 83,
+      "college": "Utah State",
       "exp": 4
     },
     {
@@ -6983,18 +6752,25 @@
   ],
   "MIA": [
     {
-      "name": "Brady Cook",
-      "pos": "QB",
-      "num": 15,
-      "college": "Missouri",
-      "exp": 1
-    },
-    {
       "name": "Kyle McCord",
       "pos": "QB",
       "num": 14,
       "college": "Syracuse / Ohio State",
       "exp": 1
+    },
+    {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "num": 2,
+      "college": "Liberty / Auburn",
+      "exp": 4
+    },
+    {
+      "name": "Carlos Washington",
+      "pos": "RB",
+      "num": 26,
+      "college": "Southeastern Louisiana",
+      "exp": 3
     },
     {
       "name": "DJ Herman",
@@ -7016,13 +6792,6 @@
       "num": 30,
       "college": "Penn State",
       "exp": 0
-    },
-    {
-      "name": "Ollie Gordon II",
-      "pos": "RB",
-      "num": 0,
-      "college": "Oklahoma State",
-      "exp": 1
     },
     {
       "name": "Caleb Douglas",
@@ -7109,13 +6878,6 @@
       "exp": 2
     },
     {
-      "name": "Christian Haynes",
-      "pos": "OL",
-      "num": 64,
-      "college": "Connecticut",
-      "exp": 2
-    },
-    {
       "name": "Jarrett Kingston",
       "pos": "OL",
       "num": 62,
@@ -7163,6 +6925,13 @@
       "num": 98,
       "college": "LSU",
       "exp": 2
+    },
+    {
+      "name": "Junior Tafuna",
+      "pos": "DL",
+      "num": 96,
+      "college": "Utah",
+      "exp": 1
     },
     {
       "name": "Keith Cooper Jr.",
@@ -7249,13 +7018,6 @@
       "exp": 6
     },
     {
-      "name": "Dante Trader Jr.",
-      "pos": "DB",
-      "num": 11,
-      "college": "Maryland",
-      "exp": 1
-    },
-    {
       "name": "Darrell Baker Jr.",
       "pos": "DB",
       "num": 22,
@@ -7291,11 +7053,11 @@
       "exp": 2
     },
     {
-      "name": "Marcellas Dial Jr.",
+      "name": "Major Burns",
       "pos": "DB",
-      "num": 24,
-      "college": "South Carolina / Georgia Military",
-      "exp": 2
+      "num": 43,
+      "college": "LSU / Georgia",
+      "exp": 1
     },
     {
       "name": "Michael Taaffe",
@@ -7535,6 +7297,13 @@
       "pos": "DL",
       "num": 61,
       "college": "Oklahoma",
+      "exp": 3
+    },
+    {
+      "name": "Keshawn Banks",
+      "pos": "DL",
+      "num": 57,
+      "college": "San Diego State",
       "exp": 3
     },
     {
@@ -8088,13 +7857,6 @@
       "exp": 2
     },
     {
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "num": 6,
-      "college": "Louisville / Texas Tech / Oregon",
-      "exp": 1
-    },
-    {
       "name": "Zach Wilson",
       "pos": "QB",
       "num": 11,
@@ -8123,18 +7885,11 @@
       "exp": 5
     },
     {
-      "name": "Barion Brown",
-      "pos": "WR",
-      "num": 19,
-      "college": "LSU / Kentucky",
-      "exp": 0
-    },
-    {
-      "name": "Bryce Lance",
-      "pos": "WR",
-      "num": 18,
-      "college": "North Dakota State",
-      "exp": 0
+      "name": "Zamir White",
+      "pos": "RB",
+      "num": 26,
+      "college": "Georgia",
+      "exp": 4
     },
     {
       "name": "Cedric Tillman",
@@ -8156,6 +7911,13 @@
       "num": 14,
       "college": "Utah",
       "exp": 2
+    },
+    {
+      "name": "Jalen Cropper",
+      "pos": "WR",
+      "num": 85,
+      "college": "Fresno State",
+      "exp": 3
     },
     {
       "name": "Jordyn Tyson",
@@ -8184,13 +7946,6 @@
       "num": 4,
       "college": "Georgia",
       "exp": 0
-    },
-    {
-      "name": "Asim Richards",
-      "pos": "OL",
-      "num": 72,
-      "college": "North Carolina",
-      "exp": 3
     },
     {
       "name": "Cesar Ruiz",
@@ -8270,13 +8025,6 @@
       "exp": 2
     },
     {
-      "name": "Nathan Shepherd",
-      "pos": "DL",
-      "num": 93,
-      "college": "Fort Hays / Simon Fraser",
-      "exp": 8
-    },
-    {
       "name": "Vernon Broughton",
       "pos": "DL",
       "num": 91,
@@ -8347,13 +8095,6 @@
       "exp": 7
     },
     {
-      "name": "Pete Werner",
-      "pos": "LB",
-      "num": 20,
-      "college": "Ohio State",
-      "exp": 5
-    },
-    {
       "name": "Tyree Wilson",
       "pos": "LB",
       "num": 98,
@@ -8408,13 +8149,6 @@
       "num": 36,
       "college": "Ohio State / Notre Dame",
       "exp": 0
-    },
-    {
-      "name": "Martin Emerson",
-      "pos": "DB",
-      "num": 22,
-      "college": "Mississippi State",
-      "exp": 4
     },
     {
       "name": "Michael Reid",
@@ -8496,13 +8230,6 @@
       "exp": 2
     },
     {
-      "name": "Darnell Mooney",
-      "pos": "WR",
-      "num": 17,
-      "college": "Tulane",
-      "exp": 6
-    },
-    {
       "name": "Jalin Hyatt",
       "pos": "WR",
       "num": 81,
@@ -8573,20 +8300,6 @@
       "exp": 6
     },
     {
-      "name": "Francis Mauigoa",
-      "pos": "OL",
-      "num": 65,
-      "college": "Miami",
-      "exp": 0
-    },
-    {
-      "name": "J.C. Davis",
-      "pos": "OL",
-      "num": 74,
-      "college": "Illinois / New Mexico / Contra Costa",
-      "exp": 0
-    },
-    {
       "name": "Jermaine Eluemunor",
       "pos": "OL",
       "num": 72,
@@ -8617,7 +8330,7 @@
     {
       "name": "Kendrick Green",
       "pos": "OL",
-      "num": 53,
+      "num": 73,
       "college": "Illinois",
       "exp": 5
     },
@@ -8720,13 +8433,6 @@
       "exp": 1
     },
     {
-      "name": "Von Miller",
-      "pos": "LB",
-      "num": 38,
-      "college": "Texas A&M",
-      "exp": 15
-    },
-    {
       "name": "Zaire Barnes",
       "pos": "LB",
       "num": 46,
@@ -8790,13 +8496,6 @@
       "exp": 5
     },
     {
-      "name": "Tavierre Thomas",
-      "pos": "DB",
-      "num": 37,
-      "college": "Ferris State",
-      "exp": 8
-    },
-    {
       "name": "Tyler Nubin",
       "pos": "DB",
       "num": 27,
@@ -8804,11 +8503,11 @@
       "exp": 2
     },
     {
-      "name": "Dominic Zvada",
+      "name": "Ben Sauls",
       "pos": "K",
-      "num": 34,
-      "college": "Michigan / Arkansas State",
-      "exp": 0
+      "num": 30,
+      "college": "Pittsburgh",
+      "exp": 1
     },
     {
       "name": "Jordan Stout",
@@ -8988,6 +8687,13 @@
       "exp": 5
     },
     {
+      "name": "Max Mitchell",
+      "pos": "OL",
+      "num": 61,
+      "college": "Louisiana-Lafayette",
+      "exp": 4
+    },
+    {
       "name": "Olumuyiwa Fashanu",
       "pos": "OL",
       "num": 74,
@@ -9076,6 +8782,13 @@
       "pos": "LB",
       "num": 52,
       "college": "South Carolina",
+      "exp": 4
+    },
+    {
+      "name": "Marcelino McCrary-Ball",
+      "pos": "LB",
+      "num": 41,
+      "college": "Indiana",
       "exp": 4
     },
     {
@@ -9531,13 +9244,6 @@
   ],
   "PIT": [
     {
-      "name": "Drew Allar",
-      "pos": "QB",
-      "num": 16,
-      "college": "Penn State",
-      "exp": 0
-    },
-    {
       "name": "Mason Rudolph",
       "pos": "QB",
       "num": 2,
@@ -9550,13 +9256,6 @@
       "num": 18,
       "college": "Ohio State / Kansas State",
       "exp": 1
-    },
-    {
-      "name": "Eli Heidenreich",
-      "pos": "RB",
-      "num": 29,
-      "college": "Navy",
-      "exp": 0
     },
     {
       "name": "Jaylen Warren",
@@ -9598,13 +9297,6 @@
       "pos": "WR",
       "num": 17,
       "college": "Alabama / Washington / Michigan State",
-      "exp": 0
-    },
-    {
-      "name": "Kaden Wetjen",
-      "pos": "WR",
-      "num": 10,
-      "college": "Iowa / Iowa Western CC",
       "exp": 0
     },
     {
@@ -9713,13 +9405,6 @@
       "exp": 15
     },
     {
-      "name": "Esezi Otomewo",
-      "pos": "DL",
-      "num": 93,
-      "college": "Minnesota",
-      "exp": 4
-    },
-    {
       "name": "Gabe Rubio",
       "pos": "DL",
       "num": 96,
@@ -9769,18 +9454,18 @@
       "exp": 7
     },
     {
-      "name": "Jack Sawyer",
-      "pos": "LB",
-      "num": 33,
-      "college": "Ohio State",
-      "exp": 1
-    },
-    {
       "name": "Jacoby Windmon",
       "pos": "LB",
       "num": 53,
       "college": "Michigan State / UNLV",
       "exp": 2
+    },
+    {
+      "name": "Marte Mapu",
+      "pos": "LB",
+      "num": 48,
+      "college": "Sacramento State",
+      "exp": 3
     },
     {
       "name": "Nick Herbig",
@@ -9867,13 +9552,6 @@
       "exp": 0
     },
     {
-      "name": "Sean Murphy-Bunting",
-      "pos": "DB",
-      "num": 27,
-      "college": "Central Michigan",
-      "exp": 7
-    },
-    {
       "name": "Sebastian Castro",
       "pos": "DB",
       "num": 49,
@@ -9881,11 +9559,11 @@
       "exp": 1
     },
     {
-      "name": "Chris Boswell",
+      "name": "Mike Badgley",
       "pos": "K",
-      "num": 9,
-      "college": "Rice",
-      "exp": 12
+      "num": 91,
+      "college": "Miami",
+      "exp": 8
     },
     {
       "name": "Cameron Johnston",
@@ -10587,25 +10265,11 @@
       "exp": 8
     },
     {
-      "name": "Easton Stick",
-      "pos": "QB",
-      "num": 16,
-      "college": "North Dakota State",
-      "exp": 7
-    },
-    {
       "name": "Jalon Daniels",
       "pos": "QB",
       "num": 10,
       "college": "Kansas",
       "exp": 0
-    },
-    {
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "num": 7,
-      "college": "Oregon / Minnesota",
-      "exp": 2
     },
     {
       "name": "Josh Williams",
@@ -10734,13 +10398,6 @@
       "exp": 2
     },
     {
-      "name": "Justin Skule",
-      "pos": "OL",
-      "num": 77,
-      "college": "Vanderbilt",
-      "exp": 7
-    },
-    {
       "name": "Luke Goedeke",
       "pos": "OL",
       "num": 67,
@@ -10767,13 +10424,6 @@
       "num": 94,
       "college": "Pittsburgh",
       "exp": 3
-    },
-    {
-      "name": "Elijah Roberts",
-      "pos": "DL",
-      "num": 95,
-      "college": "SMU / Miami",
-      "exp": 1
     },
     {
       "name": "Elijah Simmons",
@@ -10858,13 +10508,6 @@
       "num": 0,
       "college": "Louisville",
       "exp": 3
-    },
-    {
-      "name": "Antoine Winfield Jr.",
-      "pos": "DB",
-      "num": 31,
-      "college": "Minnesota",
-      "exp": 6
     },
     {
       "name": "Ayden Garnes",
@@ -11009,6 +10652,13 @@
       "exp": 1
     },
     {
+      "name": "K.J. Osborn",
+      "pos": "WR",
+      "num": 8,
+      "college": "Miami / Buffalo",
+      "exp": 6
+    },
+    {
       "name": "Xavier Restrepo",
       "pos": "WR",
       "num": 87,
@@ -11065,13 +10715,6 @@
       "exp": 1
     },
     {
-      "name": "Chandler Zavala",
-      "pos": "OL",
-      "num": 76,
-      "college": "N.C. State / Fairmont State",
-      "exp": 3
-    },
-    {
       "name": "Dan Moore Jr.",
       "pos": "OL",
       "num": 75,
@@ -11084,13 +10727,6 @@
       "num": 66,
       "college": "Arkansas / San Jose State",
       "exp": 0
-    },
-    {
-      "name": "Garrett Dellinger",
-      "pos": "OL",
-      "num": 71,
-      "college": "LSU",
-      "exp": 1
     },
     {
       "name": "James Hudson",
@@ -11114,11 +10750,11 @@
       "exp": 0
     },
     {
-      "name": "DeMonte Capehart",
-      "pos": "DL",
-      "num": 90,
-      "college": "Clemson",
-      "exp": 0
+      "name": "Peter Skoronski",
+      "pos": "OL",
+      "num": 77,
+      "college": "Northwestern",
+      "exp": 3
     },
     {
       "name": "Jackie Marshall",
@@ -11161,13 +10797,6 @@
       "num": 90,
       "college": "Stanford",
       "exp": 9
-    },
-    {
-      "name": "Truman Jones",
-      "pos": "DL",
-      "num": 56,
-      "college": "Harvard",
-      "exp": 3
     },
     {
       "name": "Anthony Hill Jr.",
@@ -11219,13 +10848,6 @@
       "exp": 1
     },
     {
-      "name": "Tatum Bethune",
-      "pos": "LB",
-      "num": 48,
-      "college": "Florida State / UCF",
-      "exp": 2
-    },
-    {
       "name": "Alontae Taylor",
       "pos": "DB",
       "num": 24,
@@ -11238,20 +10860,6 @@
       "num": 18,
       "college": "LSU",
       "exp": 4
-    },
-    {
-      "name": "Corey Thornton",
-      "pos": "DB",
-      "num": 47,
-      "college": "Louisville",
-      "exp": 1
-    },
-    {
-      "name": "Erick Hallett",
-      "pos": "DB",
-      "num": 41,
-      "college": "Pittsburgh",
-      "exp": 3
     },
     {
       "name": "Isaiah Oliver",
@@ -11326,13 +10934,6 @@
   ],
   "WSH": [
     {
-      "name": "Athan Kaliakmanis",
-      "pos": "QB",
-      "num": 16,
-      "college": "Rutgers / Minnesota",
-      "exp": 0
-    },
-    {
       "name": "Jayden Daniels",
       "pos": "QB",
       "num": 5,
@@ -11368,13 +10969,6 @@
       "exp": 4
     },
     {
-      "name": "Robert Henry Jr.",
-      "pos": "RB",
-      "num": 34,
-      "college": "Texas-San Antonio",
-      "exp": 0
-    },
-    {
       "name": "Antonio Williams",
       "pos": "WR",
       "num": 14,
@@ -11382,11 +10976,11 @@
       "exp": 0
     },
     {
-      "name": "Dyami Brown",
+      "name": "Jaden Bradley",
       "pos": "WR",
-      "num": 6,
-      "college": "North Carolina",
-      "exp": 5
+      "num": 86,
+      "college": "UNLV / Charlotte / Pittsburgh",
+      "exp": 0
     },
     {
       "name": "Stefon Diggs",
@@ -11459,13 +11053,6 @@
       "exp": 4
     },
     {
-      "name": "Esa Pole",
-      "pos": "OL",
-      "num": 77,
-      "college": "Washington State / Chabot College",
-      "exp": 1
-    },
-    {
       "name": "Josh Conerly Jr.",
       "pos": "OL",
       "num": 72,
@@ -11501,18 +11088,11 @@
       "exp": 5
     },
     {
-      "name": "Tanoa Togiai",
-      "pos": "OL",
-      "num": 62,
-      "college": "Utah",
-      "exp": 0
-    },
-    {
-      "name": "Charles Omenihu",
+      "name": "Daniel Ekuale",
       "pos": "DL",
-      "num": 90,
-      "college": "Texas",
-      "exp": 7
+      "num": 93,
+      "college": "Washington State",
+      "exp": 8
     },
     {
       "name": "Deatrich Wise",
@@ -11611,13 +11191,6 @@
       "num": 2,
       "college": "Louisiana Tech",
       "exp": 6
-    },
-    {
-      "name": "Fabian Moreau",
-      "pos": "DB",
-      "num": 24,
-      "college": "UCLA",
-      "exp": 9
     },
     {
       "name": "Jeremy Reaves",
