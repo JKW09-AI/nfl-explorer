@@ -56,14 +56,14 @@
   ],
   "rushingYards": [
     {
+      "name": "James Cook",
+      "team": "BUF",
+      "value": 1441
+    },
+    {
       "name": "Jahmyr Gibbs",
       "team": "DET",
       "value": 1337
-    },
-    {
-      "name": "James Cook",
-      "team": "BUF",
-      "value": 1326
     },
     {
       "name": "Chuba Hubbard",
@@ -85,7 +85,7 @@
     {
       "name": "Jaxon Smith-Njigba",
       "team": "SEA",
-      "value": 1548
+      "value": 1613
     },
     {
       "name": "CeeDee Lamb",
