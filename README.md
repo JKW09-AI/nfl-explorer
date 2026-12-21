@@ -44,6 +44,12 @@ Version 0.3, phase 3 de la feuille de route (décembre 2026) : la V1 publique.
 - **Quiz par niveau** (`/fr/jouer/`) : 10 questions tirées au hasard, dont une partie générée depuis les données (divisions, stades, Super Bowls, leaders de la saison).
 - **Kit Super Bowl LXI** (`/fr/super-bowl/`) : page à partager, avec aperçu prévu pour les réseaux (`public/og-super-bowl.png`).
 
+## Retours de John (21 décembre 2026)
+
+- **Les postes** (`/fr/apprendre/postes/`) : terrain cliquable (attaque, défense, équipes spéciales avec punt et field goal) et fiche de chaque poste. Contenu dans `lib/positions.js`.
+- **Stratégies et tactiques** (`/fr/apprendre/strategies/`) : 16 plans de jeu avec schéma, avantages et inconvénients. Contenu et schémas dans `lib/strategies.js`.
+- Le badge « Powered by Netlify » se coupe dans Netlify : *Project configuration > General > Powered by Netlify badge*.
+
 ## Mise à jour automatique (phase 2)
 
 Le robot `.github/workflows/update-data.yml` tourne deux fois par jour sur GitHub, vers 6 h et 14 h (heure de Paris). Il :

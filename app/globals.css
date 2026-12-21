@@ -200,3 +200,30 @@ section[id] { scroll-margin-top: 80px; }
 .kit-words .tlink[aria-expanded="true"] { border-color: var(--gold); }
 .kit-banner { display: flex; align-items: center; gap: 0.8rem; border-color: var(--border-gold); background: linear-gradient(90deg, rgba(212, 175, 55, 0.14), var(--card)); }
 .kit-banner strong { font-family: var(--display); font-size: 1.05rem; }
+
+/* ---------- Postes et stratégies ---------- */
+.pos-layout { display: grid; gap: 1rem; }
+@media (min-width: 900px) { .pos-layout { grid-template-columns: minmax(0, 420px) 1fr; align-items: start; } }
+.pos-field { max-width: 420px; margin: 0 auto; }
+.pos-dot { cursor: pointer; outline: none; }
+.pos-dot:focus-visible circle:last-of-type { stroke: #fff; stroke-width: 2; }
+.pos-chips .chip { min-width: 44px; }
+.pos-card h2 { font-size: 1.4rem; }
+.pos-card .facts { margin-top: 0.75rem; }
+.division-title { color: var(--muted); font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 1.2rem; }
+.strat-index > div { margin-bottom: 0.6rem; }
+.strat-index .btn-row { margin-top: 0.35rem; }
+.strat-card { margin-bottom: 1rem; scroll-margin-top: 1rem; }
+.strat-body { display: grid; gap: 1rem; }
+@media (min-width: 900px) { .strat-body { grid-template-columns: minmax(0, 380px) 1fr; align-items: start; } }
+.strat-figure { margin: 0.5rem 0 0; }
+.strat-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin-top: 0.5rem; color: var(--muted); }
+.strat-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 0.35rem; vertical-align: middle; }
+.proscons { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); margin: 0.6rem 0; }
+.proscons > div { background: var(--card2); border-radius: 8px; padding: 0.6rem 0.8rem; }
+.proscons h4 { margin: 0 0 0.3rem; font-family: var(--display); font-weight: 600; }
+.proscons .pros h4 { color: var(--green); }
+.proscons .cons h4 { color: var(--red); }
+.proscons ul { margin: 0; padding-left: 1.1rem; }
+.proscons li { margin-bottom: 0.2rem; }
+.strat-card .strat-figure { padding: 0; border: 0; background: none; }

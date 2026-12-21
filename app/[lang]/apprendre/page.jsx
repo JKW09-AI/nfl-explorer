@@ -26,6 +26,18 @@ export default async function Learn({ params }) {
         <p className="muted">{t.discover.intro}</p>
         <span className="cta">{t.discover.start} →</span>
       </Link>
+      <div className="grid">
+        <Link href={`/${lang}/apprendre/postes/`} className="card card-link">
+          <h3 style={{ marginTop: 0 }}>{t.positions.title}</h3>
+          <p className="muted">{t.positions.cardText}</p>
+          <span className="cta">→</span>
+        </Link>
+        <Link href={`/${lang}/apprendre/strategies/`} className="card card-link">
+          <h3 style={{ marginTop: 0 }}>{t.strategies.title}</h3>
+          <p className="muted">{t.strategies.cardText}</p>
+          <span className="cta">→</span>
+        </Link>
+      </div>
       <p className="muted">{t.learn.intro}</p>
       <LevelTabs levels={levels} />
       <div className="btn-row">

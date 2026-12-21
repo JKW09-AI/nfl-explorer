@@ -41,6 +41,12 @@ export default async function Lesson({ params }) {
           <p><TermText text={s.p} lang={lang} used={used} moreLabel={d.termMore} /></p>
         </section>
       ))}
+      {l.slug === 'postes' && (
+        <Link href={`/${lang}/apprendre/postes/`} className="card card-link accent" style={{ margin: '1.5rem 0' }}>
+          <strong>{getDict(lang).positions.title} →</strong>
+          <span className="muted" style={{ display: 'block' }}>{getDict(lang).positions.cardText}</span>
+        </Link>
+      )}
       <LessonCheck slug={l.slug} questions={l.quiz} labels={{ checkTitle: d.checkTitle, checkDone: d.checkDone, retry: d.retry }} />
       {!next && (
         <div className="card accent">
