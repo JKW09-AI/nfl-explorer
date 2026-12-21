@@ -3,10 +3,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 247,
-      "pa": 388,
+      "pf": 261,
+      "pa": 423,
       "playoff": null,
       "champion": false
     },
@@ -284,11 +284,11 @@
   "ATL": [
     {
       "season": 2026,
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pf": 240,
-      "pa": 333,
+      "pf": 262,
+      "pa": 354,
       "playoff": null,
       "champion": false
     },
@@ -568,9 +568,9 @@
       "season": 2026,
       "w": 4,
       "l": 9,
-      "t": 0,
-      "pf": 297,
-      "pa": 353,
+      "t": 1,
+      "pf": 310,
+      "pa": 366,
       "playoff": null,
       "champion": false
     },
@@ -1130,11 +1130,11 @@
   "CAR": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pf": 361,
-      "pa": 354,
+      "pf": 406,
+      "pa": 374,
       "playoff": null,
       "champion": false
     },
@@ -1695,10 +1695,10 @@
     {
       "season": 2026,
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pf": 357,
-      "pa": 271,
+      "pf": 377,
+      "pa": 316,
       "playoff": null,
       "champion": false
     },
@@ -1977,10 +1977,10 @@
     {
       "season": 2026,
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 255,
-      "pa": 259,
+      "pf": 268,
+      "pa": 280,
       "playoff": null,
       "champion": false
     },
@@ -2259,10 +2259,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 385,
-      "pa": 387,
+      "pf": 408,
+      "pa": 417,
       "playoff": null,
       "champion": false
     },
@@ -2540,11 +2540,11 @@
   "DEN": [
     {
       "season": 2026,
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pf": 306,
-      "pa": 269,
+      "pf": 337,
+      "pa": 299,
       "playoff": null,
       "champion": false
     },
@@ -2822,11 +2822,11 @@
   "DET": [
     {
       "season": 2026,
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pf": 374,
-      "pa": 295,
+      "pf": 401,
+      "pa": 319,
       "playoff": null,
       "champion": false
     },
@@ -3104,11 +3104,11 @@
   "GB": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pf": 309,
-      "pa": 307,
+      "pf": 337,
+      "pa": 314,
       "playoff": null,
       "champion": false
     },
@@ -3387,10 +3387,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 314,
-      "pa": 280,
+      "pf": 324,
+      "pa": 296,
       "playoff": null,
       "champion": false
     },
@@ -3639,10 +3639,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 268,
-      "pa": 331,
+      "pf": 282,
+      "pa": 351,
       "playoff": null,
       "champion": false
     },
@@ -3920,11 +3920,11 @@
   "JAX": [
     {
       "season": 2026,
-      "w": 9,
+      "w": 10,
       "l": 4,
       "t": 0,
-      "pf": 360,
-      "pa": 223,
+      "pf": 376,
+      "pa": 233,
       "playoff": null,
       "champion": false
     },
@@ -4766,11 +4766,11 @@
   "LAR": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pf": 296,
-      "pa": 244,
+      "pf": 326,
+      "pa": 267,
       "playoff": null,
       "champion": false
     },
@@ -5049,10 +5049,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 309,
-      "pa": 381,
+      "pf": 339,
+      "pa": 412,
       "playoff": null,
       "champion": false
     },
@@ -5331,10 +5331,10 @@
     {
       "season": 2026,
       "w": 1,
-      "l": 12,
+      "l": 13,
       "t": 0,
-      "pf": 202,
-      "pa": 343,
+      "pf": 209,
+      "pa": 371,
       "playoff": null,
       "champion": false
     },
@@ -5613,10 +5613,10 @@
     {
       "season": 2026,
       "w": 10,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pf": 254,
-      "pa": 201,
+      "pf": 278,
+      "pa": 228,
       "playoff": null,
       "champion": false
     },
@@ -6176,11 +6176,11 @@
   "NO": [
     {
       "season": 2026,
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pf": 279,
-      "pa": 361,
+      "pf": 311,
+      "pa": 381,
       "playoff": null,
       "champion": false
     },
@@ -6458,11 +6458,11 @@
   "NYG": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 1,
-      "pf": 293,
-      "pa": 315,
+      "pf": 314,
+      "pa": 328,
       "playoff": null,
       "champion": false
     },
@@ -6740,11 +6740,11 @@
   "NYJ": [
     {
       "season": 2026,
-      "w": 4,
+      "w": 5,
       "l": 9,
       "t": 0,
-      "pf": 266,
-      "pa": 314,
+      "pf": 301,
+      "pa": 328,
       "playoff": null,
       "champion": false
     },
@@ -7306,9 +7306,9 @@
       "season": 2026,
       "w": 8,
       "l": 5,
-      "t": 0,
-      "pf": 263,
-      "pa": 243,
+      "t": 1,
+      "pf": 276,
+      "pa": 256,
       "playoff": null,
       "champion": false
     },
@@ -8151,10 +8151,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pf": 296,
-      "pa": 291,
+      "pf": 316,
+      "pa": 323,
       "playoff": null,
       "champion": false
     },
@@ -8432,11 +8432,11 @@
   "TEN": [
     {
       "season": 2026,
-      "w": 2,
+      "w": 3,
       "l": 11,
       "t": 0,
-      "pf": 268,
-      "pa": 378,
+      "pf": 288,
+      "pa": 392,
       "playoff": null,
       "champion": false
     },
@@ -8715,10 +8715,10 @@
     {
       "season": 2026,
       "w": 6,
-      "l": 6,
+      "l": 7,
       "t": 1,
-      "pf": 287,
-      "pa": 306,
+      "pf": 308,
+      "pa": 328,
       "playoff": null,
       "champion": false
     },
