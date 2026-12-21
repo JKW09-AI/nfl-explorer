@@ -9,6 +9,8 @@ const STYLE = {
   read: { stroke: '#c4b5fd', dash: '3 4', head: true },
   fake: { stroke: '#7fe0c0', dash: '5 4', head: true },
   cover: { stroke: '#f59a9a', dash: '2 3', head: false },
+  drop: { stroke: '#93C5FD', dash: '3 3', head: true },
+  bite: { stroke: '#f87171', dash: '3 3', head: true },
 };
 
 function Fourth({ t }) {
