@@ -5085,13 +5085,6 @@
   ],
   "KC": [
     {
-      "name": "Garrett Nussmeier",
-      "pos": "QB",
-      "num": 19,
-      "college": "LSU",
-      "exp": 0
-    },
-    {
       "name": "Justin Fields",
       "pos": "QB",
       "num": 6,
@@ -5169,13 +5162,6 @@
       "exp": 1
     },
     {
-      "name": "John FitzPatrick",
-      "pos": "TE",
-      "num": 82,
-      "college": "Georgia",
-      "exp": 4
-    },
-    {
       "name": "Noah Gray",
       "pos": "TE",
       "num": 83,
@@ -5197,13 +5183,6 @@
       "exp": 5
     },
     {
-      "name": "Diego Pounds",
-      "pos": "OL",
-      "num": 61,
-      "college": "Mississippi / North Carolina",
-      "exp": 0
-    },
-    {
       "name": "Fred Johnson",
       "pos": "OL",
       "num": 74,
@@ -5216,13 +5195,6 @@
       "num": 64,
       "college": "Penn State / Cornell",
       "exp": 2
-    },
-    {
-      "name": "Jaylon Moore",
-      "pos": "OL",
-      "num": 77,
-      "college": "Western Michigan",
-      "exp": 5
     },
     {
       "name": "Joshua Ezeudu",
@@ -5267,13 +5239,6 @@
       "exp": 1
     },
     {
-      "name": "Bryson Eason",
-      "pos": "DL",
-      "num": 94,
-      "college": "Tennessee",
-      "exp": 0
-    },
-    {
       "name": "Chris Jones",
       "pos": "DL",
       "num": 95,
@@ -5307,13 +5272,6 @@
       "num": 96,
       "college": "Auburn / Kansas",
       "exp": 2
-    },
-    {
-      "name": "Omarr Norman-Lott",
-      "pos": "DL",
-      "num": 55,
-      "college": "Tennessee / Arizona State",
-      "exp": 1
     },
     {
       "name": "Peter Woods",
@@ -5386,6 +5344,13 @@
       "exp": 2
     },
     {
+      "name": "D'Arco Perkins-McAllister",
+      "pos": "DB",
+      "num": 26,
+      "college": "Louisiana-Monroe",
+      "exp": 0
+    },
+    {
       "name": "Jaden Hicks",
       "pos": "DB",
       "num": 21,
@@ -5404,6 +5369,13 @@
       "pos": "DB",
       "num": 8,
       "college": "LSU",
+      "exp": 6
+    },
+    {
+      "name": "L'Jarius Sneed",
+      "pos": "DB",
+      "num": 38,
+      "college": "Louisiana Tech",
       "exp": 6
     },
     {
@@ -5426,13 +5398,6 @@
       "num": 29,
       "college": "Iowa",
       "exp": 0
-    },
-    {
-      "name": "Harrison Butker",
-      "pos": "K",
-      "num": 7,
-      "college": "Georgia Tech",
-      "exp": 9
     },
     {
       "name": "Justin Tucker",
@@ -7169,13 +7134,6 @@
       "exp": 0
     },
     {
-      "name": "Drake Maye",
-      "pos": "QB",
-      "num": 10,
-      "college": "North Carolina",
-      "exp": 2
-    },
-    {
       "name": "Tommy DeVito",
       "pos": "QB",
       "num": 16,
@@ -7279,20 +7237,6 @@
       "num": 77,
       "college": "Mississippi",
       "exp": 4
-    },
-    {
-      "name": "Caleb Lomu",
-      "pos": "OL",
-      "num": 74,
-      "college": "Utah",
-      "exp": 0
-    },
-    {
-      "name": "Dametrious Crownover",
-      "pos": "OL",
-      "num": 68,
-      "college": "Texas A&M",
-      "exp": 0
     },
     {
       "name": "Jared Wilson",
@@ -7449,13 +7393,6 @@
       "exp": 8
     },
     {
-      "name": "Channing Canada",
-      "pos": "DB",
-      "num": 29,
-      "college": "TCU / Trinity Valley CC",
-      "exp": 0
-    },
-    {
       "name": "Charles Woods",
       "pos": "DB",
       "num": 22,
@@ -7482,13 +7419,6 @@
       "num": 23,
       "college": "Penn State",
       "exp": 1
-    },
-    {
-      "name": "Karon Prunty",
-      "pos": "DB",
-      "num": 21,
-      "college": "Wake Forest",
-      "exp": 0
     },
     {
       "name": "Kevin Byard",

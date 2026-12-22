@@ -4203,10 +4203,10 @@
     {
       "season": 2026,
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pf": 318,
-      "pa": 216,
+      "pf": 338,
+      "pa": 239,
       "playoff": null,
       "champion": false
     },
@@ -5894,11 +5894,11 @@
   "NE": [
     {
       "season": 2026,
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pf": 291,
-      "pa": 286,
+      "pf": 314,
+      "pa": 306,
       "playoff": null,
       "champion": false
     },

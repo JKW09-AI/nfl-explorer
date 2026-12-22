@@ -4,12 +4,12 @@
     "players": 50
   },
   {
-    "college": "Georgia",
+    "college": "Ohio State",
     "players": 50
   },
   {
-    "college": "Ohio State",
-    "players": 50
+    "college": "Georgia",
+    "players": 49
   },
   {
     "college": "Penn State",
@@ -17,7 +17,7 @@
   },
   {
     "college": "LSU",
-    "players": 38
+    "players": 37
   },
   {
     "college": "Florida",
