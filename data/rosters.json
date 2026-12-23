@@ -92,13 +92,6 @@
       "exp": 5
     },
     {
-      "name": "Teagan Quitoriano",
-      "pos": "TE",
-      "num": 47,
-      "college": "Oregon State",
-      "exp": 4
-    },
-    {
       "name": "Trey McBride",
       "pos": "TE",
       "num": 85,
@@ -808,13 +801,6 @@
       "num": 6,
       "college": "USC",
       "exp": 0
-    },
-    {
-      "name": "Rashod Bateman",
-      "pos": "WR",
-      "num": 7,
-      "college": "Minnesota",
-      "exp": 5
     },
     {
       "name": "Zay Flowers",
@@ -3181,6 +3167,13 @@
       "exp": 7
     },
     {
+      "name": "Zacch Pickens",
+      "pos": "DL",
+      "num": 93,
+      "college": "South Carolina",
+      "exp": 3
+    },
+    {
       "name": "Dee Winters",
       "pos": "LB",
       "num": 53,
@@ -3773,13 +3766,6 @@
       "exp": 5
     },
     {
-      "name": "DeAndre Carter",
-      "pos": "WR",
-      "num": 86,
-      "college": "Sacramento State",
-      "exp": 11
-    },
-    {
       "name": "Isaac TeSlaa",
       "pos": "WR",
       "num": 18,
@@ -4023,6 +4009,13 @@
       "num": 5,
       "college": "Rutgers",
       "exp": 3
+    },
+    {
+      "name": "Chuck Clark",
+      "pos": "DB",
+      "num": 36,
+      "college": "Virginia Tech",
+      "exp": 9
     },
     {
       "name": "D.J. Reed",
@@ -4659,6 +4652,13 @@
       "exp": 11
     },
     {
+      "name": "Jaden Crumedy",
+      "pos": "DL",
+      "num": 95,
+      "college": "Mississippi State",
+      "exp": 2
+    },
+    {
       "name": "Jadeveon Clowney",
       "pos": "DL",
       "num": 90,
@@ -5025,18 +5025,18 @@
       "exp": 8
     },
     {
+      "name": "C.J. Ravenell",
+      "pos": "DL",
+      "num": 60,
+      "college": "Missouri Western",
+      "exp": 2
+    },
+    {
       "name": "George Gumbs Jr.",
       "pos": "DL",
       "num": 52,
       "college": "Florida / Northern Illinois",
       "exp": 0
-    },
-    {
-      "name": "Grover Stewart",
-      "pos": "DL",
-      "num": 90,
-      "college": "Albany State (GA)",
-      "exp": 9
     },
     {
       "name": "Jaylahn Tuimoloau",
@@ -5081,6 +5081,13 @@
       "exp": 1
     },
     {
+      "name": "Zion Logue",
+      "pos": "DL",
+      "num": 69,
+      "college": "Georgia",
+      "exp": 2
+    },
+    {
       "name": "Austin Ajiake",
       "pos": "LB",
       "num": 58,
@@ -5092,13 +5099,6 @@
       "pos": "LB",
       "num": 50,
       "college": "Oregon",
-      "exp": 0
-    },
-    {
-      "name": "CJ Allen",
-      "pos": "LB",
-      "num": 53,
-      "college": "Georgia",
       "exp": 0
     },
     {
@@ -5328,13 +5328,6 @@
       "exp": 0
     },
     {
-      "name": "Cole Van Lanen",
-      "pos": "OL",
-      "num": 70,
-      "college": "Wisconsin",
-      "exp": 5
-    },
-    {
       "name": "Daniel Faalele",
       "pos": "OL",
       "num": 68,
@@ -5354,6 +5347,13 @@
       "num": 76,
       "college": "Boise State",
       "exp": 6
+    },
+    {
+      "name": "Geron Christian",
+      "pos": "OL",
+      "num": 79,
+      "college": "Louisville",
+      "exp": 8
     },
     {
       "name": "Jonah Monheim",
@@ -5874,13 +5874,6 @@
       "num": 30,
       "college": "USC / Arizona",
       "exp": 2
-    },
-    {
-      "name": "D'Arco Perkins-McAllister",
-      "pos": "DB",
-      "num": 26,
-      "college": "Louisiana-Monroe",
-      "exp": 0
     },
     {
       "name": "Jaden Hicks",
@@ -7207,6 +7200,13 @@
       "exp": 6
     },
     {
+      "name": "Alan Herron",
+      "pos": "OL",
+      "num": 70,
+      "college": "Maryland / Shorter University",
+      "exp": 0
+    },
+    {
       "name": "Andrew Meyer",
       "pos": "OL",
       "num": 60,
@@ -7352,13 +7352,6 @@
       "num": 19,
       "college": "Pittsburgh",
       "exp": 0
-    },
-    {
-      "name": "Liam Anderson",
-      "pos": "LB",
-      "num": 50,
-      "college": "Holy Cross",
-      "exp": 3
     },
     {
       "name": "Willie Gay Jr.",
@@ -8900,13 +8893,6 @@
       "num": 21,
       "college": "Stanford",
       "exp": 5
-    },
-    {
-      "name": "Tavierre Thomas",
-      "pos": "DB",
-      "num": 37,
-      "college": "Ferris State",
-      "exp": 8
     },
     {
       "name": "Tyler Nubin",
