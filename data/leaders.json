@@ -22,9 +22,9 @@
       "value": 3862
     },
     {
-      "name": "Jared Goff",
-      "team": "DET",
-      "value": 3740
+      "name": "C.J. Stroud",
+      "team": "HOU",
+      "value": 3843
     }
   ],
   "passingTds": [
@@ -49,9 +49,9 @@
       "value": 29
     },
     {
-      "name": "Kirk Cousins",
-      "team": "MIN",
-      "value": 28
+      "name": "C.J. Stroud",
+      "team": "HOU",
+      "value": 29
     }
   ],
   "rushingYards": [
@@ -120,6 +120,11 @@
       "value": 13
     },
     {
+      "name": "Will Anderson Jr.",
+      "team": "HOU",
+      "value": 12.5
+    },
+    {
       "name": "Greg Rousseau",
       "team": "BUF",
       "value": 12
@@ -127,11 +132,6 @@
     {
       "name": "T.J. Watt",
       "team": "PIT",
-      "value": 11.5
-    },
-    {
-      "name": "Will Anderson Jr.",
-      "team": "HOU",
       "value": 11.5
     }
   ],

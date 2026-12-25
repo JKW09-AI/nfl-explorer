@@ -3386,11 +3386,11 @@
   "HOU": [
     {
       "season": 2026,
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pf": 324,
-      "pa": 296,
+      "pf": 341,
+      "pa": 309,
       "playoff": null,
       "champion": false
     },
@@ -7023,10 +7023,10 @@
     {
       "season": 2026,
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pf": 261,
-      "pa": 366,
+      "pf": 274,
+      "pa": 383,
       "playoff": null,
       "champion": false
     },

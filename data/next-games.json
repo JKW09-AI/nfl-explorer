@@ -5,14 +5,6 @@
     {
       "week": 16,
       "type": "REG",
-      "kickoff": "2026-12-25T01:15:00.000Z",
-      "away": "HOU",
-      "home": "PHI",
-      "stadium": "Lincoln Financial Field"
-    },
-    {
-      "week": 16,
-      "type": "REG",
       "kickoff": "2026-12-25T18:00:00.000Z",
       "away": "GB",
       "home": "CHI",
