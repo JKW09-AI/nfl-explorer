@@ -43,6 +43,13 @@
       "exp": 3
     },
     {
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "num": 4,
+      "college": "Notre Dame",
+      "exp": 0
+    },
+    {
       "name": "Tyler Allgeier",
       "pos": "RB",
       "num": 22,
@@ -1295,18 +1302,18 @@
       "exp": 7
     },
     {
-      "name": "Greg Gaines",
-      "pos": "DL",
-      "num": 97,
-      "college": "Washington",
-      "exp": 7
-    },
-    {
       "name": "Landon Jackson",
       "pos": "DL",
       "num": 94,
       "college": "Arkansas / LSU",
       "exp": 1
+    },
+    {
+      "name": "Phidarian Mathis",
+      "pos": "DL",
+      "num": 72,
+      "college": "Alabama",
+      "exp": 4
     },
     {
       "name": "T.J. Sanders",
@@ -1454,6 +1461,13 @@
       "num": 33,
       "college": "Miami",
       "exp": 2
+    },
+    {
+      "name": "Tre'Davious White",
+      "pos": "DB",
+      "num": 27,
+      "college": "LSU",
+      "exp": 9
     },
     {
       "name": "Tyler Bass",
@@ -1852,13 +1866,6 @@
       "exp": 2
     },
     {
-      "name": "Case Keenum",
-      "pos": "QB",
-      "num": 11,
-      "college": "Houston",
-      "exp": 14
-    },
-    {
       "name": "Tyson Bagent",
       "pos": "QB",
       "num": 17,
@@ -1885,13 +1892,6 @@
       "num": 23,
       "college": "Texas",
       "exp": 3
-    },
-    {
-      "name": "Salvon Ahmed",
-      "pos": "RB",
-      "num": 36,
-      "college": "Washington",
-      "exp": 6
     },
     {
       "name": "Jahdae Walker",
@@ -2055,13 +2055,6 @@
       "exp": 7
     },
     {
-      "name": "Jordan van den Berg",
-      "pos": "DL",
-      "num": 96,
-      "college": "Georgia Tech / Penn State / Iowa Western CC",
-      "exp": 0
-    },
-    {
       "name": "Marcus Davenport",
       "pos": "DL",
       "num": 52,
@@ -2088,13 +2081,6 @@
       "num": 95,
       "college": "Texas A&M",
       "exp": 1
-    },
-    {
-      "name": "Buddy Johnson",
-      "pos": "LB",
-      "num": 47,
-      "college": "Texas A&M",
-      "exp": 5
     },
     {
       "name": "D'Marco Jackson",
@@ -2132,18 +2118,18 @@
       "exp": 7
     },
     {
+      "name": "C.J. Gardner-Johnson",
+      "pos": "DB",
+      "num": 35,
+      "college": "Florida",
+      "exp": 7
+    },
+    {
       "name": "Cam Lewis",
       "pos": "DB",
       "num": 21,
       "college": "Buffalo",
       "exp": 7
-    },
-    {
-      "name": "Clark Phillips III",
-      "pos": "DB",
-      "num": 20,
-      "college": "Utah",
-      "exp": 3
     },
     {
       "name": "Dillon Thieneman",
@@ -2153,11 +2139,11 @@
       "exp": 0
     },
     {
-      "name": "Elijah Hicks",
+      "name": "Elijah Jones",
       "pos": "DB",
-      "num": 22,
-      "college": "California",
-      "exp": 4
+      "num": 37,
+      "college": "Boston College",
+      "exp": 2
     },
     {
       "name": "Isaac Yiadom",
@@ -2172,13 +2158,6 @@
       "num": 1,
       "college": "Utah",
       "exp": 6
-    },
-    {
-      "name": "Kyler Gordon",
-      "pos": "DB",
-      "num": 6,
-      "college": "Washington",
-      "exp": 4
     },
     {
       "name": "Malik Muhammad",
@@ -3568,6 +3547,13 @@
       "exp": 6
     },
     {
+      "name": "Johnny Walker Jr.",
+      "pos": "LB",
+      "num": 59,
+      "college": "Missouri",
+      "exp": 1
+    },
+    {
       "name": "Jonathon Cooper",
       "pos": "LB",
       "num": 0,
@@ -3608,6 +3594,13 @@
       "num": 51,
       "college": "Alabama",
       "exp": 1
+    },
+    {
+      "name": "Red Murdock",
+      "pos": "LB",
+      "num": 50,
+      "college": "Buffalo",
+      "exp": 0
     },
     {
       "name": "Brandon Jones",
@@ -4118,13 +4111,6 @@
       "exp": 7
     },
     {
-      "name": "Kaleb Johnson",
-      "pos": "RB",
-      "num": 26,
-      "college": "Iowa",
-      "exp": 1
-    },
-    {
       "name": "MarShawn Lloyd",
       "pos": "RB",
       "num": 32,
@@ -4209,25 +4195,11 @@
       "exp": 1
     },
     {
-      "name": "Donovan Jennings",
-      "pos": "OL",
-      "num": 67,
-      "college": "University of South Florida",
-      "exp": 2
-    },
-    {
       "name": "Jacob Monk",
       "pos": "OL",
       "num": 62,
       "college": "Duke",
       "exp": 2
-    },
-    {
-      "name": "Jager Burton",
-      "pos": "OL",
-      "num": 52,
-      "college": "Kentucky",
-      "exp": 0
     },
     {
       "name": "John Williams",
@@ -4265,13 +4237,6 @@
       "exp": 4
     },
     {
-      "name": "Travis Glover",
-      "pos": "OL",
-      "num": 79,
-      "college": "Georgia State",
-      "exp": 2
-    },
-    {
       "name": "Anthony Campbell",
       "pos": "DL",
       "num": 93,
@@ -4293,11 +4258,18 @@
       "exp": 4
     },
     {
-      "name": "Jonathan Ford",
+      "name": "Mazi Smith",
       "pos": "DL",
-      "num": 96,
-      "college": "Miami",
-      "exp": 4
+      "num": 63,
+      "college": "Michigan",
+      "exp": 3
+    },
+    {
+      "name": "Warren Brinson",
+      "pos": "DL",
+      "num": 91,
+      "college": "Georgia",
+      "exp": 1
     },
     {
       "name": "Barryn Sorrell",
@@ -4377,13 +4349,6 @@
       "exp": 5
     },
     {
-      "name": "Brandon Cisse",
-      "pos": "DB",
-      "num": 2,
-      "college": "South Carolina / N.C. State",
-      "exp": 0
-    },
-    {
       "name": "Carrington Valentine",
       "pos": "DB",
       "num": 24,
@@ -4398,17 +4363,17 @@
       "exp": 2
     },
     {
+      "name": "Jason Pinnock",
+      "pos": "DB",
+      "num": 37,
+      "college": "Pittsburgh",
+      "exp": 5
+    },
+    {
       "name": "Javon Bullard",
       "pos": "DB",
       "num": 7,
       "college": "Georgia",
-      "exp": 2
-    },
-    {
-      "name": "Kamal Hadden",
-      "pos": "DB",
-      "num": 36,
-      "college": "Tennessee / Independence Comm. College / Auburn",
       "exp": 2
     },
     {
@@ -5002,13 +4967,6 @@
       "num": 91,
       "college": "Ohio State",
       "exp": 1
-    },
-    {
-      "name": "Jerry Tillery",
-      "pos": "DL",
-      "num": 94,
-      "college": "Notre Dame",
-      "exp": 7
     },
     {
       "name": "Kevin Givens",
