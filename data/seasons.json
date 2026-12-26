@@ -848,11 +848,11 @@
   "BUF": [
     {
       "season": 2026,
-      "w": 12,
+      "w": 13,
       "l": 2,
       "t": 0,
-      "pf": 424,
-      "pa": 309,
+      "pf": 448,
+      "pa": 329,
       "playoff": null,
       "champion": false
     },
@@ -1412,11 +1412,11 @@
   "CHI": [
     {
       "season": 2026,
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pf": 385,
-      "pa": 298,
+      "pf": 406,
+      "pa": 317,
       "playoff": null,
       "champion": false
     },
@@ -2541,10 +2541,10 @@
     {
       "season": 2026,
       "w": 11,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pf": 337,
-      "pa": 299,
+      "pf": 357,
+      "pa": 323,
       "playoff": null,
       "champion": false
     },
@@ -3105,10 +3105,10 @@
     {
       "season": 2026,
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pf": 337,
-      "pa": 314,
+      "pf": 356,
+      "pa": 335,
       "playoff": null,
       "champion": false
     },
@@ -4767,10 +4767,10 @@
     {
       "season": 2026,
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pf": 326,
-      "pa": 267,
+      "pf": 339,
+      "pa": 287,
       "playoff": null,
       "champion": false
     },
@@ -7586,11 +7586,11 @@
   "SEA": [
     {
       "season": 2026,
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pf": 339,
-      "pa": 232,
+      "pf": 359,
+      "pa": 245,
       "playoff": null,
       "champion": false
     },

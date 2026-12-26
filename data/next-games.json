@@ -5,30 +5,6 @@
     {
       "week": 16,
       "type": "REG",
-      "kickoff": "2026-12-25T18:00:00.000Z",
-      "away": "GB",
-      "home": "CHI",
-      "stadium": "Soldier Field"
-    },
-    {
-      "week": 16,
-      "type": "REG",
-      "kickoff": "2026-12-25T21:30:00.000Z",
-      "away": "BUF",
-      "home": "DEN",
-      "stadium": "Empower Field at Mile High"
-    },
-    {
-      "week": 16,
-      "type": "REG",
-      "kickoff": "2026-12-26T01:15:00.000Z",
-      "away": "LAR",
-      "home": "SEA",
-      "stadium": "Lumen Field"
-    },
-    {
-      "week": 16,
-      "type": "REG",
       "kickoff": "2026-12-26T21:30:00.000Z",
       "away": "CIN",
       "home": "IND",
