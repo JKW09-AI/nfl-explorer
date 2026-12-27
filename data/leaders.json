@@ -9,12 +9,12 @@
     {
       "name": "Joe Burrow",
       "team": "CIN",
-      "value": 4016
+      "value": 4133
     },
     {
       "name": "Kirk Cousins",
       "team": "MIN",
-      "value": 3878
+      "value": 4109
     },
     {
       "name": "Bryce Young",
@@ -31,7 +31,7 @@
     {
       "name": "Joe Burrow",
       "team": "CIN",
-      "value": 32
+      "value": 36
     },
     {
       "name": "Brock Purdy",
@@ -95,7 +95,7 @@
     {
       "name": "Ja'Marr Chase",
       "team": "CIN",
-      "value": 1297
+      "value": 1327
     },
     {
       "name": "Chris Olave",
@@ -142,6 +142,11 @@
       "value": 8
     },
     {
+      "name": "Jordan Battle",
+      "team": "CIN",
+      "value": 6
+    },
+    {
       "name": "Alex Anzalone",
       "team": "TB",
       "value": 5
@@ -154,11 +159,6 @@
     {
       "name": "Amani Hooker",
       "team": "BUF",
-      "value": 5
-    },
-    {
-      "name": "Jevon Holland",
-      "team": "NYG",
       "value": 5
     }
   ]

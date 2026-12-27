@@ -5,22 +5,6 @@
     {
       "week": 16,
       "type": "REG",
-      "kickoff": "2026-12-26T21:30:00.000Z",
-      "away": "CIN",
-      "home": "IND",
-      "stadium": "Lucas Oil Stadium"
-    },
-    {
-      "week": 16,
-      "type": "REG",
-      "kickoff": "2026-12-27T01:00:00.000Z",
-      "away": "WSH",
-      "home": "MIN",
-      "stadium": "U.S. Bank Stadium"
-    },
-    {
-      "week": 16,
-      "type": "REG",
       "kickoff": "2026-12-27T18:00:00.000Z",
       "away": "TB",
       "home": "ATL",
