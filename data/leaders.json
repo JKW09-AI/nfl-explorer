@@ -19,12 +19,12 @@
     {
       "name": "Bryce Young",
       "team": "CAR",
-      "value": 3862
+      "value": 4034
     },
     {
-      "name": "C.J. Stroud",
-      "team": "HOU",
-      "value": 3843
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "value": 4001
     }
   ],
   "passingTds": [
@@ -39,6 +39,11 @@
       "value": 32
     },
     {
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "value": 31
+    },
+    {
       "name": "Jordan Love",
       "team": "GB",
       "value": 31
@@ -46,12 +51,7 @@
     {
       "name": "Bryce Young",
       "team": "CAR",
-      "value": 30
-    },
-    {
-      "name": "C.J. Stroud",
-      "team": "HOU",
-      "value": 29
+      "value": 31
     }
   ],
   "rushingYards": [
@@ -61,14 +61,14 @@
       "value": 1497
     },
     {
+      "name": "Chuba Hubbard",
+      "team": "CAR",
+      "value": 1478
+    },
+    {
       "name": "Jahmyr Gibbs",
       "team": "DET",
       "value": 1470
-    },
-    {
-      "name": "Chuba Hubbard",
-      "team": "CAR",
-      "value": 1354
     },
     {
       "name": "Bijan Robinson",
@@ -76,9 +76,9 @@
       "value": 1219
     },
     {
-      "name": "Bucky Irving",
-      "team": "TB",
-      "value": 1170
+      "name": "Tony Pollard",
+      "team": "TEN",
+      "value": 1174
     }
   ],
   "receivingYards": [
@@ -90,7 +90,12 @@
     {
       "name": "CeeDee Lamb",
       "team": "DAL",
-      "value": 1362
+      "value": 1434
+    },
+    {
+      "name": "Chris Olave",
+      "team": "NO",
+      "value": 1333
     },
     {
       "name": "Ja'Marr Chase",
@@ -98,17 +103,17 @@
       "value": 1327
     },
     {
-      "name": "Chris Olave",
-      "team": "NO",
-      "value": 1254
-    },
-    {
-      "name": "Christian Watson",
-      "team": "GB",
-      "value": 1245
+      "name": "Tetairoa McMillan",
+      "team": "CAR",
+      "value": 1261
     }
   ],
   "sacks": [
+    {
+      "name": "T.J. Watt",
+      "team": "PIT",
+      "value": 13.5
+    },
     {
       "name": "Boye Mafe",
       "team": "CIN",
@@ -128,11 +133,6 @@
       "name": "Greg Rousseau",
       "team": "BUF",
       "value": 12
-    },
-    {
-      "name": "T.J. Watt",
-      "team": "PIT",
-      "value": 11.5
     }
   ],
   "interceptions": [
