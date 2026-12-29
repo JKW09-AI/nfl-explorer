@@ -22,9 +22,9 @@
       "value": 4034
     },
     {
-      "name": "Dak Prescott",
-      "team": "DAL",
-      "value": 4001
+      "name": "Jared Goff",
+      "team": "DET",
+      "value": 4015
     }
   ],
   "passingTds": [
@@ -56,6 +56,11 @@
   ],
   "rushingYards": [
     {
+      "name": "Jahmyr Gibbs",
+      "team": "DET",
+      "value": 1564
+    },
+    {
       "name": "James Cook",
       "team": "BUF",
       "value": 1497
@@ -64,11 +69,6 @@
       "name": "Chuba Hubbard",
       "team": "CAR",
       "value": 1478
-    },
-    {
-      "name": "Jahmyr Gibbs",
-      "team": "DET",
-      "value": 1470
     },
     {
       "name": "Bijan Robinson",

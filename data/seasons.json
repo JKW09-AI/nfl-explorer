@@ -2822,11 +2822,11 @@
   "DET": [
     {
       "season": 2026,
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pf": 401,
-      "pa": 319,
+      "pf": 418,
+      "pa": 329,
       "playoff": null,
       "champion": false
     },
@@ -6459,10 +6459,10 @@
     {
       "season": 2026,
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 1,
-      "pf": 314,
-      "pa": 328,
+      "pf": 324,
+      "pa": 345,
       "playoff": null,
       "champion": false
     },

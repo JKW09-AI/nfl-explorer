@@ -3402,13 +3402,6 @@
       "exp": 9
     },
     {
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "num": 10,
-      "college": "Rutgers",
-      "exp": 4
-    },
-    {
       "name": "Jacob Saylors",
       "pos": "RB",
       "num": 25,
@@ -3437,11 +3430,11 @@
       "exp": 5
     },
     {
-      "name": "Isaac TeSlaa",
+      "name": "Cedrick Wilson Jr.",
       "pos": "WR",
-      "num": 18,
-      "college": "Arkansas / Hillsdale",
-      "exp": 1
+      "num": 80,
+      "college": "Boise State / Coffeyville CC",
+      "exp": 8
     },
     {
       "name": "Jameson Williams",
@@ -3449,6 +3442,13 @@
       "num": 1,
       "college": "Alabama / Ohio State",
       "exp": 4
+    },
+    {
+      "name": "Lucky Jackson",
+      "pos": "WR",
+      "num": 9,
+      "college": "Western Kentucky",
+      "exp": 6
     },
     {
       "name": "Tay Martin",
@@ -3479,13 +3479,6 @@
       "exp": 8
     },
     {
-      "name": "Blake Miller",
-      "pos": "OL",
-      "num": 76,
-      "college": "Clemson",
-      "exp": 0
-    },
-    {
       "name": "Chris Hubbard",
       "pos": "OL",
       "num": 75,
@@ -3498,13 +3491,6 @@
       "num": 73,
       "college": "Boston College",
       "exp": 2
-    },
-    {
-      "name": "Devin Cochran",
-      "pos": "OL",
-      "num": 77,
-      "college": "Georgia Tech",
-      "exp": 4
     },
     {
       "name": "Jimmy Morrissey",
@@ -3654,13 +3640,6 @@
       "exp": 3
     },
     {
-      "name": "Tyrus Wheat",
-      "pos": "LB",
-      "num": 90,
-      "college": "Mississippi State",
-      "exp": 3
-    },
-    {
       "name": "Andre Cisco",
       "pos": "DB",
       "num": 28,
@@ -3696,25 +3675,11 @@
       "exp": 8
     },
     {
-      "name": "Ennis Rakestraw Jr.",
-      "pos": "DB",
-      "num": 2,
-      "college": "Missouri",
-      "exp": 2
-    },
-    {
       "name": "Jalen Mills",
       "pos": "DB",
       "num": 27,
       "college": "LSU",
       "exp": 10
-    },
-    {
-      "name": "Keith Abney II",
-      "pos": "DB",
-      "num": 6,
-      "college": "Arizona State",
-      "exp": 0
     },
     {
       "name": "Kerby Joseph",
@@ -7894,13 +7859,6 @@
       "exp": 2
     },
     {
-      "name": "Darnell Mooney",
-      "pos": "WR",
-      "num": 17,
-      "college": "Tulane",
-      "exp": 6
-    },
-    {
       "name": "Jalin Hyatt",
       "pos": "WR",
       "num": 81,
@@ -7950,13 +7908,6 @@
       "exp": 2
     },
     {
-      "name": "Thomas Fidone II",
-      "pos": "TE",
-      "num": 86,
-      "college": "Nebraska",
-      "exp": 1
-    },
-    {
       "name": "Aaron Stinnie",
       "pos": "OL",
       "num": 64,
@@ -7978,13 +7929,6 @@
       "exp": 0
     },
     {
-      "name": "J.C. Davis",
-      "pos": "OL",
-      "num": 74,
-      "college": "Illinois / New Mexico / Contra Costa",
-      "exp": 0
-    },
-    {
       "name": "Jermaine Eluemunor",
       "pos": "OL",
       "num": 72,
@@ -7997,13 +7941,6 @@
       "num": 61,
       "college": "Minnesota",
       "exp": 3
-    },
-    {
-      "name": "Jon Runyan",
-      "pos": "OL",
-      "num": 76,
-      "college": "Michigan",
-      "exp": 6
     },
     {
       "name": "Josh Sills",
@@ -8153,18 +8090,18 @@
       "exp": 0
     },
     {
-      "name": "Deonte Banks",
-      "pos": "DB",
-      "num": 2,
-      "college": "Maryland",
-      "exp": 3
-    },
-    {
       "name": "Elijah Campbell",
       "pos": "DB",
       "num": 28,
       "college": "Northern Iowa",
       "exp": 8
+    },
+    {
+      "name": "Jarvis Brownlee Jr.",
+      "pos": "DB",
+      "num": 39,
+      "college": "Louisville / Florida",
+      "exp": 2
     },
     {
       "name": "Jevon Holland",
@@ -8188,13 +8125,6 @@
       "exp": 3
     },
     {
-      "name": "Paulson Adebo",
-      "pos": "DB",
-      "num": 21,
-      "college": "Stanford",
-      "exp": 5
-    },
-    {
       "name": "Tyler Nubin",
       "pos": "DB",
       "num": 27,
@@ -8202,11 +8132,11 @@
       "exp": 2
     },
     {
-      "name": "Dominic Zvada",
+      "name": "Ben Sauls",
       "pos": "K",
-      "num": 34,
-      "college": "Michigan / Arkansas State",
-      "exp": 0
+      "num": 30,
+      "college": "Pittsburgh",
+      "exp": 1
     },
     {
       "name": "Jordan Stout",
