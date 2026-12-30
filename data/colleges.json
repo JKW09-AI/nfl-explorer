@@ -1,62 +1,62 @@
 [
   {
-    "college": "Georgia",
-    "players": 51
+    "college": "Ohio State",
+    "players": 56
   },
   {
     "college": "Alabama",
+    "players": 54
+  },
+  {
+    "college": "Georgia",
     "players": 50
   },
   {
-    "college": "Ohio State",
-    "players": 50
+    "college": "LSU",
+    "players": 43
+  },
+  {
+    "college": "Texas",
+    "players": 41
   },
   {
     "college": "Penn State",
     "players": 40
   },
   {
-    "college": "LSU",
+    "college": "Michigan",
     "players": 39
   },
   {
-    "college": "Texas",
-    "players": 36
+    "college": "Florida",
+    "players": 35
   },
   {
     "college": "Notre Dame",
     "players": 35
   },
   {
-    "college": "Florida",
-    "players": 33
-  },
-  {
     "college": "Oklahoma",
-    "players": 33
-  },
-  {
-    "college": "Michigan",
-    "players": 32
+    "players": 34
   },
   {
     "college": "Oregon",
-    "players": 30
+    "players": 34
   },
   {
     "college": "Iowa",
-    "players": 28
-  },
-  {
-    "college": "Miami",
-    "players": 28
+    "players": 32
   },
   {
     "college": "USC",
-    "players": 28
+    "players": 30
+  },
+  {
+    "college": "Clemson",
+    "players": 29
   },
   {
     "college": "Auburn",
-    "players": 27
+    "players": 28
   }
 ]
