@@ -2,14 +2,14 @@
   "season": 2026,
   "passingYards": [
     {
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "value": 4543
+    },
+    {
       "name": "Jordan Love",
       "team": "GB",
       "value": 4147
-    },
-    {
-      "name": "Joe Burrow",
-      "team": "CIN",
-      "value": 4133
     },
     {
       "name": "Kirk Cousins",
@@ -31,7 +31,7 @@
     {
       "name": "Joe Burrow",
       "team": "CIN",
-      "value": 36
+      "value": 40
     },
     {
       "name": "Brock Purdy",
@@ -88,6 +88,11 @@
       "value": 1734
     },
     {
+      "name": "Ja'Marr Chase",
+      "team": "CIN",
+      "value": 1512
+    },
+    {
       "name": "CeeDee Lamb",
       "team": "DAL",
       "value": 1434
@@ -98,11 +103,6 @@
       "value": 1333
     },
     {
-      "name": "Ja'Marr Chase",
-      "team": "CIN",
-      "value": 1327
-    },
-    {
       "name": "Tetairoa McMillan",
       "team": "CAR",
       "value": 1261
@@ -110,13 +110,13 @@
   ],
   "sacks": [
     {
-      "name": "T.J. Watt",
-      "team": "PIT",
-      "value": 13.5
-    },
-    {
       "name": "Boye Mafe",
       "team": "CIN",
+      "value": 14.5
+    },
+    {
+      "name": "T.J. Watt",
+      "team": "PIT",
       "value": 13.5
     },
     {

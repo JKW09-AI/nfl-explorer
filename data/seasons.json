@@ -567,10 +567,10 @@
     {
       "season": 2026,
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 1,
-      "pf": 333,
-      "pa": 386,
+      "pf": 363,
+      "pa": 423,
       "playoff": null,
       "champion": false
     },
@@ -1694,11 +1694,11 @@
   "CIN": [
     {
       "season": 2026,
-      "w": 10,
+      "w": 11,
       "l": 5,
       "t": 0,
-      "pf": 418,
-      "pa": 339,
+      "pf": 455,
+      "pa": 369,
       "playoff": null,
       "champion": false
     },

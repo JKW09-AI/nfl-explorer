@@ -5,7 +5,7 @@
   },
   {
     "college": "Alabama",
-    "players": 54
+    "players": 53
   },
   {
     "college": "Georgia",
@@ -20,12 +20,12 @@
     "players": 41
   },
   {
-    "college": "Michigan",
-    "players": 39
+    "college": "Penn State",
+    "players": 40
   },
   {
-    "college": "Penn State",
-    "players": 39
+    "college": "Michigan",
+    "players": 37
   },
   {
     "college": "Oklahoma",
@@ -41,7 +41,7 @@
   },
   {
     "college": "Notre Dame",
-    "players": 33
+    "players": 32
   },
   {
     "college": "Iowa",

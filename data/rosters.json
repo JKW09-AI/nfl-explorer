@@ -803,6 +803,13 @@
       "exp": 0
     },
     {
+      "name": "Gage Larvadain",
+      "pos": "WR",
+      "num": 82,
+      "college": "South Carolina / Miami (Ohio)",
+      "exp": 1
+    },
+    {
       "name": "Ja'Kobi Lane",
       "pos": "WR",
       "num": 6,
@@ -894,25 +901,11 @@
       "exp": 2
     },
     {
-      "name": "Ronnie Stanley",
-      "pos": "OL",
-      "num": 79,
-      "college": "Notre Dame",
-      "exp": 10
-    },
-    {
       "name": "Ryan Neuzil",
       "pos": "OL",
       "num": 58,
       "college": "Appalachian State",
       "exp": 5
-    },
-    {
-      "name": "Aeneas Peebles",
-      "pos": "DL",
-      "num": 90,
-      "college": "Virginia Tech / Duke",
-      "exp": 1
     },
     {
       "name": "Broderick Washington",
@@ -941,13 +934,6 @@
       "num": 92,
       "college": "Texas A&M",
       "exp": 6
-    },
-    {
-      "name": "Rayshaun Benny",
-      "pos": "DL",
-      "num": 99,
-      "college": "Michigan",
-      "exp": 0
     },
     {
       "name": "Travis Jones",
@@ -1013,6 +999,13 @@
       "exp": 0
     },
     {
+      "name": "Amani Oruwariye",
+      "pos": "DB",
+      "num": 28,
+      "college": "Penn State",
+      "exp": 7
+    },
+    {
       "name": "Bilhal Kone",
       "pos": "DB",
       "num": 31,
@@ -1025,13 +1018,6 @@
       "num": 29,
       "college": "Duke",
       "exp": 0
-    },
-    {
-      "name": "Chidobe Awuzie",
-      "pos": "DB",
-      "num": 3,
-      "college": "Colorado",
-      "exp": 9
     },
     {
       "name": "K'Von Wallace",
@@ -1048,32 +1034,11 @@
       "exp": 1
     },
     {
-      "name": "Keyon Martin",
-      "pos": "DB",
-      "num": 38,
-      "college": "Louisiana-Lafayette / Youngstown State",
-      "exp": 1
-    },
-    {
-      "name": "Kyle Hamilton",
-      "pos": "DB",
-      "num": 14,
-      "college": "Notre Dame",
-      "exp": 4
-    },
-    {
       "name": "Malaki Starks",
       "pos": "DB",
       "num": 24,
       "college": "Georgia",
       "exp": 1
-    },
-    {
-      "name": "Marlon Humphrey",
-      "pos": "DB",
-      "num": 44,
-      "college": "Alabama",
-      "exp": 9
     },
     {
       "name": "Nate Wiggins",
@@ -2344,25 +2309,11 @@
       "exp": 2
     },
     {
-      "name": "Brian Parker II",
-      "pos": "OL",
-      "num": 62,
-      "college": "Duke",
-      "exp": 0
-    },
-    {
       "name": "Connor Lew",
       "pos": "OL",
       "num": 65,
       "college": "Auburn",
       "exp": 0
-    },
-    {
-      "name": "Dalton Risner",
-      "pos": "OL",
-      "num": 66,
-      "college": "Kansas State",
-      "exp": 7
     },
     {
       "name": "Dylan Fairchild",
@@ -2421,18 +2372,18 @@
       "exp": 4
     },
     {
-      "name": "Cedric Johnson",
-      "pos": "DL",
-      "num": 52,
-      "college": "Mississippi",
-      "exp": 2
-    },
-    {
       "name": "Dexter Lawrence",
       "pos": "DL",
       "num": 97,
       "college": "Clemson",
       "exp": 7
+    },
+    {
+      "name": "Isaiah Foskey",
+      "pos": "DL",
+      "num": 51,
+      "college": "Notre Dame",
+      "exp": 3
     },
     {
       "name": "Jonathan Allen",
@@ -2449,25 +2400,11 @@
       "exp": 2
     },
     {
-      "name": "Landon Robinson",
-      "pos": "DL",
-      "num": 96,
-      "college": "Navy",
-      "exp": 0
-    },
-    {
       "name": "Myles Murphy",
       "pos": "DL",
       "num": 99,
       "college": "Clemson",
       "exp": 3
-    },
-    {
-      "name": "Shemar Stewart",
-      "pos": "DL",
-      "num": 94,
-      "college": "Texas A&M",
-      "exp": 1
     },
     {
       "name": "Tedarrell Slaton",
@@ -2482,6 +2419,13 @@
       "num": 49,
       "college": "Clemson",
       "exp": 1
+    },
+    {
+      "name": "Bud Dupree",
+      "pos": "LB",
+      "num": 48,
+      "college": "Kentucky",
+      "exp": 11
     },
     {
       "name": "Demetrius Knight Jr.",
@@ -2512,13 +2456,6 @@
       "exp": 8
     },
     {
-      "name": "Swayze Bozeman",
-      "pos": "LB",
-      "num": 47,
-      "college": "Southern Mississippi / Copiah-Lincoln Junior College",
-      "exp": 2
-    },
-    {
       "name": "Bryan Cook",
       "pos": "DB",
       "num": 6,
@@ -2531,13 +2468,6 @@
       "num": 38,
       "college": "Miami",
       "exp": 3
-    },
-    {
-      "name": "Daxton Hill",
-      "pos": "DB",
-      "num": 23,
-      "college": "Michigan",
-      "exp": 4
     },
     {
       "name": "DJ Turner II",
